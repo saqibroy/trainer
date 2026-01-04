@@ -827,6 +827,114 @@
           "explanation": "POSITIVE → 'und'. You can learn when AND where (both options available)."
         }
       ]
+    },
+    {
+      "id": 9,
+      "priority": "ESSENTIAL - Cloze Practice",
+      "name": "Cloze Practice: Conjunctions in Context",
+      "description": "Practice filling in multiple blanks in a connected text. This simulates the real exam experience where you need to understand the entire passage context.",
+      "exam_frequency": "Full passage understanding is tested in every Teil 1",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Viele Menschen möchten gesünder leben, {blank} sie haben oft keine Zeit zum Kochen. {blank} arbeiten sie bis spät in den Abend. Sie essen Fast Food, {blank} es schnell geht.",
+          "answer": ["aber", "Deshalb", "weil"],
+          "explanation": "aber (contrast - want to be healthy BUT no time), Deshalb (result - THEREFORE they work late), weil (reason - BECAUSE it's fast)"
+        },
+        {
+          "type": "cloze",
+          "text": "Ich lerne jeden Tag Deutsch, {blank} ich im Januar eine Prüfung habe. {blank} es manchmal schwierig ist, gebe ich nicht auf. Mein Lehrer sagt, {blank} ich gute Fortschritte mache.",
+          "answer": ["weil", "Obwohl", "dass"],
+          "explanation": "weil (REASON - because of exam), Obwohl (CONTRAST - although difficult), dass (introduces what teacher says)"
+        },
+        {
+          "type": "cloze",
+          "text": "Sport ist wichtig {blank} die Gesundheit. {blank} dem Training fühle ich mich immer besser. Ich trainiere dreimal {blank} Woche.",
+          "answer": ["für", "Nach", "pro"],
+          "explanation": "für (wichtig FÜR = important FOR), Nach (AFTER training), pro (dreimal PRO Woche = three times PER week)"
+        },
+        {
+          "type": "cloze",
+          "text": "Ich warte {blank} meinen Freund. Er kommt immer zu spät, {blank} er pünktlich sein will. {blank} wartet er nie auf mich.",
+          "answer": ["auf", "obwohl", "Trotzdem"],
+          "explanation": "auf (warten AUF = wait FOR), obwohl (ALTHOUGH he wants to be punctual), Trotzdem (NEVERTHELESS he never waits)"
+        },
+        {
+          "type": "cloze",
+          "text": "{blank} ich nach Deutschland gekommen bin, habe ich viel gelernt. {blank} arbeite ich bei einer deutschen Firma. Das ist wichtig {blank} meine Karriere.",
+          "answer": ["Seit", "Jetzt", "für"],
+          "explanation": "Seit (SINCE I came), Jetzt (NOW I work), für (important FOR my career)"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "priority": "ESSENTIAL - Word Order Practice",
+      "name": "Word Order: German Sentence Structure",
+      "description": "Practice arranging words in correct German sentence order. Remember: Verb position 2 in main clauses, verb at END in subordinate clauses!",
+      "exam_frequency": "Word order understanding is essential for all sections",
+      "questions": [
+        {
+          "type": "word-order",
+          "text": "jeden Tag / ich / lerne / Deutsch",
+          "answer": "Ich lerne jeden Tag Deutsch",
+          "explanation": "Main clause: Subject (Ich) + Verb position 2 (lerne) + Time (jeden Tag) + Object (Deutsch)"
+        },
+        {
+          "type": "word-order",
+          "text": "weil / müde / ich / bin / gehe / ich / früh / ins Bett",
+          "answer": "Weil ich müde bin, gehe ich früh ins Bett",
+          "explanation": "Subordinate clause first (weil... bin), then main clause with verb position 2 (gehe), comma separates clauses"
+        },
+        {
+          "type": "word-order",
+          "text": "Gestern / ins Kino / ich / gegangen / bin",
+          "answer": "Gestern bin ich ins Kino gegangen",
+          "explanation": "Time first (Gestern), verb position 2 (bin), subject (ich), place (ins Kino), past participle at end (gegangen)"
+        },
+        {
+          "type": "word-order",
+          "text": "obwohl / regnet / es / gehe / spazieren / ich",
+          "answer": "Obwohl es regnet, gehe ich spazieren",
+          "explanation": "Subordinate clause (Obwohl es regnet), comma, main clause with verb position 2 (gehe ich spazieren)"
+        },
+        {
+          "type": "word-order",
+          "text": "meiner Mutter / ich / helfe / im Haushalt",
+          "answer": "Ich helfe meiner Mutter im Haushalt",
+          "explanation": "Subject + Verb + Dative object (meiner Mutter - helfen takes dative!) + place (im Haushalt)"
+        },
+        {
+          "type": "word-order",
+          "text": "nachdem / gegessen / habe / ich / gehe / ich / spazieren",
+          "answer": "Nachdem ich gegessen habe, gehe ich spazieren",
+          "explanation": "Subordinate clause with Perfekt (nachdem... habe at end), comma, main clause verb position 2"
+        },
+        {
+          "type": "word-order",
+          "text": "auf / warte / den Bus / ich / schon / seit 20 Minuten",
+          "answer": "Ich warte schon seit 20 Minuten auf den Bus",
+          "explanation": "Subject + Verb + schon + seit (time duration) + separable prefix/preposition phrase at end"
+        },
+        {
+          "type": "word-order",
+          "text": "dass / wichtig / ist / er / sagt / Deutsch",
+          "answer": "Er sagt, dass Deutsch wichtig ist",
+          "explanation": "Main clause (Er sagt), comma, dass-clause with verb (ist) at END"
+        },
+        {
+          "type": "word-order",
+          "text": "interessiere / für / mich / ich / Sport",
+          "answer": "Ich interessiere mich für Sport",
+          "explanation": "Reflexive verb: Subject + Verb + Reflexive pronoun + fixed preposition (für) + object"
+        },
+        {
+          "type": "word-order",
+          "text": "bevor / gehe / zur Arbeit / ich / frühstücke / ich",
+          "answer": "Bevor ich zur Arbeit gehe, frühstücke ich",
+          "explanation": "Subordinate clause (bevor... gehe at end), comma, main clause verb position 2 (frühstücke)"
+        }
+      ]
     }
   ],
   "study_tips": [
@@ -901,217 +1009,496 @@
       "Using 'ihn' instead of 'es' for dass-clauses - Practice Exercise 7!"
     ]
   },
-  "vocabulary_reference": [
+  "vocabulary": [
     {
       "word": "weil",
-      "type": "subordinate conjunction",
-      "meaning": "because (shows reason/cause)",
-      "verb_position": "end",
-      "example": "Ich lerne, weil die Prüfung kommt."
+      "forms": ["weil", "Weil"],
+      "meaning": "because (conjunction, verb goes to END)"
     },
     {
       "word": "obwohl",
-      "type": "subordinate conjunction",
-      "meaning": "although (shows contrast)",
-      "verb_position": "end",
-      "example": "Ich lerne, obwohl ich müde bin."
+      "forms": ["obwohl", "Obwohl"],
+      "meaning": "although (conjunction, verb goes to END)"
     },
     {
       "word": "deshalb",
-      "type": "main clause connector",
-      "meaning": "therefore (logical result)",
-      "verb_position": "position 2",
-      "example": "Ich bin müde, deshalb gehe ich schlafen."
+      "forms": ["deshalb", "Deshalb"],
+      "meaning": "therefore (main clause, verb position 2)"
     },
     {
       "word": "trotzdem",
-      "type": "main clause connector",
-      "meaning": "nevertheless (surprising result)",
-      "verb_position": "position 2",
-      "example": "Es regnet, trotzdem gehen wir raus."
+      "forms": ["trotzdem", "Trotzdem"],
+      "meaning": "nevertheless (main clause, verb position 2)"
+    },
+    {
+      "word": "dennoch",
+      "forms": ["dennoch", "Dennoch"],
+      "meaning": "nevertheless/however (formal)"
+    },
+    {
+      "word": "daher",
+      "forms": ["daher", "Daher"],
+      "meaning": "therefore/hence"
     },
     {
       "word": "bevor",
-      "type": "subordinate conjunction",
-      "meaning": "before",
-      "verb_position": "end",
-      "example": "Ich esse, bevor ich zur Arbeit gehe."
+      "forms": ["bevor", "Bevor"],
+      "meaning": "before (time conjunction)"
     },
     {
       "word": "nachdem",
-      "type": "subordinate conjunction",
-      "meaning": "after",
-      "verb_position": "end",
-      "example": "Nachdem ich gegessen habe, gehe ich spazieren."
+      "forms": ["nachdem", "Nachdem"],
+      "meaning": "after (time conjunction)"
     },
     {
       "word": "bis",
-      "type": "subordinate conjunction",
-      "meaning": "until",
-      "verb_position": "end",
-      "example": "Ich warte, bis du kommst."
+      "forms": ["bis", "Bis"],
+      "meaning": "until (time conjunction)"
     },
     {
       "word": "während",
-      "type": "subordinate conjunction",
-      "meaning": "while",
-      "verb_position": "end",
-      "example": "Ich lerne, während du schläfst."
-    },
-    {
-      "word": "als",
-      "type": "conjunction / comparison",
-      "meaning": "when (one-time past) / than (comparison)",
-      "example": "Als ich Kind war... / größer als ich"
-    },
-    {
-      "word": "wenn",
-      "type": "subordinate conjunction",
-      "meaning": "if, when (present/future/repeated)",
-      "verb_position": "end",
-      "example": "Wenn du Zeit hast, ruf mich an."
-    },
-    {
-      "word": "sich interessieren für",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "example": "Ich interessiere mich für Sport."
-    },
-    {
-      "word": "sich freuen auf",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "meaning": "look forward to (future event)",
-      "example": "Ich freue mich auf die Ferien."
-    },
-    {
-      "word": "sich freuen über",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "meaning": "be happy about (present)",
-      "example": "Ich freue mich über das Geschenk."
-    },
-    {
-      "word": "warten auf",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "example": "Ich warte auf den Bus."
-    },
-    {
-      "word": "denken an",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "example": "Ich denke an dich."
-    },
-    {
-      "word": "sich kümmern um",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "example": "Ich kümmere mich um die Kinder."
-    },
-    {
-      "word": "sprechen über",
-      "type": "fixed verb + preposition",
-      "case": "accusative",
-      "example": "Wir sprechen über Politik."
-    },
-    {
-      "word": "teilnehmen an",
-      "type": "fixed verb + preposition",
-      "case": "dative",
-      "example": "Ich nehme an dem Kurs teil."
-    },
-    {
-      "word": "bei",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Ich arbeite bei Siemens."
-    },
-    {
-      "word": "mit",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Ich fahre mit dem Auto."
-    },
-    {
-      "word": "nach",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Nach der Arbeit gehe ich nach Hause."
-    },
-    {
-      "word": "von",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Das Auto von meinem Vater."
-    },
-    {
-      "word": "zu",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Ich gehe zu meiner Oma."
+      "forms": ["während", "Während"],
+      "meaning": "while/during"
     },
     {
       "word": "seit",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "meaning": "since, for (duration from past until now)",
-      "example": "Ich lerne Deutsch seit zwei Jahren."
-    },
-    {
-      "word": "aus",
-      "type": "preposition",
-      "case": "dative (ALWAYS)",
-      "example": "Ich komme aus der Türkei."
-    },
-    {
-      "word": "für",
-      "type": "preposition",
-      "case": "accusative (ALWAYS)",
-      "example": "Das ist für dich."
-    },
-    {
-      "word": "ohne",
-      "type": "preposition",
-      "case": "accusative (ALWAYS)",
-      "example": "Ich gehe ohne dich."
-    },
-    {
-      "word": "durch",
-      "type": "preposition",
-      "case": "accusative (ALWAYS)",
-      "example": "Wir gehen durch den Park."
-    },
-    {
-      "word": "gegen",
-      "type": "preposition",
-      "case": "accusative (ALWAYS)",
-      "example": "Er ist gegen die Idee."
-    },
-    {
-      "word": "nicht...oder",
-      "type": "negation rule",
-      "meaning": "In negative sentences use 'oder' NOT 'und'",
-      "example": "Ich kaufe kein Brot oder Milch."
+      "forms": ["seit", "Seit"],
+      "meaning": "since/for (+ dative)"
     },
     {
       "word": "als",
-      "type": "comparison",
-      "meaning": "than (for inequality: mehr als, größer als)",
-      "example": "Das ist mehr, als ich dachte."
+      "forms": ["als", "Als"],
+      "meaning": "when (one-time past) / than (comparison)"
     },
     {
-      "word": "wie",
-      "type": "comparison / question",
-      "meaning": "as (for equality: so...wie, genauso...wie) / how",
-      "example": "Er ist so groß wie ich. / Wie geht's?"
+      "word": "wenn",
+      "forms": ["wenn", "Wenn"],
+      "meaning": "if/when (present/future/repeated)"
     },
     {
       "word": "ob",
-      "type": "subordinate conjunction",
-      "meaning": "whether, if (indirect yes/no question)",
-      "verb_position": "end",
-      "example": "Ich weiß nicht, ob er kommt."
+      "forms": ["ob", "Ob"],
+      "meaning": "whether/if (indirect question)"
+    },
+    {
+      "word": "Ernährung",
+      "forms": ["die Ernährung", "der Ernährung", "Ernährung"],
+      "meaning": "nutrition/diet (feminine)"
+    },
+    {
+      "word": "Körper",
+      "forms": ["der Körper", "des Körpers", "dem Körper", "den Körper", "Körper"],
+      "meaning": "body (masculine)"
+    },
+    {
+      "word": "Gesundheit",
+      "forms": ["die Gesundheit", "der Gesundheit", "Gesundheit"],
+      "meaning": "health (feminine)"
+    },
+    {
+      "word": "Obst",
+      "forms": ["das Obst", "des Obstes", "dem Obst", "Obst"],
+      "meaning": "fruit (neuter)"
+    },
+    {
+      "word": "Vitamine",
+      "forms": ["die Vitamine", "der Vitamine", "den Vitaminen", "Vitamine", "das Vitamin"],
+      "meaning": "vitamins (plural)"
+    },
+    {
+      "word": "Zeit",
+      "forms": ["die Zeit", "der Zeit", "Zeit"],
+      "meaning": "time (feminine)"
+    },
+    {
+      "word": "Arbeit",
+      "forms": ["die Arbeit", "der Arbeit", "zur Arbeit", "Arbeit"],
+      "meaning": "work (feminine)"
+    },
+    {
+      "word": "Auto",
+      "forms": ["das Auto", "des Autos", "dem Auto", "Auto", "die Autos"],
+      "meaning": "car (neuter)"
+    },
+    {
+      "word": "Bus",
+      "forms": ["der Bus", "des Busses", "dem Bus", "den Bus", "Bus", "die Busse"],
+      "meaning": "bus (masculine)"
+    },
+    {
+      "word": "Prüfung",
+      "forms": ["die Prüfung", "der Prüfung", "die Prüfungen", "Prüfung"],
+      "meaning": "exam (feminine)"
+    },
+    {
+      "word": "Wetter",
+      "forms": ["das Wetter", "des Wetters", "dem Wetter", "Wetter"],
+      "meaning": "weather (neuter)"
+    },
+    {
+      "word": "Film",
+      "forms": ["der Film", "des Films", "dem Film", "den Film", "die Filme", "Film"],
+      "meaning": "film/movie (masculine)"
+    },
+    {
+      "word": "Idee",
+      "forms": ["die Idee", "der Idee", "die Ideen", "Idee"],
+      "meaning": "idea (feminine)"
+    },
+    {
+      "word": "Haus",
+      "forms": ["das Haus", "des Hauses", "dem Haus", "die Häuser", "Haus", "zu Hause", "nach Hause"],
+      "meaning": "house (neuter)"
+    },
+    {
+      "word": "Firma",
+      "forms": ["die Firma", "der Firma", "die Firmen", "bei der Firma", "Firma"],
+      "meaning": "company (feminine)"
+    },
+    {
+      "word": "Eltern",
+      "forms": ["die Eltern", "der Eltern", "den Eltern", "meinen Eltern", "Eltern"],
+      "meaning": "parents (plural only)"
+    },
+    {
+      "word": "Oma",
+      "forms": ["die Oma", "der Oma", "meiner Oma", "zu meiner Oma", "Oma"],
+      "meaning": "grandma (feminine)"
+    },
+    {
+      "word": "Türkei",
+      "forms": ["die Türkei", "der Türkei", "aus der Türkei", "Türkei"],
+      "meaning": "Turkey (feminine, country)"
+    },
+    {
+      "word": "Park",
+      "forms": ["der Park", "des Parks", "dem Park", "den Park", "im Park", "in den Park"],
+      "meaning": "park (masculine)"
+    },
+    {
+      "word": "Umwelt",
+      "forms": ["die Umwelt", "der Umwelt", "Umwelt"],
+      "meaning": "environment (feminine)"
+    },
+    {
+      "word": "Erfolg",
+      "forms": ["der Erfolg", "des Erfolgs", "dem Erfolg", "den Erfolg", "Erfolg"],
+      "meaning": "success (masculine)"
+    },
+    {
+      "word": "Frau",
+      "forms": ["die Frau", "der Frau", "die Frauen", "Frau"],
+      "meaning": "woman/wife (feminine)"
+    },
+    {
+      "word": "interessieren",
+      "forms": ["interessieren", "interessiert", "interessiere", "interessierst", "sich interessieren für"],
+      "meaning": "to be interested in (+ für + accusative)"
+    },
+    {
+      "word": "freuen",
+      "forms": ["freuen", "freut", "freue", "sich freuen auf", "sich freuen über"],
+      "meaning": "to be happy (auf = future, über = present)"
+    },
+    {
+      "word": "warten",
+      "forms": ["warten", "wartet", "warte", "warten auf"],
+      "meaning": "to wait (+ auf + accusative)"
+    },
+    {
+      "word": "denken",
+      "forms": ["denken", "denkt", "denke", "denken an", "gedacht"],
+      "meaning": "to think (+ an + accusative)"
+    },
+    {
+      "word": "kümmern",
+      "forms": ["kümmern", "kümmert", "sich kümmern um", "kümmere"],
+      "meaning": "to take care of (+ um + accusative)"
+    },
+    {
+      "word": "sprechen",
+      "forms": ["sprechen", "spricht", "spreche", "sprechen über", "gesprochen"],
+      "meaning": "to speak (+ über + accusative)"
+    },
+    {
+      "word": "erinnern",
+      "forms": ["erinnern", "erinnert", "sich erinnern an", "erinnere"],
+      "meaning": "to remember (+ an + accusative)"
+    },
+    {
+      "word": "teilnehmen",
+      "forms": ["teilnehmen", "nimmt teil", "teilnehmen an", "teilgenommen"],
+      "meaning": "to participate (+ an + DATIVE)"
+    },
+    {
+      "word": "träumen",
+      "forms": ["träumen", "träumt", "träumen von", "geträumt"],
+      "meaning": "to dream (+ von + dative)"
+    },
+    {
+      "word": "verzichten",
+      "forms": ["verzichten", "verzichtet", "verzichten auf", "verzichtet"],
+      "meaning": "to give up/do without (+ auf + accusative)"
+    },
+    {
+      "word": "beschweren",
+      "forms": ["beschweren", "beschwert", "sich beschweren über", "beschwert"],
+      "meaning": "to complain (+ über + accusative)"
+    },
+    {
+      "word": "helfen",
+      "forms": ["helfen", "hilft", "helfe", "geholfen"],
+      "meaning": "to help (+ DATIVE)"
+    },
+    {
+      "word": "gehören",
+      "forms": ["gehören", "gehört", "gehöre"],
+      "meaning": "to belong to (+ DATIVE)"
+    },
+    {
+      "word": "geben",
+      "forms": ["geben", "gibt", "gebe", "gegeben"],
+      "meaning": "to give (+ DATIVE indirect object)"
+    },
+    {
+      "word": "kaufen",
+      "forms": ["kaufen", "kauft", "kaufe", "gekauft", "ein kaufen", "kauft ein"],
+      "meaning": "to buy"
+    },
+    {
+      "word": "lernen",
+      "forms": ["lernen", "lernt", "lerne", "gelernt"],
+      "meaning": "to learn/study"
+    },
+    {
+      "word": "arbeiten",
+      "forms": ["arbeiten", "arbeitet", "arbeite", "gearbeitet"],
+      "meaning": "to work"
+    },
+    {
+      "word": "fahren",
+      "forms": ["fahren", "fährt", "fahre", "gefahren"],
+      "meaning": "to drive/go"
+    },
+    {
+      "word": "gehen",
+      "forms": ["gehen", "geht", "gehe", "gegangen", "spazieren gehen"],
+      "meaning": "to go/walk"
+    },
+    {
+      "word": "kommen",
+      "forms": ["kommen", "kommt", "komme", "gekommen"],
+      "meaning": "to come"
+    },
+    {
+      "word": "bleiben",
+      "forms": ["bleiben", "bleibt", "bleibe", "geblieben"],
+      "meaning": "to stay/remain"
+    },
+    {
+      "word": "essen",
+      "forms": ["essen", "isst", "esse", "gegessen"],
+      "meaning": "to eat"
+    },
+    {
+      "word": "schlafen",
+      "forms": ["schlafen", "schläft", "schlafe", "geschlafen"],
+      "meaning": "to sleep"
+    },
+    {
+      "word": "sehen",
+      "forms": ["sehen", "sieht", "sehe", "gesehen"],
+      "meaning": "to see"
+    },
+    {
+      "word": "bei",
+      "forms": ["bei", "bei der", "bei dem", "beim"],
+      "meaning": "at/with (+ DATIVE always)"
+    },
+    {
+      "word": "mit",
+      "forms": ["mit", "mit dem", "mit der", "mit den"],
+      "meaning": "with (+ DATIVE always)"
+    },
+    {
+      "word": "nach",
+      "forms": ["nach", "nach der", "nach dem", "nach Hause"],
+      "meaning": "after/to (+ DATIVE always)"
+    },
+    {
+      "word": "von",
+      "forms": ["von", "von dem", "von der", "vom"],
+      "meaning": "from/of (+ DATIVE always)"
+    },
+    {
+      "word": "zu",
+      "forms": ["zu", "zu dem", "zu der", "zum", "zur"],
+      "meaning": "to (+ DATIVE always)"
+    },
+    {
+      "word": "aus",
+      "forms": ["aus", "aus dem", "aus der"],
+      "meaning": "from/out of (+ DATIVE always)"
+    },
+    {
+      "word": "für",
+      "forms": ["für", "für den", "für die", "für das"],
+      "meaning": "for (+ ACCUSATIVE always)"
+    },
+    {
+      "word": "ohne",
+      "forms": ["ohne", "ohne den", "ohne die", "ohne das"],
+      "meaning": "without (+ ACCUSATIVE always)"
+    },
+    {
+      "word": "durch",
+      "forms": ["durch", "durch den", "durch die", "durch das"],
+      "meaning": "through (+ ACCUSATIVE always)"
+    },
+    {
+      "word": "gegen",
+      "forms": ["gegen", "gegen den", "gegen die", "gegen das"],
+      "meaning": "against (+ ACCUSATIVE always)"
+    },
+    {
+      "word": "oder",
+      "forms": ["oder"],
+      "meaning": "or (use in NEGATIVE sentences, not 'und'!)"
+    },
+    {
+      "word": "und",
+      "forms": ["und"],
+      "meaning": "and (use in POSITIVE sentences only!)"
+    },
+    {
+      "word": "sondern",
+      "forms": ["sondern"],
+      "meaning": "but rather (after negation: nicht...sondern)"
+    },
+    {
+      "word": "aber",
+      "forms": ["aber"],
+      "meaning": "but/however"
+    },
+    {
+      "word": "gesund",
+      "forms": ["gesund", "gesunde", "gesunden", "gesunder", "gesundes"],
+      "meaning": "healthy"
+    },
+    {
+      "word": "ungesund",
+      "forms": ["ungesund", "ungesunde", "ungesunden"],
+      "meaning": "unhealthy"
+    },
+    {
+      "word": "günstig",
+      "forms": ["günstig", "günstige", "günstiger", "günstigsten"],
+      "meaning": "cheap/favorable"
+    },
+    {
+      "word": "teuer",
+      "forms": ["teuer", "teure", "teuren", "teurer"],
+      "meaning": "expensive"
+    },
+    {
+      "word": "krank",
+      "forms": ["krank", "kranke", "kranken", "kranker"],
+      "meaning": "sick/ill"
+    },
+    {
+      "word": "müde",
+      "forms": ["müde", "müden", "müder"],
+      "meaning": "tired"
+    },
+    {
+      "word": "schlecht",
+      "forms": ["schlecht", "schlechte", "schlechten", "schlechter"],
+      "meaning": "bad"
+    },
+    {
+      "word": "gut",
+      "forms": ["gut", "gute", "guten", "guter", "gutes", "besser", "am besten"],
+      "meaning": "good"
+    },
+    {
+      "word": "viel",
+      "forms": ["viel", "viele", "vielen", "vieler", "mehr", "am meisten"],
+      "meaning": "much/many"
+    },
+    {
+      "word": "wenig",
+      "forms": ["wenig", "wenige", "wenigen", "weniger"],
+      "meaning": "little/few"
+    },
+    {
+      "word": "umweltfreundlich",
+      "forms": ["umweltfreundlich", "umweltfreundliche", "umweltfreundlicher"],
+      "meaning": "environmentally friendly"
+    },
+    {
+      "word": "öffentlich",
+      "forms": ["öffentlich", "öffentliche", "öffentlichen", "öffentlicher"],
+      "meaning": "public"
+    },
+    {
+      "word": "Verkehrsmittel",
+      "forms": ["das Verkehrsmittel", "die Verkehrsmittel", "öffentliche Verkehrsmittel"],
+      "meaning": "means of transport (neuter)"
+    },
+    {
+      "word": "Zucker",
+      "forms": ["der Zucker", "des Zuckers", "Zucker"],
+      "meaning": "sugar (masculine)"
+    },
+    {
+      "word": "Fahrrad",
+      "forms": ["das Fahrrad", "des Fahrrads", "dem Fahrrad", "mit dem Fahrrad", "Fahrrad"],
+      "meaning": "bicycle (neuter)"
+    },
+    {
+      "word": "Straße",
+      "forms": ["die Straße", "der Straße", "die Straßen", "Straße"],
+      "meaning": "street (feminine)"
+    },
+    {
+      "word": "Miete",
+      "forms": ["die Miete", "der Miete", "die Mieten", "Miete"],
+      "meaning": "rent (feminine)"
+    },
+    {
+      "word": "Stadt",
+      "forms": ["die Stadt", "der Stadt", "die Städte", "in die Stadt", "in der Stadt"],
+      "meaning": "city (feminine)"
+    },
+    {
+      "word": "Mensch",
+      "forms": ["der Mensch", "des Menschen", "dem Menschen", "den Menschen", "die Menschen"],
+      "meaning": "person/human (masculine, weak noun)"
+    },
+    {
+      "word": "Problem",
+      "forms": ["das Problem", "des Problems", "dem Problem", "die Probleme", "Probleme"],
+      "meaning": "problem (neuter)"
+    },
+    {
+      "word": "App",
+      "forms": ["die App", "der App", "die Apps"],
+      "meaning": "app (feminine)"
+    },
+    {
+      "word": "Kurs",
+      "forms": ["der Kurs", "des Kurses", "dem Kurs", "an dem Kurs", "die Kurse"],
+      "meaning": "course (masculine)"
+    },
+    {
+      "word": "Geschenk",
+      "forms": ["das Geschenk", "des Geschenks", "dem Geschenk", "die Geschenke"],
+      "meaning": "gift (neuter)"
+    },
+    {
+      "word": "Ferien",
+      "forms": ["die Ferien", "der Ferien", "in den Ferien", "auf die Ferien"],
+      "meaning": "vacation (plural only)"
     }
   ],
   "final_message": "Focus on Exercises 1-6 (Priority 1) first! These cover 80% of the exam. Do 2-3 exercises per day. Review mistakes daily. You can do this! 🍀 Viel Erfolg am 8. Januar!"

@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, Fragment } from 'react';
 
 interface ClozeQuestionProps {
   passage: string; // Text with {blank} markers
@@ -67,48 +67,60 @@ export default function ClozeQuestion({
         </p>
       </div>
 
-      {/* Passage with inline inputs */}
-      <div className="mb-6 p-6 bg-white rounded-lg border-2 border-gray-300">
-        <div className="text-lg leading-relaxed text-gray-900">
+      {/* Passage with TRULY inline inputs - using inline CSS for proper flow */}
+      <div className="mb-6 p-4 sm:p-6 bg-white rounded-lg border-2 border-gray-300">
+        <p style={{ 
+          fontSize: '1.1rem', 
+          lineHeight: '2.2',
+          color: '#1f2937',
+          wordWrap: 'break-word'
+        }}>
           {parts.map((part, index) => (
-            <span key={index}>
-              {/* Text part with vocabulary highlighting */}
-              <span className="whitespace-pre-wrap">
-                {highlightVocabulary(part, handleWordClick)}
-              </span>
+            <Fragment key={index}>
+              {/* Text part - render inline */}
+              {highlightVocabulary(part, handleWordClick)}
               
-              {/* Input for blank (if not the last part) */}
+              {/* Input for blank (if not the last part) - truly inline */}
               {index < parts.length - 1 && (
-                <span className="inline-flex items-center mx-1">
-                  <input
-                    ref={(el) => (inputRefs.current[index] = el)}
-                    type="text"
-                    value={answers[index]}
-                    onChange={(e) => handleInputChange(index, e.target.value)}
-                    onKeyPress={(e) => handleKeyPress(index, e)}
-                    disabled={disabled}
-                    placeholder={`___${index + 1}___`}
-                    className={`
-                      inline-block px-3 py-1 border-2 rounded
-                      text-center font-semibold
-                      focus:outline-none focus:ring-2 focus:ring-indigo-400
-                      disabled:bg-gray-100 disabled:cursor-not-allowed
-                      transition-all
-                      ${answers[index].trim() 
-                        ? 'bg-yellow-50 border-yellow-400 text-gray-900' 
-                        : 'bg-white border-gray-400 text-gray-600'
-                      }
-                    `}
-                    style={{
-                      minWidth: '80px',
-                      width: `${Math.max(80, answers[index].length * 10 + 40)}px`
-                    }}
-                  />
-                </span>
+                <input
+                  ref={(el) => (inputRefs.current[index] = el)}
+                  type="text"
+                  value={answers[index]}
+                  onChange={(e) => handleInputChange(index, e.target.value)}
+                  onKeyPress={(e) => handleKeyPress(index, e)}
+                  disabled={disabled}
+                  placeholder={`(${index + 1})`}
+                  style={{
+                    display: 'inline',
+                    width: answers[index].trim() ? `${Math.max(60, answers[index].length * 10 + 20)}px` : '60px',
+                    minWidth: '60px',
+                    maxWidth: '150px',
+                    padding: '2px 6px',
+                    margin: '0 4px',
+                    border: answers[index].trim() ? '2px solid #f59e0b' : '2px dashed #9ca3af',
+                    borderRadius: '4px',
+                    backgroundColor: answers[index].trim() ? '#fef3c7' : '#f9fafb',
+                    textAlign: 'center',
+                    fontSize: '1rem',
+                    fontWeight: '600',
+                    color: '#1f2937',
+                    outline: 'none',
+                    verticalAlign: 'baseline',
+                    boxSizing: 'border-box'
+                  }}
+                  onFocus={(e) => {
+                    e.target.style.borderColor = '#6366f1';
+                    e.target.style.boxShadow = '0 0 0 2px rgba(99, 102, 241, 0.3)';
+                  }}
+                  onBlur={(e) => {
+                    e.target.style.borderColor = answers[index].trim() ? '#f59e0b' : '#9ca3af';
+                    e.target.style.boxShadow = 'none';
+                  }}
+                />
               )}
-            </span>
+            </Fragment>
           ))}
-        </div>
+        </p>
       </div>
 
       {/* Progress indicator */}

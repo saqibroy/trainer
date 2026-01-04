@@ -5,20 +5,22 @@ import MatchQuestion from './components/MatchQuestion';
 import OrderQuestion from './components/OrderQuestion';
 import ClozeQuestion from './components/ClozeQuestion';
 import ConversationQuestion from './components/ConversationQuestion';
+import WordBankQuestion from './components/WordBankQuestion';
 // Import all default topics from /src/topics/ folder
 // To add more default topics, simply add JSON files to /src/topics/ and import them here
 import familyTopic from './topics/family.json';
 import teil1GrammerTopic from './topics/teil1grammer.json';
 import teil2GrammerTopic from './topics/teil2grammer.json';
+import teil2MasteryTopic from './topics/teil2-mastery.json';
 
 const STORAGE_KEY = 'german-practice-data';
-const APP_VERSION = '2.0.1'; // Increment this when making breaking changes - added grammar topics support
+const APP_VERSION = '2.4.0'; // Increment this when making breaking changes - New Teil 2 Mastery System
 const VERSION_KEY = 'app-version';
 
 // Question interface with all required fields
 interface Question {
   id: string;
-  type: 'fill-blank' | 'transform' | 'multi-blank' | 'identify' | 'writing' | 'speaking' | 'reading' | 'error-correction' | 'word-order' | 'choice' | 'match' | 'order' | 'cloze' | 'dialogue' | 'conversation';
+  type: 'fill-blank' | 'transform' | 'multi-blank' | 'identify' | 'writing' | 'speaking' | 'reading' | 'error-correction' | 'word-order' | 'choice' | 'match' | 'order' | 'cloze' | 'dialogue' | 'conversation' | 'word-bank';
   text: string;
   answer: string | string[]; // Array for multiple answers, or sample answer for practice-only types
   context?: string; // Optional context/hints - used for choices in CHOICE type, passage in CLOZE, etc.
@@ -29,12 +31,21 @@ interface Question {
   createdAt: string;
 }
 
+// Extended question for word-bank type (Teil 2)
+interface WordBankData {
+  passage: string;
+  wordList: { [key: string]: string };
+  gapAnswers: { gap: number; answer: string; answerWord: string; explanation?: string }[];
+}
+
 interface Exercise {
   id: string;
   name: string;
   description?: string; // Markdown-supported exercise description
   instructions?: string; // Instructions shown before each question
   questions: Question[];
+  // Word bank data for Teil 2 style exercises
+  wordBankData?: WordBankData;
 }
 
 // NEW: Topic interface for organizing exercises
@@ -157,6 +168,12 @@ const QUESTION_TYPE_INFO = {
     icon: '🗨️',
     description: 'Multi-turn conversation with fill-in-the-blanks',
     autoGrade: true
+  },
+  'word-bank': {
+    label: 'Word Bank (Teil 2)',
+    icon: '📋',
+    description: 'Select words from a bank to fill gaps in a passage',
+    autoGrade: true
   }
 };
 
@@ -255,30 +272,39 @@ const transformDefaultTopic = (topicData: any, topicId: string): Topic => {
     exercises: topicData.exercises.map((ex: any) => {
       // Check if this is a Teil 2 style exercise (has text_with_gaps and word_list)
       if (ex.text_with_gaps && ex.word_list) {
-        // Convert Teil 2 format to choice questions
-        const wordListOptions = Object.entries(ex.word_list as Record<string, string>)
-          .map(([key, word]) => `${key}) ${word}`)
-          .join(', ');
+        // Create word-bank data for this exercise
+        const wordBankData: WordBankData = {
+          passage: ex.text_with_gaps,
+          wordList: ex.word_list,
+          gapAnswers: (ex.questions || [])
+            .filter((q: any) => q && q.gap && q.answer_word)
+            .map((q: any) => ({
+              gap: q.gap,
+              answer: q.answer,
+              answerWord: q.answer_word,
+              explanation: q.explanation
+            }))
+        };
         
+        // Create a single word-bank type question for the entire exercise
         return {
           id: ex.id || `ex-${topicId}-${Math.random()}`,
           name: ex.name,
-          description: `${ex.description || ''}\n\n**Full Text:**\n${ex.text_with_gaps}\n\n**Word Bank:** ${wordListOptions}`,
-          instructions: ex.instructions,
-          questions: (ex.questions || [])
-            .filter((q: any) => q && q.gap && q.answer_word)
-            .map((q: any) => ({
-              id: q.id || `q-${topicId}-gap${q.gap}-${Math.random()}`,
-              type: 'choice' as const,
-              text: `Gap (${q.gap}): What word fits here? Context from the text above.`,
-              answer: q.answer_word,
-              context: wordListOptions,
-              explanation: q.explanation,
-              timesAnswered: 0,
-              timesCorrect: 0,
-              lastReviewed: null,
-              createdAt: new Date().toISOString()
-            }))
+          description: ex.description || `Practice Teil 2 Sprachbausteine - Fill gaps with words from the word bank`,
+          instructions: ex.instructions || 'Select words from the word bank to fill each gap. Each word can only be used once.',
+          wordBankData: wordBankData,
+          questions: [{
+            id: `q-${topicId}-wordbank-${Math.random()}`,
+            type: 'word-bank' as const,
+            text: ex.text_with_gaps,
+            answer: wordBankData.gapAnswers.map((g: any) => g.answerWord), // Store correct answers as array
+            context: JSON.stringify(wordBankData), // Store full data in context for access
+            explanation: wordBankData.gapAnswers.map((g: any) => `(${g.gap}) ${g.answerWord}: ${g.explanation || ''}`).join('\n'),
+            timesAnswered: 0,
+            timesCorrect: 0,
+            lastReviewed: null,
+            createdAt: new Date().toISOString()
+          }]
         };
       }
       
@@ -330,6 +356,7 @@ const DEFAULT_TOPICS_CONFIG = [
   { data: familyTopic, id: 'default-family-topic' },
   { data: teil1GrammerTopic, id: 'default-teil1-grammar-topic' },
   { data: teil2GrammerTopic, id: 'default-teil2-grammar-topic' },
+  { data: teil2MasteryTopic, id: 'default-teil2-mastery-topic' },
 ];
 
 // ========== EXERCISE PARSING FUNCTIONS ==========
@@ -478,6 +505,7 @@ function App() {
   // Practice states
   const [currentQuestion, setCurrentQuestion] = useState<Question | null>(null);
   const [userAnswer, setUserAnswer] = useState('');
+  const [wordBankAnswers, setWordBankAnswers] = useState<{ [gap: number]: string }>({}); // For word-bank type
   const [conversationTurnIndex, setConversationTurnIndex] = useState(0); // Track current turn in conversation
   const [conversationAnswers, setConversationAnswers] = useState<string[]>([]); // Store answers for each turn
   const [feedback, setFeedback] = useState<{ correct: boolean; correctAnswer: string | string[] } | null>(null);
@@ -1579,9 +1607,14 @@ function App() {
   // ========== VOCABULARY HIGHLIGHTING FUNCTIONS ==========
   
   // Helper function to determine gender from vocabulary forms
-  const getVocabGender = (vocab: VocabularyItem): 'masculine' | 'feminine' | 'neuter' | 'none' => {
+  const getVocabGender = (vocab: VocabularyItem): 'masculine' | 'feminine' | 'neuter' | 'dative' | 'none' => {
     // Check the first form for article (most reliable)
     const firstForm = vocab.forms[0]?.toLowerCase() || '';
+    
+    // Check for dative case indicators first (dem, der dative, einem, einer dative)
+    if (firstForm.startsWith('dem ') || firstForm.startsWith('einem ')) {
+      return 'dative';
+    }
     
     if (firstForm.startsWith('der ') || firstForm.startsWith('ein ')) {
       return 'masculine';
@@ -1634,11 +1667,12 @@ function App() {
           if (vocab) {
             const gender = getVocabGender(vocab);
             
-            // Color-coding system: Blue=Masculine, Red=Feminine, Green=Neuter, Yellow=Other
+            // Color-coding system: Blue=Masculine, Pink=Feminine, Green=Neuter, Purple=Dative, Yellow=Other
             const colorClasses = {
               masculine: 'decoration-blue-500 bg-blue-50 hover:bg-blue-100 border-b-2 border-blue-500',
               feminine: 'decoration-pink-500 bg-pink-50 hover:bg-pink-100 border-b-2 border-pink-500',
               neuter: 'decoration-green-500 bg-green-50 hover:bg-green-100 border-b-2 border-green-500',
+              dative: 'decoration-purple-500 bg-purple-50 hover:bg-purple-100 border-b-2 border-purple-500',
               none: 'decoration-yellow-400 bg-yellow-50 hover:bg-yellow-100 border-b-2 border-yellow-400'
             };
             
@@ -1646,6 +1680,7 @@ function App() {
               masculine: 'der (masculine)',
               feminine: 'die (feminine)',
               neuter: 'das (neuter)',
+              dative: 'dem (dative)',
               none: ''
             };
             
@@ -1698,7 +1733,14 @@ function App() {
   };
 
   const checkAnswer = () => {
-    if (!userAnswer.trim() || !currentQuestion || !selectedTopicId || !selectedExerciseId) return;
+    if (!currentQuestion || !selectedTopicId || !selectedExerciseId) return;
+    
+    // For word-bank, we need to check wordBankAnswers instead of userAnswer
+    if (currentQuestion.type === 'word-bank') {
+      if (Object.keys(wordBankAnswers).length === 0) return;
+    } else if (!userAnswer.trim()) {
+      return;
+    }
 
     let correct = false;
     const questionAnswer = currentQuestion.answer;
@@ -1749,7 +1791,28 @@ function App() {
 
     // Auto-grade for other question types
     // Check answer based on question type
-    if (Array.isArray(questionAnswer)) {
+    
+    // For word-bank: Check all gap answers
+    if (currentQuestion.type === 'word-bank') {
+      try {
+        const wordBankData = JSON.parse(currentQuestion.context || '{}') as WordBankData;
+        
+        // Check each gap using wordBankAnswers state
+        let correctCount = 0;
+        wordBankData.gapAnswers.forEach((gapAnswer) => {
+          const userGapAnswer = wordBankAnswers[gapAnswer.gap];
+          if (userGapAnswer && userGapAnswer.toLowerCase() === gapAnswer.answerWord.toLowerCase()) {
+            correctCount++;
+          }
+        });
+        
+        // Consider correct if ALL gaps are filled correctly
+        correct = correctCount === wordBankData.gapAnswers.length;
+      } catch {
+        correct = false;
+      }
+    }
+    else if (Array.isArray(questionAnswer)) {
       // For reading comprehension: ANY one answer is acceptable (OR logic)
       if (currentQuestion.type === 'reading') {
         const userAnswerLower = userAnswer.trim().toLowerCase();
@@ -1841,6 +1904,7 @@ function App() {
     setCurrentQuestionIndex(nextIndex);
     setCurrentQuestion(sessionPool[nextIndex]);
     setUserAnswer('');
+    setWordBankAnswers({}); // Reset word bank answers
     setConversationTurnIndex(0);
     setConversationAnswers([]);
     setMatchCheckedItems(new Set());
@@ -1857,6 +1921,7 @@ function App() {
     setSessionPool([]);
     setCurrentQuestionIndex(0);
     setUserAnswer('');
+    setWordBankAnswers({}); // Reset word bank answers
     setConversationTurnIndex(0);
     setConversationAnswers([]);
     setMatchCheckedItems(new Set());
@@ -3212,9 +3277,9 @@ function App() {
                     {/* Color-Coding Legend */}
                     <div className="mb-6 p-4 bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-lg">
                       <h4 className="text-sm font-bold text-purple-900 mb-3 flex items-center">
-                        🎨 Gender Color-Coding System
+                        🎨 Gender & Case Color-Coding System
                       </h4>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
+                      <div className="grid grid-cols-2 md:grid-cols-5 gap-2 text-xs">
                         <div className="flex items-center gap-1">
                           <span className="px-2 py-1 bg-blue-50 border-b-2 border-blue-500 text-blue-900 font-semibold rounded">der</span>
                           <span className="text-gray-700">Masculine</span>
@@ -3226,6 +3291,10 @@ function App() {
                         <div className="flex items-center gap-1">
                           <span className="px-2 py-1 bg-green-50 border-b-2 border-green-500 text-green-900 font-semibold rounded">das</span>
                           <span className="text-gray-700">Neuter</span>
+                        </div>
+                        <div className="flex items-center gap-1">
+                          <span className="px-2 py-1 bg-purple-50 border-b-2 border-purple-500 text-purple-900 font-semibold rounded">dem</span>
+                          <span className="text-gray-700">Dative</span>
                         </div>
                         <div className="flex items-center gap-1">
                           <span className="px-2 py-1 bg-yellow-50 border-b-2 border-yellow-400 text-yellow-900 font-semibold rounded">verb</span>
@@ -3958,6 +4027,30 @@ function App() {
                         />
                       </div>
 
+                      {/* Word Bank Type (Teil 2 Sprachbausteine) */}
+                      {currentQuestion.type === 'word-bank' && currentQuestion.context && (() => {
+                        try {
+                          const wordBankData = JSON.parse(currentQuestion.context) as WordBankData;
+                          return (
+                            <WordBankQuestion
+                              passage={wordBankData.passage}
+                              wordList={wordBankData.wordList}
+                              gapAnswers={wordBankData.gapAnswers}
+                              answers={wordBankAnswers}
+                              onAnswerChange={(newAnswers) => {
+                                setWordBankAnswers(newAnswers);
+                                // Also update userAnswer for checkAnswer to use
+                                setUserAnswer(JSON.stringify(newAnswers));
+                              }}
+                              feedback={feedback ? (feedback.correct ? 'correct' : 'incorrect') : null}
+                              showExplanations={feedback !== null}
+                            />
+                          );
+                        } catch {
+                          return <p className="text-red-500">Error loading word bank data</p>;
+                        }
+                      })()}
+
                       {/* Dialogue Practice Type */}
                       {currentQuestion.type === 'dialogue' && currentQuestion.context && (
                         <div>
@@ -4253,10 +4346,10 @@ function App() {
                           {!['match', 'order', 'cloze'].includes(currentQuestion.type) && (
                             <button
                               onClick={checkAnswer}
-                              disabled={!userAnswer.trim()}
+                              disabled={!userAnswer.trim() && currentQuestion.type !== 'word-bank'}
                               className="flex-1 bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed font-medium"
                             >
-                              Check Answer
+                              {currentQuestion.type === 'word-bank' ? 'Check All Answers' : 'Check Answer'}
                             </button>
                           )}
                           <button
@@ -4533,7 +4626,26 @@ das Kind >> den Kindern
             <div className="bg-white rounded-lg shadow-xl max-w-md w-full">
               <div className="p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-2xl font-bold text-gray-800">{selectedWord.word}</h3>
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-2xl font-bold text-gray-800">{selectedWord.word}</h3>
+                    {/* Gender indicator */}
+                    {(() => {
+                      const gender = getVocabGender(selectedWord);
+                      const genderBadges = {
+                        masculine: { text: 'der', class: 'bg-blue-100 text-blue-800 border-blue-300' },
+                        feminine: { text: 'die', class: 'bg-pink-100 text-pink-800 border-pink-300' },
+                        neuter: { text: 'das', class: 'bg-green-100 text-green-800 border-green-300' },
+                        dative: { text: 'dem', class: 'bg-purple-100 text-purple-800 border-purple-300' },
+                        none: { text: 'verb/other', class: 'bg-yellow-100 text-yellow-800 border-yellow-300' }
+                      };
+                      const badge = genderBadges[gender];
+                      return (
+                        <span className={`px-2 py-1 text-xs font-bold rounded border ${badge.class}`}>
+                          {badge.text}
+                        </span>
+                      );
+                    })()}
+                  </div>
                   <button
                     onClick={() => setShowVocabModal(false)}
                     className="text-gray-500 hover:text-gray-700"
@@ -4549,16 +4661,51 @@ das Kind >> den Kindern
                   </div>
                   
                   <div>
-                    <h4 className="text-sm font-semibold text-gray-600 mb-2">Forms:</h4>
+                    <h4 className="text-sm font-semibold text-gray-600 mb-2">All Forms (Cases & Usage):</h4>
                     <div className="flex flex-wrap gap-2">
-                      {selectedWord.forms.map((form, idx) => (
-                        <span
-                          key={idx}
-                          className="px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full text-sm font-medium border border-indigo-200"
-                        >
-                          {form}
-                        </span>
-                      ))}
+                      {selectedWord.forms.map((form, idx) => {
+                        // Color-code based on case/form type
+                        let colorClass = 'bg-gray-100 text-gray-700 border-gray-300';
+                        const formLower = form.toLowerCase();
+                        
+                        if (formLower.startsWith('der ') || formLower.startsWith('das ') || formLower.startsWith('die ') || formLower.includes(' ist')) {
+                          // Nominative
+                          colorClass = 'bg-blue-50 text-blue-800 border-blue-300';
+                        } else if (formLower.startsWith('des ') || formLower.startsWith('einer ') || formLower.startsWith('eines ')) {
+                          // Genitive
+                          colorClass = 'bg-purple-50 text-purple-800 border-purple-300';
+                        } else if (formLower.startsWith('dem ') || formLower.startsWith('der ') && formLower.includes('dat') || formLower.includes('einem') || formLower.includes('meiner') || formLower.includes('meinem') || formLower.includes('den ') && (formLower.includes('n') || formLower.includes('ern'))) {
+                          // Dative
+                          colorClass = 'bg-orange-50 text-orange-800 border-orange-300';
+                        } else if (formLower.startsWith('den ') || formLower.startsWith('einen ') || formLower.includes('acc')) {
+                          // Accusative
+                          colorClass = 'bg-teal-50 text-teal-800 border-teal-300';
+                        } else if (formLower.includes('plural') || formLower.includes('die ') && (formLower.includes('en') || formLower.includes('er') || formLower.includes('e'))) {
+                          // Plural forms
+                          colorClass = 'bg-pink-50 text-pink-800 border-pink-300';
+                        }
+                        
+                        return (
+                          <span
+                            key={idx}
+                            className={`px-3 py-1 rounded-full text-sm font-medium border ${colorClass}`}
+                          >
+                            {form}
+                          </span>
+                        );
+                      })}
+                    </div>
+                  </div>
+                  
+                  {/* Color Legend */}
+                  <div className="pt-3 border-t border-gray-200">
+                    <h4 className="text-xs font-semibold text-gray-500 mb-2">Color Key:</h4>
+                    <div className="flex flex-wrap gap-2 text-xs">
+                      <span className="px-2 py-0.5 bg-blue-50 text-blue-700 rounded border border-blue-200">Nominativ</span>
+                      <span className="px-2 py-0.5 bg-teal-50 text-teal-700 rounded border border-teal-200">Akkusativ</span>
+                      <span className="px-2 py-0.5 bg-orange-50 text-orange-700 rounded border border-orange-200">Dativ</span>
+                      <span className="px-2 py-0.5 bg-purple-50 text-purple-700 rounded border border-purple-200">Genitiv</span>
+                      <span className="px-2 py-0.5 bg-pink-50 text-pink-700 rounded border border-pink-200">Plural</span>
                     </div>
                   </div>
                 </div>

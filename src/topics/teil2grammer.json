@@ -774,5 +774,467 @@
       "details": "Even if unsure, guess! You have a 1-in-15 chance, better than 0."
     }
   ],
+  "vocabulary": [
+    {
+      "word": "Bewegung",
+      "forms": ["die Bewegung", "der Bewegung", "Bewegung"],
+      "meaning": "movement/exercise (feminine)"
+    },
+    {
+      "word": "Gesundheit",
+      "forms": ["die Gesundheit", "der Gesundheit", "Gesundheit"],
+      "meaning": "health (feminine)"
+    },
+    {
+      "word": "Experten",
+      "forms": ["die Experten", "der Experten", "den Experten", "Experten", "der Experte"],
+      "meaning": "experts (masculine plural)"
+    },
+    {
+      "word": "Training",
+      "forms": ["das Training", "des Trainings", "dem Training", "Training", "ein Training"],
+      "meaning": "training/workout (neuter)"
+    },
+    {
+      "word": "Fitnessstudio",
+      "forms": ["das Fitnessstudio", "des Fitnessstudios", "im Fitnessstudio"],
+      "meaning": "gym (neuter)"
+    },
+    {
+      "word": "Treppe",
+      "forms": ["die Treppe", "der Treppe", "die Treppen", "Treppe"],
+      "meaning": "stairs (feminine)"
+    },
+    {
+      "word": "Aufzug",
+      "forms": ["der Aufzug", "des Aufzugs", "dem Aufzug", "den Aufzug"],
+      "meaning": "elevator (masculine)"
+    },
+    {
+      "word": "Unterschied",
+      "forms": ["der Unterschied", "des Unterschieds", "dem Unterschied", "einen Unterschied"],
+      "meaning": "difference (masculine)"
+    },
+    {
+      "word": "Möglichkeit",
+      "forms": ["die Möglichkeit", "der Möglichkeit", "die Möglichkeiten", "eine Möglichkeit"],
+      "meaning": "possibility/opportunity (feminine)"
+    },
+    {
+      "word": "Stress",
+      "forms": ["der Stress", "des Stresses", "dem Stress", "mit Stress"],
+      "meaning": "stress (masculine)"
+    },
+    {
+      "word": "Vorteil",
+      "forms": ["der Vorteil", "des Vorteils", "dem Vorteil", "die Vorteile"],
+      "meaning": "advantage (masculine)"
+    },
+    {
+      "word": "Nachteil",
+      "forms": ["der Nachteil", "des Nachteils", "die Nachteile"],
+      "meaning": "disadvantage (masculine)"
+    },
+    {
+      "word": "Arbeitswelt",
+      "forms": ["die Arbeitswelt", "der Arbeitswelt"],
+      "meaning": "working world (feminine)"
+    },
+    {
+      "word": "Digitalisierung",
+      "forms": ["die Digitalisierung", "der Digitalisierung"],
+      "meaning": "digitalization (feminine)"
+    },
+    {
+      "word": "Angst",
+      "forms": ["die Angst", "der Angst", "Angst haben"],
+      "meaning": "fear/anxiety (feminine)"
+    },
+    {
+      "word": "Job",
+      "forms": ["der Job", "des Jobs", "dem Job", "die Jobs", "neue Jobs"],
+      "meaning": "job (masculine)"
+    },
+    {
+      "word": "Umgang",
+      "forms": ["der Umgang", "des Umgangs", "den Umgang"],
+      "meaning": "handling/dealing with (masculine)"
+    },
+    {
+      "word": "Arbeitszeit",
+      "forms": ["die Arbeitszeit", "der Arbeitszeit", "die Arbeitszeiten"],
+      "meaning": "working hours (feminine)"
+    },
+    {
+      "word": "Veränderung",
+      "forms": ["die Veränderung", "der Veränderung", "die Veränderungen"],
+      "meaning": "change (feminine)"
+    },
+    {
+      "word": "Schulung",
+      "forms": ["die Schulung", "der Schulung", "die Schulungen"],
+      "meaning": "training course (feminine)"
+    },
+    {
+      "word": "Weiterbildung",
+      "forms": ["die Weiterbildung", "der Weiterbildung", "die Weiterbildungen"],
+      "meaning": "further education (feminine)"
+    },
+    {
+      "word": "Anschluss",
+      "forms": ["der Anschluss", "des Anschlusses", "den Anschluss"],
+      "meaning": "connection (masculine)"
+    },
+    {
+      "word": "Mitarbeiter",
+      "forms": ["der Mitarbeiter", "des Mitarbeiters", "die Mitarbeiter", "den Mitarbeitern"],
+      "meaning": "employee (masculine)"
+    },
+    {
+      "word": "Unternehmen",
+      "forms": ["das Unternehmen", "des Unternehmens", "die Unternehmen"],
+      "meaning": "company (neuter)"
+    },
+    {
+      "word": "Wandel",
+      "forms": ["der Wandel", "des Wandels", "den Wandel", "digitalen Wandel"],
+      "meaning": "change (masculine)"
+    },
+    {
+      "word": "Rolle",
+      "forms": ["die Rolle", "der Rolle", "eine Rolle spielen"],
+      "meaning": "role (feminine)"
+    },
+    {
+      "word": "Bedeutung",
+      "forms": ["die Bedeutung", "der Bedeutung"],
+      "meaning": "meaning/importance (feminine)"
+    },
+    {
+      "word": "Umwelt",
+      "forms": ["die Umwelt", "der Umwelt", "für die Umwelt"],
+      "meaning": "environment (feminine)"
+    },
+    {
+      "word": "Verkehrsmittel",
+      "forms": ["das Verkehrsmittel", "die Verkehrsmittel", "öffentliche Verkehrsmittel"],
+      "meaning": "means of transport (neuter)"
+    },
+    {
+      "word": "Beitrag",
+      "forms": ["der Beitrag", "des Beitrags", "einen Beitrag"],
+      "meaning": "contribution (masculine)"
+    },
+    {
+      "word": "Umweltschutz",
+      "forms": ["der Umweltschutz", "des Umweltschutzes", "zum Umweltschutz"],
+      "meaning": "environmental protection (masculine)"
+    },
+    {
+      "word": "Kontakt",
+      "forms": ["der Kontakt", "des Kontakts", "in Kontakt bleiben"],
+      "meaning": "contact (masculine)"
+    },
+    {
+      "word": "Netzwerk",
+      "forms": ["das Netzwerk", "des Netzwerks", "die Netzwerke", "soziale Netzwerke"],
+      "meaning": "network (neuter)"
+    },
+    {
+      "word": "Datenschutz",
+      "forms": ["der Datenschutz", "des Datenschutzes"],
+      "meaning": "data protection (masculine)"
+    },
+    {
+      "word": "Nutzer",
+      "forms": ["der Nutzer", "des Nutzers", "die Nutzer", "den Nutzern"],
+      "meaning": "user (masculine)"
+    },
+    {
+      "word": "Angebot",
+      "forms": ["das Angebot", "des Angebots", "die Angebote", "dieses Angebot"],
+      "meaning": "offer (neuter)"
+    },
+    {
+      "word": "Nachfrage",
+      "forms": ["die Nachfrage", "der Nachfrage"],
+      "meaning": "demand (feminine)"
+    },
+    {
+      "word": "Ware",
+      "forms": ["die Ware", "der Ware", "die Waren"],
+      "meaning": "goods (feminine)"
+    },
+    {
+      "word": "Lieferung",
+      "forms": ["die Lieferung", "der Lieferung", "die Lieferungen"],
+      "meaning": "delivery (feminine)"
+    },
+    {
+      "word": "nehmen",
+      "forms": ["nehmen", "nimmt", "nahm", "genommen", "die Treppe nehmen"],
+      "meaning": "to take"
+    },
+    {
+      "word": "machen",
+      "forms": ["machen", "macht", "machte", "gemacht", "einen Unterschied machen"],
+      "meaning": "to make/do"
+    },
+    {
+      "word": "umgehen",
+      "forms": ["umgehen", "geht um", "umging", "umgegangen", "mit Stress umgehen"],
+      "meaning": "to deal with"
+    },
+    {
+      "word": "bleiben",
+      "forms": ["bleiben", "bleibt", "blieb", "geblieben", "aktiv bleiben", "in Kontakt bleiben"],
+      "meaning": "to stay/remain"
+    },
+    {
+      "word": "spielen",
+      "forms": ["spielen", "spielt", "spielte", "gespielt", "eine Rolle spielen"],
+      "meaning": "to play"
+    },
+    {
+      "word": "einteilen",
+      "forms": ["einteilen", "teilt ein", "eingeteilt", "Arbeitszeit einteilen"],
+      "meaning": "to divide/schedule"
+    },
+    {
+      "word": "vorbereiten",
+      "forms": ["vorbereiten", "bereitet vor", "vorbereitet", "sich vorbereiten auf"],
+      "meaning": "to prepare"
+    },
+    {
+      "word": "verlieren",
+      "forms": ["verlieren", "verliert", "verlor", "verloren", "den Anschluss verlieren"],
+      "meaning": "to lose"
+    },
+    {
+      "word": "nutzen",
+      "forms": ["nutzen", "nutzt", "nutzte", "genutzt", "Chancen nutzen"],
+      "meaning": "to use"
+    },
+    {
+      "word": "verzichten",
+      "forms": ["verzichten", "verzichtet", "verzichten auf"],
+      "meaning": "to do without"
+    },
+    {
+      "word": "steigen",
+      "forms": ["steigen", "steigt", "stieg", "gestiegen"],
+      "meaning": "to rise/increase"
+    },
+    {
+      "word": "sinken",
+      "forms": ["sinken", "sinkt", "sank", "gesunken"],
+      "meaning": "to decrease/fall"
+    },
+    {
+      "word": "wachsen",
+      "forms": ["wachsen", "wächst", "wuchs", "gewachsen", "weiter wachsen"],
+      "meaning": "to grow"
+    },
+    {
+      "word": "leisten",
+      "forms": ["leisten", "leistet", "geleistet", "einen Beitrag leisten"],
+      "meaning": "to accomplish/contribute"
+    },
+    {
+      "word": "bieten",
+      "forms": ["bieten", "bietet", "bot", "geboten"],
+      "meaning": "to offer"
+    },
+    {
+      "word": "stehen",
+      "forms": ["stehen", "steht", "stand", "gestanden", "zur Verfügung stehen"],
+      "meaning": "to stand/be available"
+    },
+    {
+      "word": "liegen",
+      "forms": ["liegen", "liegt", "lag", "gelegen", "auf der Hand liegen"],
+      "meaning": "to lie/be located"
+    },
+    {
+      "word": "dennoch",
+      "forms": ["dennoch", "Dennoch"],
+      "meaning": "nevertheless"
+    },
+    {
+      "word": "jedoch",
+      "forms": ["jedoch", "Jedoch"],
+      "meaning": "however"
+    },
+    {
+      "word": "allerdings",
+      "forms": ["allerdings", "Allerdings"],
+      "meaning": "however/though"
+    },
+    {
+      "word": "obwohl",
+      "forms": ["obwohl", "Obwohl"],
+      "meaning": "although"
+    },
+    {
+      "word": "sondern",
+      "forms": ["sondern", "nicht nur...sondern auch"],
+      "meaning": "but rather"
+    },
+    {
+      "word": "daher",
+      "forms": ["daher", "Daher"],
+      "meaning": "therefore"
+    },
+    {
+      "word": "zudem",
+      "forms": ["zudem", "Zudem"],
+      "meaning": "moreover"
+    },
+    {
+      "word": "insgesamt",
+      "forms": ["insgesamt", "Insgesamt"],
+      "meaning": "overall"
+    },
+    {
+      "word": "schließlich",
+      "forms": ["schließlich", "Schließlich"],
+      "meaning": "finally/after all"
+    },
+    {
+      "word": "aktiv",
+      "forms": ["aktiv", "aktive", "aktiven", "aktiver", "aktiv bleiben"],
+      "meaning": "active"
+    },
+    {
+      "word": "schnell",
+      "forms": ["schnell", "schnelle", "schnellen", "schneller", "am schnellsten"],
+      "meaning": "fast/quick"
+    },
+    {
+      "word": "flexibel",
+      "forms": ["flexibel", "flexible", "flexiblen", "flexibler"],
+      "meaning": "flexible"
+    },
+    {
+      "word": "wichtig",
+      "forms": ["wichtig", "wichtige", "wichtigen", "wichtiger", "am wichtigsten"],
+      "meaning": "important"
+    },
+    {
+      "word": "notwendig",
+      "forms": ["notwendig", "notwendige", "notwendigen"],
+      "meaning": "necessary"
+    },
+    {
+      "word": "möglich",
+      "forms": ["möglich", "mögliche", "möglichen"],
+      "meaning": "possible"
+    },
+    {
+      "word": "einfach",
+      "forms": ["einfach", "einfache", "einfachen", "einfacher"],
+      "meaning": "simple/easy"
+    },
+    {
+      "word": "digital",
+      "forms": ["digital", "digitale", "digitalen", "digitaler"],
+      "meaning": "digital"
+    },
+    {
+      "word": "öffentlich",
+      "forms": ["öffentlich", "öffentliche", "öffentlichen", "öffentlicher"],
+      "meaning": "public"
+    },
+    {
+      "word": "regelmäßig",
+      "forms": ["regelmäßig", "regelmäßige", "regelmäßigen"],
+      "meaning": "regular(ly)"
+    },
+    {
+      "word": "täglich",
+      "forms": ["täglich", "tägliche", "täglichen"],
+      "meaning": "daily"
+    },
+    {
+      "word": "zunehmend",
+      "forms": ["zunehmend", "zunehmende", "zunehmenden"],
+      "meaning": "increasingly"
+    },
+    {
+      "word": "besonders",
+      "forms": ["besonders", "besondere", "besonderen", "besonderer"],
+      "meaning": "especially/particular"
+    },
+    {
+      "word": "weltweit",
+      "forms": ["weltweit", "weltweite", "weltweiten"],
+      "meaning": "worldwide"
+    },
+    {
+      "word": "kostenlos",
+      "forms": ["kostenlos", "kostenlose", "kostenlosen"],
+      "meaning": "free (of charge)"
+    },
+    {
+      "word": "auf",
+      "forms": ["auf", "auf den", "auf die", "auf das", "auf dem", "auf der"],
+      "meaning": "on/onto (+ accusative/dative)"
+    },
+    {
+      "word": "für",
+      "forms": ["für", "für den", "für die", "für das"],
+      "meaning": "for (+ accusative)"
+    },
+    {
+      "word": "mit",
+      "forms": ["mit", "mit dem", "mit der", "mit den"],
+      "meaning": "with (+ dative)"
+    },
+    {
+      "word": "bei",
+      "forms": ["bei", "bei dem", "bei der", "beim"],
+      "meaning": "at/with (+ dative)"
+    },
+    {
+      "word": "von",
+      "forms": ["von", "von dem", "von der", "vom"],
+      "meaning": "from/of (+ dative)"
+    },
+    {
+      "word": "zu",
+      "forms": ["zu", "zu dem", "zu der", "zum", "zur"],
+      "meaning": "to (+ dative)"
+    },
+    {
+      "word": "durch",
+      "forms": ["durch", "durch den", "durch die", "durch das"],
+      "meaning": "through (+ accusative)"
+    },
+    {
+      "word": "Art",
+      "forms": ["die Art", "der Art", "eine Art"],
+      "meaning": "type/kind (feminine)"
+    },
+    {
+      "word": "Schutz",
+      "forms": ["der Schutz", "des Schutzes", "dem Schutz", "besseren Schutz"],
+      "meaning": "protection (masculine)"
+    },
+    {
+      "word": "Preis",
+      "forms": ["der Preis", "des Preises", "die Preise", "den Preisen"],
+      "meaning": "price (masculine)"
+    },
+    {
+      "word": "Einkauf",
+      "forms": ["der Einkauf", "des Einkaufs", "beim Einkauf"],
+      "meaning": "shopping (masculine)"
+    },
+    {
+      "word": "Markt",
+      "forms": ["der Markt", "des Marktes", "dem Markt", "auf dem Markt"],
+      "meaning": "market (masculine)"
+    }
+  ],
   "final_message": "Practice all 8 exercises. Focus on recognizing fixed expressions - they appear in EVERY exam! Viel Erfolg am 8. Januar! 🍀"
 }

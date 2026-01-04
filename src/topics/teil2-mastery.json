@@ -1,0 +1,1469 @@
+{
+  "topic": {
+    "title": "telc B1 Teil 2 MASTERY - Smart Learning System",
+    "description": "A 5-stage progressive system to master Sprachbausteine Teil 2. Instead of overwhelming full texts, learn the PATTERNS and STRATEGIES that guarantee success. 95% of Teil 2 gaps follow predictable rules!",
+    "exam_date": "January 8, 2026",
+    "methodology": "Pattern Recognition → Fixed Expressions → Grammar Signals → Elimination → Application"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "name": "🎯 Stage 1: Word Categories - Instant Recognition",
+      "description": "The FIRST skill: Instantly categorize each word. In the exam, spend 1 minute sorting the 15 words into categories. This eliminates 80% of wrong choices immediately!\n\n**Categories:**\n- CONJUNCTIONS (weil, obwohl, wenn, dass, ob, nachdem, bevor, während, damit, sondern, aber, und, oder)\n- VERBS (infinitives: sein, haben, werden, machen, gehen, kommen, nehmen, geben)\n- NOUNS (look for capital letters or article patterns)\n- ADJECTIVES (describing words: wichtig, möglich, nötig, schwierig)\n- PREPOSITIONS (für, mit, bei, nach, zu, von, aus, an, auf, über, um)\n- ADVERBS (deshalb, trotzdem, jedoch, außerdem, dabei)",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Categorize: 'weil' - What type of word is this?",
+          "context": "Conjunction (subordinate), Verb, Noun, Preposition",
+          "answer": "Conjunction (subordinate)",
+          "explanation": "'weil' = because. It's a SUBORDINATE CONJUNCTION - sends verb to END. Same group: obwohl, wenn, dass, ob, nachdem, bevor."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'deshalb' - What type of word is this?",
+          "context": "Conjunction (subordinate), Adverb/Connector, Verb, Preposition",
+          "answer": "Adverb/Connector",
+          "explanation": "'deshalb' = therefore. It's an ADVERB/CONNECTOR - verb stays position 2. Same group: trotzdem, jedoch, außerdem, dennoch."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'Training' - What type of word is this?",
+          "context": "Verb, Adjective, Noun, Conjunction",
+          "answer": "Noun",
+          "explanation": "'Training' is a NOUN (capital letter!). After articles (ein, das, dem) you need a noun. das Training = the training."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'sondern' - What type of word is this?",
+          "context": "Subordinate conjunction, Coordinating conjunction, Preposition, Adverb",
+          "answer": "Coordinating conjunction",
+          "explanation": "'sondern' = but rather. ONLY used after negation: 'nicht X, sondern Y'. It's coordinating (verb position 2)."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'umgehen' - What type of word is this?",
+          "context": "Noun, Adjective, Verb (infinitive), Preposition",
+          "answer": "Verb (infinitive)",
+          "explanation": "'umgehen' = to deal with. It's a VERB INFINITIVE. Look for: können, müssen, sollen, zu + [VERB]."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'aktiv' - What type of word is this?",
+          "context": "Noun, Adjective, Verb, Adverb",
+          "answer": "Adjective",
+          "explanation": "'aktiv' = active. It's an ADJECTIVE. Often after 'sein/bleiben': 'aktiv bleiben' = stay active."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'Möglichkeit' - What type of word is this?",
+          "context": "Verb, Adjective, Noun, Adverb",
+          "answer": "Noun",
+          "explanation": "'Möglichkeit' = possibility (feminine noun). Capital letter = NOUN. die Möglichkeit, eine Möglichkeit."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'jedoch' - What type of word is this?",
+          "context": "Subordinate conjunction, Adverb/Connector, Noun, Verb",
+          "answer": "Adverb/Connector",
+          "explanation": "'jedoch' = however. ADVERB/CONNECTOR like 'trotzdem', 'dennoch'. Verb stays position 2."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'nehmen' - What type of word is this?",
+          "context": "Noun, Adjective, Verb (infinitive), Preposition",
+          "answer": "Verb (infinitive)",
+          "explanation": "'nehmen' = to take. VERB INFINITIVE. Fixed: 'die Treppe nehmen', 'Platz nehmen', 'Abschied nehmen'."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'Obwohl' - What type of word is this?",
+          "context": "Adverb, Subordinate conjunction, Preposition, Noun",
+          "answer": "Subordinate conjunction",
+          "explanation": "'Obwohl' = although. SUBORDINATE CONJUNCTION - verb goes to END! Shows CONTRAST. 'Obwohl es regnet, gehe ich.'"
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'Unterschied' - What type of word is this?",
+          "context": "Verb, Noun, Adjective, Adverb",
+          "answer": "Noun",
+          "explanation": "'Unterschied' = difference (masculine noun). Capital = NOUN. 'einen Unterschied machen' = make a difference."
+        },
+        {
+          "type": "choice",
+          "text": "Categorize: 'Wenn' - What type of word is this?",
+          "context": "Adverb, Subordinate conjunction, Preposition, Noun",
+          "answer": "Subordinate conjunction",
+          "explanation": "'Wenn' = if/when. SUBORDINATE CONJUNCTION - verb to END. 'Wenn ich Zeit habe, komme ich.' (If I have time...)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "🔥 Stage 2A: Fixed Expressions - VERBS (CRITICAL!)",
+      "description": "These verb combinations appear in EVERY exam! Memorize them - they're FREE points!\n\n**TOP 15 Verb Expressions:**\n1. einen Unterschied MACHEN\n2. die Treppe NEHMEN\n3. Platz NEHMEN\n4. eine Rolle SPIELEN\n5. zur Verfügung STEHEN\n6. in Kontakt BLEIBEN\n7. Bescheid SAGEN/GEBEN\n8. mit etwas UMGEHEN\n9. Angst HABEN\n10. Spaß MACHEN\n11. Erfolg HABEN\n12. sich Sorgen MACHEN\n13. eine Entscheidung TREFFEN\n14. den Anschluss VERLIEREN\n15. Rücksicht NEHMEN auf",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Kleine Änderungen können einen großen ___ machen.",
+          "context": "Unterschied, Möglichkeit, Vorteil, Erfolg",
+          "answer": "Unterschied",
+          "explanation": "FIXED: 'einen Unterschied MACHEN' = make a difference. This appears in almost every exam!"
+        },
+        {
+          "type": "choice",
+          "text": "Man kann die Treppe statt den Aufzug ___.",
+          "context": "gehen, nehmen, steigen, kommen",
+          "answer": "nehmen",
+          "explanation": "FIXED: 'die Treppe NEHMEN' = take the stairs. NOT 'gehen' or 'steigen'!"
+        },
+        {
+          "type": "choice",
+          "text": "Wer regelmäßig Sport treibt, kann besser mit Stress ___.",
+          "context": "umgehen, machen, leben, arbeiten",
+          "answer": "umgehen",
+          "explanation": "FIXED: 'mit etwas UMGEHEN' = deal with something. 'mit Stress umgehen' = deal with stress."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen haben ___, ihren Job zu verlieren.",
+          "context": "Angst, Sorge, Problem, Schwierigkeit",
+          "answer": "Angst",
+          "explanation": "FIXED: 'Angst HABEN, dass/zu...' = be afraid that/to... Very common in Teil 2!"
+        },
+        {
+          "type": "choice",
+          "text": "Mit Freunden in ___ zu bleiben ist wichtig.",
+          "context": "Kontakt, Verbindung, Nähe, Beziehung",
+          "answer": "Kontakt",
+          "explanation": "FIXED: 'in Kontakt BLEIBEN mit' = stay in contact with. Super common expression!"
+        },
+        {
+          "type": "choice",
+          "text": "Bewegung spielt eine wichtige ___ für die Gesundheit.",
+          "context": "Rolle, Teil, Funktion, Bedeutung",
+          "answer": "Rolle",
+          "explanation": "FIXED: 'eine Rolle SPIELEN' = play a role. 'eine wichtige Rolle spielen' = play an important role."
+        },
+        {
+          "type": "choice",
+          "text": "Um den Anschluss nicht zu ___, muss man sich weiterbilden.",
+          "context": "verlieren, verpassen, vergessen, versäumen",
+          "answer": "verlieren",
+          "explanation": "FIXED: 'den Anschluss VERLIEREN' = fall behind/lose connection. Common in work/education texts."
+        },
+        {
+          "type": "choice",
+          "text": "Kannst du mir bitte ___sagen, wann du kommst?",
+          "context": "Bescheid, Information, Nachricht, Antwort",
+          "answer": "Bescheid",
+          "explanation": "FIXED: 'Bescheid SAGEN/GEBEN' = let someone know. 'Sag mir Bescheid!' = Let me know!"
+        },
+        {
+          "type": "choice",
+          "text": "Sport macht nicht nur fit, sondern auch ___.",
+          "context": "Spaß, Freude, glücklich, gut",
+          "answer": "Spaß",
+          "explanation": "FIXED: 'Spaß MACHEN' = be fun. 'Das macht Spaß!' = That's fun!"
+        },
+        {
+          "type": "choice",
+          "text": "Er muss eine wichtige ___ treffen.",
+          "context": "Entscheidung, Wahl, Auswahl, Bestimmung",
+          "answer": "Entscheidung",
+          "explanation": "FIXED: 'eine Entscheidung TREFFEN' = make a decision. Very common in Teil 2!"
+        },
+        {
+          "type": "choice",
+          "text": "Bitte nehmen Sie ___!",
+          "context": "Platz, Sitz, Stuhl, Ort",
+          "answer": "Platz",
+          "explanation": "FIXED: 'Platz NEHMEN' = take a seat. Formal expression, common in letters/emails."
+        },
+        {
+          "type": "choice",
+          "text": "Das steht Ihnen zur ___ .",
+          "context": "Verfügung, Möglichkeit, Auswahl, Wahl",
+          "answer": "Verfügung",
+          "explanation": "FIXED: 'zur Verfügung STEHEN' = be available. 'Ich stehe Ihnen zur Verfügung' = I'm at your disposal."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "🔥 Stage 2B: Fixed Expressions - NICHT...SONDERN",
+      "description": "This pattern appears in EVERY exam! It's a guaranteed point if you know it.\n\n**THE RULE:**\n- 'nicht nur X, SONDERN auch Y' = not only X, but also Y\n- 'nicht X, SONDERN Y' = not X, but rather Y\n- After 'nicht' + contrast → ALWAYS 'sondern' (never 'aber'!)\n\n**TRAP:** 'aber' is for simple contrast WITHOUT negation!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Sport ist nicht nur gut für den Körper, ___ auch für die Seele.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "FIXED: 'nicht nur..., SONDERN auch' = not only... but also. ALWAYS 'sondern' after 'nicht nur'!"
+        },
+        {
+          "type": "choice",
+          "text": "Er isst nicht Fleisch, ___ nur Gemüse.",
+          "context": "sondern, aber, und, doch",
+          "answer": "sondern",
+          "explanation": "FIXED: 'nicht X, SONDERN Y' = not X, but rather Y. Negation + contrast = sondern!"
+        },
+        {
+          "type": "choice",
+          "text": "Das ist nicht teuer, ___ sehr günstig.",
+          "context": "sondern, aber, doch, jedoch",
+          "answer": "sondern",
+          "explanation": "'nicht teuer, SONDERN günstig' - direct contrast after negation = sondern!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie arbeitet nicht in Berlin, ___ in München.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "'nicht Berlin, SONDERN München' - replacing one thing with another after negation."
+        },
+        {
+          "type": "choice",
+          "text": "Ich trinke nicht Kaffee, ___ Tee.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "Classic pattern: 'nicht A, SONDERN B' - I don't drink coffee, but rather tea."
+        },
+        {
+          "type": "choice",
+          "text": "Das Problem liegt nicht bei dir, ___ bei mir.",
+          "context": "sondern, aber, doch, jedoch",
+          "answer": "sondern",
+          "explanation": "'nicht bei dir, SONDERN bei mir' - shifting from one to another after negation."
+        },
+        {
+          "type": "choice",
+          "text": "Digitalisierung bringt nicht nur Nachteile, ___ auch Vorteile.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "'nicht nur Nachteile, SONDERN auch Vorteile' - Classic 'nicht nur...sondern auch' pattern!"
+        },
+        {
+          "type": "choice",
+          "text": "TRAP QUESTION: Das Essen ist gut, ___ teuer.",
+          "context": "aber, sondern, und, doch",
+          "answer": "aber",
+          "explanation": "NO 'nicht' here! Just simple contrast = 'aber'. Good BUT expensive. Only use 'sondern' after negation!"
+        },
+        {
+          "type": "choice",
+          "text": "TRAP QUESTION: Er ist müde, ___ er arbeitet weiter.",
+          "context": "aber, sondern, und, doch",
+          "answer": "aber",
+          "explanation": "No 'nicht'! Simple contrast = 'aber'. He's tired BUT continues working."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist nicht mein Problem, ___ deins.",
+          "context": "sondern, aber, und, doch",
+          "answer": "sondern",
+          "explanation": "'nicht mein, SONDERN deins' - negation + replacement = sondern!"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "🔥 Stage 2C: Fixed Expressions - PREPOSITIONS",
+      "description": "These preposition combinations are tested constantly!\n\n**MEMORIZE THESE:**\n- wichtig/gut FÜR (+ Akk) = important/good for\n- Angst VOR (+ Dat) = fear of\n- sich interessieren FÜR (+ Akk) = be interested in\n- warten AUF (+ Akk) = wait for\n- sich freuen AUF (+ Akk) = look forward to\n- sich freuen ÜBER (+ Akk) = be happy about\n- denken AN (+ Akk) = think of\n- sich kümmern UM (+ Akk) = take care of\n- achten AUF (+ Akk) = pay attention to\n- bestehen AUS (+ Dat) = consist of",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Bewegung ist wichtig ___ die Gesundheit.",
+          "context": "für, auf, an, mit",
+          "answer": "für",
+          "explanation": "FIXED: 'wichtig FÜR' = important for. 'gut für', 'schlecht für', 'wichtig für' - always FÜR!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich interessiere mich ___ Sport.",
+          "context": "für, an, auf, über",
+          "answer": "für",
+          "explanation": "FIXED: 'sich interessieren FÜR' = be interested in. One of the most common in Teil 2!"
+        },
+        {
+          "type": "choice",
+          "text": "Wir warten ___ den Bus.",
+          "context": "auf, für, an, nach",
+          "answer": "auf",
+          "explanation": "FIXED: 'warten AUF' = wait for. NOT 'warten für'! Common mistake."
+        },
+        {
+          "type": "choice",
+          "text": "Ich freue mich ___ deinen Besuch.",
+          "context": "auf, über, für, an",
+          "answer": "auf",
+          "explanation": "FIXED: 'sich freuen AUF' = look forward to (FUTURE). 'sich freuen ÜBER' = be happy about (NOW/PAST)."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat Angst ___ der Prüfung.",
+          "context": "vor, für, über, an",
+          "answer": "vor",
+          "explanation": "FIXED: 'Angst haben VOR' + Dativ = be afraid of. 'Angst vor Spinnen' = fear of spiders."
+        },
+        {
+          "type": "choice",
+          "text": "Achten Sie ___ Ihre Gesundheit!",
+          "context": "auf, für, an, über",
+          "answer": "auf",
+          "explanation": "FIXED: 'achten AUF' = pay attention to. 'auf etwas achten' = watch out for something."
+        },
+        {
+          "type": "choice",
+          "text": "Sie denkt oft ___ ihre Familie.",
+          "context": "an, über, für, auf",
+          "answer": "an",
+          "explanation": "FIXED: 'denken AN' = think of/about. 'an jemanden denken' = think of someone."
+        },
+        {
+          "type": "choice",
+          "text": "Wer kümmert sich ___ die Kinder?",
+          "context": "um, für, über, auf",
+          "answer": "um",
+          "explanation": "FIXED: 'sich kümmern UM' = take care of. 'sich um jemanden kümmern' = look after someone."
+        },
+        {
+          "type": "choice",
+          "text": "Das Frühstück besteht ___ Brot und Kaffee.",
+          "context": "aus, von, mit, bei",
+          "answer": "aus",
+          "explanation": "FIXED: 'bestehen AUS' + Dativ = consist of. 'Das Team besteht aus 5 Personen.'"
+        },
+        {
+          "type": "choice",
+          "text": "Ich freue mich ___ das Geschenk. (I received it already)",
+          "context": "über, auf, für, an",
+          "answer": "über",
+          "explanation": "FIXED: 'sich freuen ÜBER' = be happy about (already happened). 'AUF' = future, 'ÜBER' = present/past!"
+        },
+        {
+          "type": "choice",
+          "text": "Er arbeitet ___ einer Firma in Berlin.",
+          "context": "bei, für, in, mit",
+          "answer": "bei",
+          "explanation": "FIXED: 'arbeiten BEI' + Dativ = work at (a company). 'Ich arbeite bei Siemens.'"
+        },
+        {
+          "type": "choice",
+          "text": "Das ist gut ___ deine Karriere.",
+          "context": "für, auf, an, mit",
+          "answer": "für",
+          "explanation": "FIXED: 'gut FÜR' = good for. Same pattern as 'wichtig für', 'schlecht für'."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "🧠 Stage 3: Grammar Signals - Read the Clues!",
+      "description": "The sentence TELLS you what word type is needed! Learn to read these signals:\n\n**SIGNALS:**\n- 'ein/eine/einen' before gap → NOUN needed!\n- 'der/die/das/den/dem' before gap → NOUN needed!\n- 'zu' before gap → VERB INFINITIVE needed!\n- 'können/müssen/wollen' before gap → VERB INFINITIVE needed!\n- After comma at sentence start → likely CONJUNCTION\n- 'nicht nur...' → 'sondern' coming!\n- Question word (wer, was, wann) → 'ob' or 'dass' clause possible",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Viele Menschen haben keine Zeit für ein ___ im Fitnessstudio.' What word type is needed?",
+          "context": "Noun (after 'ein'), Verb, Adjective, Conjunction",
+          "answer": "Noun (after 'ein')",
+          "explanation": "'ein' + gap = NOUN needed! 'ein Training', 'ein Problem', 'ein Vorteil'. Article signals noun!"
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Es ist wichtig, aktiv zu ___.' What word type is needed?",
+          "context": "Verb infinitive (after 'zu'), Noun, Adjective, Adverb",
+          "answer": "Verb infinitive (after 'zu')",
+          "explanation": "'zu' + gap = VERB INFINITIVE! 'zu sein', 'zu bleiben', 'zu machen'. Always infinitive after 'zu'!"
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Man kann mit Stress besser ___.' What word type is needed?",
+          "context": "Verb infinitive (after 'kann'), Noun, Adjective, Preposition",
+          "answer": "Verb infinitive (after 'kann')",
+          "explanation": "'können' + gap = VERB INFINITIVE! Modal verbs (können, müssen, sollen) need infinitive."
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: '___ man keinen Sport mag, sollte man...' What word type is needed?",
+          "context": "Conjunction (sentence start), Noun, Verb, Adverb",
+          "answer": "Conjunction (sentence start)",
+          "explanation": "Gap at sentence start with subordinate clause = CONJUNCTION! 'Wenn', 'Obwohl', 'Weil', etc."
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Sport hat nicht nur körperliche, ___ auch psychische Vorteile.' What word is needed?",
+          "context": "sondern (after 'nicht nur'), aber, und, oder",
+          "answer": "sondern (after 'nicht nur')",
+          "explanation": "'nicht nur...' = 'SONDERN auch' follows! This is a fixed pattern - 100% predictable!"
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Eine einfache ___, fit zu bleiben.' What word type is needed?",
+          "context": "Noun (after 'eine'), Verb, Adjective, Adverb",
+          "answer": "Noun (after 'eine')",
+          "explanation": "'Eine' + gap = FEMININE NOUN! 'eine Möglichkeit', 'eine Art', 'eine Chance'."
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Für ___ Erfolg ist Disziplin wichtig.' What word type is needed?",
+          "context": "Article (accusative after 'für'), Verb, Adjective, Adverb",
+          "answer": "Article (accusative after 'für')",
+          "explanation": "'für' + gap + noun = ACCUSATIVE ARTICLE needed! 'für DEN Erfolg' (masculine accusative)."
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Sie sagt, ___ sie morgen kommt.' What word is needed?",
+          "context": "dass (introduces reported speech), weil, obwohl, wenn",
+          "answer": "dass (introduces reported speech)",
+          "explanation": "'sagen/denken/wissen, DASS...' - reporting what someone said/thinks = 'dass' clause!"
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Er macht einen großen ___.' What word type is needed?",
+          "context": "Noun (after 'einen'), Verb, Adjective, Conjunction",
+          "answer": "Noun (after 'einen')",
+          "explanation": "'einen' + adjective + gap = MASCULINE NOUN! 'einen Unterschied', 'einen Fehler', 'einen Vorteil'."
+        },
+        {
+          "type": "choice",
+          "text": "SIGNAL: 'Ich frage mich, ___ das richtig ist.' What word is needed?",
+          "context": "ob (indirect yes/no question), dass, weil, wenn",
+          "answer": "ob (indirect yes/no question)",
+          "explanation": "'sich fragen, OB...' = wondering whether... Indirect yes/no questions use 'ob'!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "⚡ Stage 4: Elimination Strategy - Cross Out Wrong Options!",
+      "description": "In the exam, ELIMINATE impossible options first! This makes guessing much easier.\n\n**ELIMINATION RULES:**\n1. After article (ein/der/die) → Cross out all VERBS and CONJUNCTIONS\n2. After 'zu' → Cross out all NOUNS and CONJUNCTIONS\n3. After 'nicht nur' → Only 'sondern' possible\n4. After modal verb → Cross out all NOUNS\n5. Sentence-start gap → Likely conjunction, cross out nouns\n6. If word already used → Cross it out permanently!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Viele haben ein ___ im Fitnessstudio.' Options: a) Training b) weil c) machen d) aktiv. Cross out impossible options.",
+          "context": "Training (only noun), weil, machen, aktiv",
+          "answer": "Training (only noun)",
+          "explanation": "After 'ein' = NOUN needed! Cross out: weil (conjunction), machen (verb), aktiv (adjective). Only 'Training' works!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Es ist wichtig, fit zu ___.' Options: a) Gesundheit b) bleiben c) obwohl d) wichtig. What's possible?",
+          "context": "bleiben (only verb infinitive), Gesundheit, obwohl, wichtig",
+          "answer": "bleiben (only verb infinitive)",
+          "explanation": "After 'zu' = VERB INFINITIVE! Cross out: Gesundheit (noun), obwohl (conjunction), wichtig (adjective). Only 'bleiben'!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Sie kann gut mit Stress ___.' Options: a) Angst b) umgehen c) weil d) wichtig. What's possible?",
+          "context": "umgehen (verb after 'kann'), Angst, weil, wichtig",
+          "answer": "umgehen (verb after 'kann')",
+          "explanation": "After 'kann' = VERB INFINITIVE! Cross out: Angst (noun), weil (conjunction), wichtig (adjective). Only 'umgehen'!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Sport ist nicht nur gesund, ___ auch entspannend.' Options: a) sondern b) aber c) weil d) Training. What's needed?",
+          "context": "sondern (fixed: nicht nur...sondern), aber, weil, Training",
+          "answer": "sondern (fixed: nicht nur...sondern)",
+          "explanation": "'nicht nur...' = ONLY 'sondern' possible! This is a fixed pattern. Cross out everything else immediately!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: '___ man gesund leben will, muss man...' Options: a) Training b) aktiv c) Wenn d) Unterschied. What fits?",
+          "context": "Wenn (conjunction at start), Training, aktiv, Unterschied",
+          "answer": "Wenn (conjunction at start)",
+          "explanation": "Sentence-start gap + subordinate clause = CONJUNCTION! Cross out all nouns and adjectives. 'Wenn' (if) fits!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Das ist eine gute ___.' Options: a) sein b) obwohl c) Möglichkeit d) dennoch. What's possible?",
+          "context": "Möglichkeit (feminine noun after 'eine'), sein, obwohl, dennoch",
+          "answer": "Möglichkeit (feminine noun after 'eine')",
+          "explanation": "After 'eine' = FEMININE NOUN! Cross out: sein (verb), obwohl/dennoch (conjunctions). Only 'Möglichkeit'!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Er macht einen großen ___.' Options: a) Unterschied b) machen c) weil d) aktiv. What's possible?",
+          "context": "Unterschied (masculine noun after 'einen'), machen, weil, aktiv",
+          "answer": "Unterschied (masculine noun after 'einen')",
+          "explanation": "After 'einen' = MASCULINE ACCUSATIVE NOUN! Only 'Unterschied' is a masculine noun here!"
+        },
+        {
+          "type": "choice",
+          "text": "ELIMINATE: 'Ich weiß, ___ das schwierig ist.' Options: a) dass b) Möglichkeit c) machen d) aktiv. What's needed?",
+          "context": "dass (after wissen + clause), Möglichkeit, machen, aktiv",
+          "answer": "dass (after wissen + clause)",
+          "explanation": "'wissen, DASS...' = fixed pattern for stating facts. Only 'dass' introduces this clause!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "🎓 Stage 5A: Mini-Context Practice - Health & Fitness",
+      "description": "Now practice with SHORT texts (2-3 sentences) - much easier than full passages!\n\nTopic: Gesundheit & Fitness (appears in 40% of Teil 2 exams)",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Regelmäßige Bewegung ist wichtig ___ die Gesundheit. Experten empfehlen mindestens 30 Minuten Sport pro Tag.",
+          "context": "für, auf, mit, an",
+          "answer": "für",
+          "explanation": "'wichtig FÜR' = important for. Fixed expression! Health/fitness texts always use this."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen haben keine Zeit zum Kochen, ___ sie Fast Food essen. Das ist aber nicht gesund.",
+          "context": "deshalb, obwohl, weil, trotzdem",
+          "answer": "deshalb",
+          "explanation": "No time → RESULT: eat fast food. 'deshalb' = therefore (logical result). Main clause, verb position 2."
+        },
+        {
+          "type": "choice",
+          "text": "Sport macht nicht nur fit, ___ auch glücklich. Bewegung produziert Glückshormone.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "'nicht nur..., SONDERN auch' = not only... but also. Fixed pattern - always 'sondern'!"
+        },
+        {
+          "type": "choice",
+          "text": "Man kann die Treppe statt den Aufzug ___. Das ist eine einfache Art, mehr Bewegung zu bekommen.",
+          "context": "nehmen, gehen, steigen, laufen",
+          "answer": "nehmen",
+          "explanation": "FIXED: 'die Treppe NEHMEN' = take the stairs. Not 'gehen' or 'steigen'!"
+        },
+        {
+          "type": "choice",
+          "text": "Spazierengehen ist eine einfache ___, fit zu bleiben. Es kostet nichts und ist überall möglich.",
+          "context": "Möglichkeit, Art, Weise, Chance",
+          "answer": "Möglichkeit",
+          "explanation": "'eine Möglichkeit, zu...' = a way/possibility to... After 'eine' = feminine noun needed."
+        },
+        {
+          "type": "choice",
+          "text": "___ man Sport nicht mag, sollte man eine Aktivität finden, die Spaß macht.",
+          "context": "Wenn, Weil, Obwohl, Während",
+          "answer": "Wenn",
+          "explanation": "'Wenn' = if (conditional). 'If you don't like sport...' Introduces condition."
+        },
+        {
+          "type": "choice",
+          "text": "Wer regelmäßig Sport treibt, kann besser mit Stress ___. Das haben Studien gezeigt.",
+          "context": "umgehen, leben, arbeiten, machen",
+          "answer": "umgehen",
+          "explanation": "FIXED: 'mit Stress UMGEHEN' = deal with stress. Very common in health texts!"
+        },
+        {
+          "type": "choice",
+          "text": "Es ist wichtig, dass man aktiv ___. Bewegung hält jung und gesund.",
+          "context": "bleibt, ist, macht, hat",
+          "answer": "bleibt",
+          "explanation": "'aktiv BLEIBEN' = stay active. 'sein' would need infinitive 'ist' but that's not natural here."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "🎓 Stage 5B: Mini-Context Practice - Work & Career",
+      "description": "Topic: Arbeit & Beruf (appears in 35% of Teil 2 exams)\n\nCommon themes: Digitalisierung, Weiterbildung, Work-Life-Balance, Home Office",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Die Arbeitswelt verändert sich ___ die Digitalisierung. Viele Jobs werden automatisiert.",
+          "context": "durch, weil, für, mit",
+          "answer": "durch",
+          "explanation": "'sich verändern DURCH' = change through/because of. 'durch' + accusative for cause/means."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen haben ___, ihren Job zu verlieren. Die Automatisierung macht ihnen Sorgen.",
+          "context": "Angst, Sorge, Problem, Schwierigkeit",
+          "answer": "Angst",
+          "explanation": "FIXED: 'Angst HABEN, zu...' = be afraid to/of. Very common in work-related texts!"
+        },
+        {
+          "type": "choice",
+          "text": "Es ist wichtig, sich weiterzubilden, um den Anschluss nicht zu ___.",
+          "context": "verlieren, verpassen, vergessen, versäumen",
+          "answer": "verlieren",
+          "explanation": "FIXED: 'den Anschluss VERLIEREN' = fall behind/lose connection. Common in career texts!"
+        },
+        {
+          "type": "choice",
+          "text": "___ nicht alle die Digitalisierung positiv sehen, ist sie nicht aufzuhalten.",
+          "context": "Obwohl, Weil, Wenn, Während",
+          "answer": "Obwohl",
+          "explanation": "'Obwohl' = although. Contrast: Not everyone positive, BUT can't be stopped. Concessive clause."
+        },
+        {
+          "type": "choice",
+          "text": "Unternehmen müssen ihre Mitarbeiter ___ den digitalen Wandel vorbereiten.",
+          "context": "auf, für, mit, an",
+          "answer": "auf",
+          "explanation": "FIXED: 'sich/jdn vorbereiten AUF' = prepare for. 'auf etwas vorbereiten' with accusative."
+        },
+        {
+          "type": "choice",
+          "text": "Home Office bringt ___ mit sich. Man spart Zeit beim Pendeln.",
+          "context": "Vorteile, Möglichkeiten, Chancen, Gelegenheiten",
+          "answer": "Vorteile",
+          "explanation": "FIXED: 'Vorteile MIT SICH bringen' = bring advantages. Common expression in work texts!"
+        },
+        {
+          "type": "choice",
+          "text": "Wer ___ Umgang mit Computern beherrscht, hat gute Chancen.",
+          "context": "den, der, dem, das",
+          "answer": "den",
+          "explanation": "'der Umgang' = the handling (masculine). 'beherrschen' + accusative → 'DEN Umgang'."
+        },
+        {
+          "type": "choice",
+          "text": "Die Digitalisierung bringt nicht nur Nachteile, ___ auch viele Chancen.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "'nicht nur..., SONDERN auch' - the fixed pattern! Always 'sondern' after 'nicht nur'."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "🎓 Stage 5C: Mini-Context Practice - Daily Life",
+      "description": "Topic: Alltag & Freizeit (appears in 25% of Teil 2 exams)\n\nCommon themes: Familie, Freundschaft, Hobbys, Reisen, Einkaufen",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Mit Freunden in ___ zu bleiben ist heute dank Social Media einfacher.",
+          "context": "Kontakt, Verbindung, Nähe, Beziehung",
+          "answer": "Kontakt",
+          "explanation": "FIXED: 'in Kontakt BLEIBEN' = stay in contact. Super common expression!"
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen verbringen ihre Freizeit ___ verschiedene Weise.",
+          "context": "auf, in, mit, bei",
+          "answer": "auf",
+          "explanation": "FIXED: 'auf verschiedene Weise' = in various ways. 'auf diese Weise' = this way."
+        },
+        {
+          "type": "choice",
+          "text": "Das Internet spielt eine große ___ im täglichen Leben.",
+          "context": "Rolle, Teil, Funktion, Bedeutung",
+          "answer": "Rolle",
+          "explanation": "FIXED: 'eine Rolle SPIELEN' = play a role. 'eine große/wichtige Rolle spielen'."
+        },
+        {
+          "type": "choice",
+          "text": "___ jeder seine Freizeit anders gestaltet, ist sie wichtig für die Lebensqualität.",
+          "context": "Obwohl, Weil, Wenn, Da",
+          "answer": "Obwohl",
+          "explanation": "'Obwohl' = although. Everyone different, BUT free time is important. Concession."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen nutzen soziale Medien, ___ mit Freunden zu kommunizieren.",
+          "context": "um, für, damit, weil",
+          "answer": "um",
+          "explanation": "'um...zu + infinitive' = in order to. Purpose clause with same subject. 'um zu kommunizieren'."
+        },
+        {
+          "type": "choice",
+          "text": "Das macht viel ___. Ich mache das gern in meiner Freizeit.",
+          "context": "Spaß, Freude, Vergnügen, Glück",
+          "answer": "Spaß",
+          "explanation": "FIXED: 'Spaß MACHEN' = be fun. 'Das macht Spaß!' Very common colloquial expression."
+        },
+        {
+          "type": "choice",
+          "text": "Immer mehr Menschen ___ ihre Urlaubszeit, um neue Länder kennenzulernen.",
+          "context": "nutzen, verwenden, gebrauchen, benutzen",
+          "answer": "nutzen",
+          "explanation": "'die Zeit NUTZEN' = use/make use of time. Most natural collocation for time/opportunity."
+        },
+        {
+          "type": "choice",
+          "text": "Er interessiert sich sehr ___ Geschichte und Kultur.",
+          "context": "für, an, auf, über",
+          "answer": "für",
+          "explanation": "FIXED: 'sich interessieren FÜR' = be interested in. One of the most tested prepositions!"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "🏆 Final Challenge: Mixed Patterns",
+      "description": "Test yourself with a mix of all patterns! Can you identify the type and choose correctly?\n\nRemember:\n1. Categorize the options first\n2. Look for grammar signals\n3. Apply fixed expressions\n4. Eliminate impossible choices\n5. Trust your instincts!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Experten empfehlen, regelmäßig Sport zu ___. [SIGNAL: zu + ___]",
+          "context": "treiben, Bewegung, wichtig, weil",
+          "answer": "treiben",
+          "explanation": "SIGNAL: 'zu' + gap = VERB INFINITIVE! Only 'treiben' is a verb. 'Sport treiben' = do sports."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist ein großer ___. [SIGNAL: ein + ___]",
+          "context": "Vorteil, vorteilhaft, profitieren, deshalb",
+          "answer": "Vorteil",
+          "explanation": "SIGNAL: 'ein' + gap = NOUN! Only 'Vorteil' (advantage) is a masculine noun."
+        },
+        {
+          "type": "choice",
+          "text": "Sie lernt Deutsch, ___ sie in Deutschland arbeiten möchte. [WHY?]",
+          "context": "weil, obwohl, trotzdem, deshalb",
+          "answer": "weil",
+          "explanation": "REASON (why learning). She learns BECAUSE she wants to work there. Same direction = 'weil'."
+        },
+        {
+          "type": "choice",
+          "text": "Er arbeitet viel, ___ er erschöpft ist. [SURPRISING!]",
+          "context": "obwohl, weil, deshalb, daher",
+          "answer": "obwohl",
+          "explanation": "CONTRAST/SURPRISING! He works DESPITE being exhausted. Opposite direction = 'obwohl'."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist nicht teuer, ___ sogar sehr günstig. [nicht X, ___ Y]",
+          "context": "sondern, aber, und, doch",
+          "answer": "sondern",
+          "explanation": "FIXED: 'nicht X, SONDERN Y' - replacing after negation. Not expensive, BUT RATHER cheap."
+        },
+        {
+          "type": "choice",
+          "text": "Ich freue mich ___ das Konzert morgen. [FUTURE event]",
+          "context": "auf, über, für, an",
+          "answer": "auf",
+          "explanation": "FIXED: 'sich freuen AUF' = look forward to (FUTURE). Tomorrow = future, so 'auf'!"
+        },
+        {
+          "type": "choice",
+          "text": "___ das Wetter schlecht ist, gehen wir spazieren. [CONTRAST at start]",
+          "context": "Obwohl, Weil, Wenn, Da",
+          "answer": "Obwohl",
+          "explanation": "'Obwohl' = although. We go walking DESPITE bad weather. Contrast/concession."
+        },
+        {
+          "type": "choice",
+          "text": "Es ist wichtig, eine gute ___ zu treffen. [eine + ___ + treffen]",
+          "context": "Entscheidung, entscheiden, entscheidend, Bescheid",
+          "answer": "Entscheidung",
+          "explanation": "FIXED: 'eine Entscheidung TREFFEN' = make a decision. 'eine' = feminine noun needed."
+        },
+        {
+          "type": "choice",
+          "text": "Er wartet schon lange ___ eine Antwort. [warten + ?]",
+          "context": "auf, für, über, an",
+          "answer": "auf",
+          "explanation": "FIXED: 'warten AUF' = wait for. NOT 'warten für'! Common mistake to avoid."
+        },
+        {
+          "type": "choice",
+          "text": "Bewegung ist wichtig ___ die körperliche und geistige Gesundheit. [wichtig + ?]",
+          "context": "für, auf, mit, bei",
+          "answer": "für",
+          "explanation": "FIXED: 'wichtig FÜR' = important for. This pattern appears in almost every exam!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie kann besser mit Problemen ___. [können + ___ + mit...umgehen]",
+          "context": "umgehen, machen, haben, sein",
+          "answer": "umgehen",
+          "explanation": "FIXED: 'mit etwas UMGEHEN' = deal with something. After 'kann' = verb infinitive needed."
+        },
+        {
+          "type": "choice",
+          "text": "Das macht einen großen ___. [einen + ___ + machen]",
+          "context": "Unterschied, unterschiedlich, unterscheiden, anders",
+          "answer": "Unterschied",
+          "explanation": "FIXED: 'einen Unterschied MACHEN' = make a difference. 'einen' = masculine accusative noun."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "📝 Stage 6: Complete the Sentence - Exam Practice",
+      "description": "Now apply everything! Fill in the blanks with the correct word. These are real exam-style sentences.\n\n**Strategy:**\n1. Read the whole sentence first\n2. Identify the grammar signal\n3. Think: What CATEGORY of word fits?\n4. Choose based on meaning AND grammar",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Viele Menschen haben Angst ___ Veränderungen.",
+          "answer": "vor",
+          "explanation": "FIXED: 'Angst VOR' = fear of. NOT 'Angst von'. Memorize: Angst vor + Dativ"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat sich ___ ein neues Auto entschieden.",
+          "answer": "für",
+          "explanation": "FIXED: 'sich entscheiden FÜR' = decide in favor of. Super common in Teil 2!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich denke oft ___ meine Familie.",
+          "answer": "an",
+          "explanation": "FIXED: 'denken AN' = think about (person/thing). NOT 'denken über'!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Buch handelt ___ einem kleinen Jungen.",
+          "answer": "von",
+          "explanation": "FIXED: 'handeln VON' = be about. 'Das Buch handelt von...' = The book is about..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie hat sich ___ die Verspätung entschuldigt.",
+          "answer": "für",
+          "explanation": "FIXED: 'sich entschuldigen FÜR' = apologize for. Important exam phrase!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er kümmert sich gut ___ seine Kinder.",
+          "answer": "um",
+          "explanation": "FIXED: 'sich kümmern UM' = take care of. Very common verb-preposition combo!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wir haben lange ___ das Problem diskutiert.",
+          "answer": "über",
+          "explanation": "FIXED: 'diskutieren ÜBER' = discuss about. Also: sprechen über, reden über"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie bereitet sich ___ die Prüfung vor.",
+          "answer": "auf",
+          "explanation": "FIXED: 'sich vorbereiten AUF' = prepare for. Note: 'auf' goes with the accusative here."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Ergebnis hängt ___ vielen Faktoren ab.",
+          "answer": "von",
+          "explanation": "FIXED: 'abhängen VON' = depend on. 'Es hängt davon ab' = It depends on that."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat mich ___ seine Hilfe gebeten.",
+          "answer": "um",
+          "explanation": "FIXED: 'bitten UM' = ask for/request. 'um Hilfe bitten' = ask for help"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie träumt ___ einem eigenen Haus.",
+          "answer": "von",
+          "explanation": "FIXED: 'träumen VON' = dream of. Takes dative: 'von einem Haus'"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Kind spielt gern ___ anderen Kindern.",
+          "answer": "mit",
+          "explanation": "FIXED: 'spielen MIT' = play with. Simple but essential! Takes dative."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "🔄 Stage 7: Conjunction Mastery - Position Practice",
+      "description": "Master conjunctions by understanding where the VERB goes!\n\n**Rules:**\n- SUBORDINATE (weil, obwohl, wenn, dass, ob): Verb → END\n- COORDINATE (aber, und, oder, denn, sondern): Verb → Position 2\n- ADVERBS (deshalb, trotzdem, jedoch): Verb → Position 2 (after adverb!)",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich bleibe zu Hause, ___ ich krank bin.",
+          "context": "weil, deshalb, trotzdem, jedoch",
+          "answer": "weil",
+          "explanation": "REASON + verb at end! 'weil ich krank BIN' - verb 'bin' goes to end after 'weil'."
+        },
+        {
+          "type": "choice",
+          "text": "Er ist müde. ___ geht er früh ins Bett.",
+          "context": "Weil, Deshalb, Obwohl, Wenn",
+          "answer": "Deshalb",
+          "explanation": "Two sentences connected! 'Deshalb' = therefore. Verb position 2: 'Deshalb GEHT er...'"
+        },
+        {
+          "type": "choice",
+          "text": "Sie ist reich, ___ sie ist nicht glücklich.",
+          "context": "aber, weil, deshalb, obwohl",
+          "answer": "aber",
+          "explanation": "CONTRAST between equal sentences. 'aber' is coordinating - verb position unchanged."
+        },
+        {
+          "type": "choice",
+          "text": "___ das Wetter schön ist, machen wir einen Ausflug.",
+          "context": "Weil, Deshalb, Da, Aber",
+          "answer": "Da",
+          "explanation": "'Da' = since/because (formal). Verb goes to END: 'Da das Wetter schön IST'. Same as 'weil' but more formal."
+        },
+        {
+          "type": "choice",
+          "text": "Ich weiß nicht, ___ er morgen kommt.",
+          "context": "ob, dass, weil, wenn",
+          "answer": "ob",
+          "explanation": "INDIRECT QUESTION! 'ob' = whether. Used after 'wissen', 'fragen': 'ob er KOMMT' - verb to end."
+        },
+        {
+          "type": "choice",
+          "text": "Er sagt, ___ er keine Zeit hat.",
+          "context": "dass, ob, weil, deshalb",
+          "answer": "dass",
+          "explanation": "INDIRECT STATEMENT after 'sagen'. 'dass er keine Zeit HAT' - verb to end."
+        },
+        {
+          "type": "choice",
+          "text": "Sie kommt nicht, ___ sie muss arbeiten.",
+          "context": "weil, denn, obwohl, deshalb",
+          "answer": "denn",
+          "explanation": "'denn' = because (but COORDINATING!). Verb stays position 2: 'denn sie MUSS arbeiten'."
+        },
+        {
+          "type": "choice",
+          "text": "Es regnet stark. ___ gehen wir nicht spazieren.",
+          "context": "Weil, Deshalb, Obwohl, Wenn",
+          "answer": "Deshalb",
+          "explanation": "Two separate sentences! 'Deshalb' connects them. Verb-second: 'Deshalb GEHEN wir...'"
+        },
+        {
+          "type": "choice",
+          "text": "___ ich in Deutschland war, habe ich viel gelernt.",
+          "context": "Als, Wenn, Weil, Deshalb",
+          "answer": "Als",
+          "explanation": "'Als' = when (ONE TIME in past). 'als ich in Deutschland WAR' - verb to end."
+        },
+        {
+          "type": "choice",
+          "text": "Ich rufe dich an, ___ ich zu Hause ankomme.",
+          "context": "wenn, als, weil, ob",
+          "answer": "wenn",
+          "explanation": "'Wenn' = when (future/repeated). 'wenn ich ANKOMME' - verb to end."
+        },
+        {
+          "type": "choice",
+          "text": "Das Essen ist fertig. ___ können wir essen.",
+          "context": "Jetzt, Deshalb, Weil, Obwohl",
+          "answer": "Jetzt",
+          "explanation": "'Jetzt' = now. Time adverb + verb second: 'Jetzt KÖNNEN wir essen.'"
+        },
+        {
+          "type": "choice",
+          "text": "Er ist nicht reich, ___ er ist zufrieden.",
+          "context": "aber, sondern, weil, obwohl",
+          "answer": "aber",
+          "explanation": "CONTRAST without negation-replacement. 'aber' = but. Not 'sondern' because no 'nicht X, sondern Y'."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "⚡ Speed Round: Quick Pattern Recognition",
+      "description": "Fast practice! Identify the pattern and choose quickly. In the real exam, you have about 30 seconds per gap.\n\n**Tips for Speed:**\n- Trust your first instinct\n- Look for the signal WORD before the gap\n- Eliminate obviously wrong categories first",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Sie hat die ___, im Ausland zu studieren. [die + ___]",
+          "context": "Möglichkeit, möglich, können, wenn",
+          "answer": "Möglichkeit",
+          "explanation": "SIGNAL: 'die' + gap = feminine NOUN. 'Möglichkeit' (possibility) is feminine."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist sehr ___ für die Gesundheit. [sehr + ___]",
+          "context": "wichtig, Wichtigkeit, wegen, wichtigen",
+          "answer": "wichtig",
+          "explanation": "SIGNAL: 'sehr' + gap = ADJECTIVE. 'sehr wichtig' = very important."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat keine ___ mehr, früher aufzustehen. [keine + ___]",
+          "context": "Lust, lustig, mögen, wollen",
+          "answer": "Lust",
+          "explanation": "SIGNAL: 'keine' + gap = NOUN. 'keine Lust' = no desire/motivation."
+        },
+        {
+          "type": "choice",
+          "text": "Sie möchte einen ___ auf ihre Karriere. [einen + ___]",
+          "context": "Einfluss, beeinflussen, einflussreich, dadurch",
+          "answer": "Einfluss",
+          "explanation": "SIGNAL: 'einen' + gap = masculine NOUN. 'einen Einfluss haben' = have an influence."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat Probleme ___ dem Lernen. [Probleme + ___]",
+          "context": "mit, für, auf, über",
+          "answer": "mit",
+          "explanation": "FIXED: 'Probleme MIT' = problems with. Takes dative: 'mit dem Lernen'."
+        },
+        {
+          "type": "choice",
+          "text": "Das hat großen ___ auf die Umwelt. [großen + ___]",
+          "context": "Einfluss, beeinflussen, Effekt, stark",
+          "answer": "Einfluss",
+          "explanation": "SIGNAL: 'großen' + gap = masculine NOUN (accusative). 'großen Einfluss haben'."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bin ___ überzeugt. [bin + ___]",
+          "context": "davon, dafür, damit, daran",
+          "answer": "davon",
+          "explanation": "FIXED: 'überzeugt sein VON' → 'davon überzeugt sein' = be convinced of that."
+        },
+        {
+          "type": "choice",
+          "text": "Es ist eine gute ___. [eine + ___]",
+          "context": "Idee, gut, haben, wenn",
+          "answer": "Idee",
+          "explanation": "SIGNAL: 'eine' + gap = feminine NOUN. 'eine gute Idee' = a good idea."
+        },
+        {
+          "type": "choice",
+          "text": "Wir müssen einen ___ finden. [einen + ___]",
+          "context": "Kompromiss, kompromisslos, einigen, trotzdem",
+          "answer": "Kompromiss",
+          "explanation": "SIGNAL: 'einen' + gap = masculine NOUN. 'einen Kompromiss finden' = find a compromise."
+        },
+        {
+          "type": "choice",
+          "text": "Sie interessiert sich ___ Musik. [sich interessieren + ___]",
+          "context": "für, an, auf, über",
+          "answer": "für",
+          "explanation": "FIXED: 'sich interessieren FÜR' = be interested in. NEVER 'interessieren an'!"
+        },
+        {
+          "type": "choice",
+          "text": "Das ist eine wichtige ___. [eine + ___]",
+          "context": "Entscheidung, entscheiden, wichtig, deshalb",
+          "answer": "Entscheidung",
+          "explanation": "SIGNAL: 'eine' + gap = feminine NOUN. 'eine wichtige Entscheidung' = an important decision."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat einen großen ___ begangen. [einen + ___ + begehen]",
+          "context": "Fehler, falsch, fehlen, fehlerhaft",
+          "answer": "Fehler",
+          "explanation": "FIXED: 'einen Fehler BEGEHEN/MACHEN' = make a mistake. 'einen' = masculine noun."
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Unterschied",
+      "forms": ["der Unterschied", "des Unterschieds", "dem Unterschied", "den Unterschied", "die Unterschiede"],
+      "meaning": "difference - FIXED: 'einen Unterschied machen' = make a difference"
+    },
+    {
+      "word": "Möglichkeit",
+      "forms": ["die Möglichkeit", "der Möglichkeit", "der Möglichkeit", "die Möglichkeit", "die Möglichkeiten"],
+      "meaning": "possibility - 'eine Möglichkeit, zu...' = a way to..."
+    },
+    {
+      "word": "Vorteil",
+      "forms": ["der Vorteil", "des Vorteils", "dem Vorteil", "den Vorteil", "die Vorteile"],
+      "meaning": "advantage - 'Vorteile mit sich bringen' = bring advantages"
+    },
+    {
+      "word": "Nachteil",
+      "forms": ["der Nachteil", "des Nachteils", "dem Nachteil", "den Nachteil", "die Nachteile"],
+      "meaning": "disadvantage - opposite of Vorteil"
+    },
+    {
+      "word": "Angst",
+      "forms": ["die Angst", "der Angst", "der Angst", "die Angst", "die Ängste"],
+      "meaning": "fear - 'Angst haben vor' = be afraid of, 'Angst haben, zu...' = be afraid to"
+    },
+    {
+      "word": "Kontakt",
+      "forms": ["der Kontakt", "des Kontakts", "dem Kontakt", "den Kontakt", "die Kontakte"],
+      "meaning": "contact - 'in Kontakt bleiben' = stay in contact"
+    },
+    {
+      "word": "Rolle",
+      "forms": ["die Rolle", "der Rolle", "der Rolle", "die Rolle", "die Rollen"],
+      "meaning": "role - 'eine Rolle spielen' = play a role"
+    },
+    {
+      "word": "Entscheidung",
+      "forms": ["die Entscheidung", "der Entscheidung", "der Entscheidung", "die Entscheidung", "die Entscheidungen"],
+      "meaning": "decision - 'eine Entscheidung treffen' = make a decision"
+    },
+    {
+      "word": "Training",
+      "forms": ["das Training", "des Trainings", "dem Training", "das Training", "die Trainings"],
+      "meaning": "training/workout - 'ein Training im Fitnessstudio'"
+    },
+    {
+      "word": "Bewegung",
+      "forms": ["die Bewegung", "der Bewegung", "der Bewegung", "die Bewegung", "die Bewegungen"],
+      "meaning": "movement/exercise - 'regelmäßige Bewegung' = regular exercise"
+    },
+    {
+      "word": "Gesundheit",
+      "forms": ["die Gesundheit", "der Gesundheit", "der Gesundheit", "die Gesundheit"],
+      "meaning": "health - 'wichtig für die Gesundheit' = important for health"
+    },
+    {
+      "word": "Stress",
+      "forms": ["der Stress", "des Stresses", "dem Stress", "den Stress"],
+      "meaning": "stress - 'mit Stress umgehen' = deal with stress"
+    },
+    {
+      "word": "Anschluss",
+      "forms": ["der Anschluss", "des Anschlusses", "dem Anschluss", "den Anschluss"],
+      "meaning": "connection - 'den Anschluss verlieren' = fall behind/lose connection"
+    },
+    {
+      "word": "Bescheid",
+      "forms": ["der Bescheid", "des Bescheids", "dem Bescheid", "den Bescheid"],
+      "meaning": "notice/info - 'Bescheid sagen/geben' = let someone know"
+    },
+    {
+      "word": "Spaß",
+      "forms": ["der Spaß", "des Spaßes", "dem Spaß", "den Spaß"],
+      "meaning": "fun - 'Spaß machen' = be fun, 'Das macht Spaß!'"
+    },
+    {
+      "word": "Erfolg",
+      "forms": ["der Erfolg", "des Erfolgs", "dem Erfolg", "den Erfolg", "die Erfolge"],
+      "meaning": "success - 'Erfolg haben' = be successful"
+    },
+    {
+      "word": "Platz",
+      "forms": ["der Platz", "des Platzes", "dem Platz", "den Platz", "die Plätze"],
+      "meaning": "place/seat - 'Platz nehmen' = take a seat"
+    },
+    {
+      "word": "Verfügung",
+      "forms": ["die Verfügung", "der Verfügung", "der Verfügung", "die Verfügung"],
+      "meaning": "disposal - 'zur Verfügung stehen' = be available"
+    },
+    {
+      "word": "Weise",
+      "forms": ["die Weise", "der Weise", "der Weise", "die Weise", "die Weisen"],
+      "meaning": "way/manner - 'auf verschiedene Weise' = in various ways"
+    },
+    {
+      "word": "Art",
+      "forms": ["die Art", "der Art", "der Art", "die Art", "die Arten"],
+      "meaning": "type/kind/way - 'eine Art, zu...' = a way to..."
+    },
+    {
+      "word": "Digitalisierung",
+      "forms": ["die Digitalisierung", "der Digitalisierung", "der Digitalisierung", "die Digitalisierung"],
+      "meaning": "digitalization - common topic in work/career texts"
+    },
+    {
+      "word": "Weiterbildung",
+      "forms": ["die Weiterbildung", "der Weiterbildung", "der Weiterbildung", "die Weiterbildung"],
+      "meaning": "further education/training - important for career texts"
+    },
+    {
+      "word": "Karriere",
+      "forms": ["die Karriere", "der Karriere", "der Karriere", "die Karriere"],
+      "meaning": "career - 'gut für die Karriere'"
+    },
+    {
+      "word": "Freizeit",
+      "forms": ["die Freizeit", "der Freizeit", "der Freizeit", "die Freizeit"],
+      "meaning": "free time/leisure - 'in der Freizeit'"
+    },
+    {
+      "word": "Lebensqualität",
+      "forms": ["die Lebensqualität", "der Lebensqualität", "der Lebensqualität", "die Lebensqualität"],
+      "meaning": "quality of life"
+    },
+    {
+      "word": "Umgang",
+      "forms": ["der Umgang", "des Umgangs", "dem Umgang", "den Umgang"],
+      "meaning": "handling/dealing - 'der Umgang mit' = dealing with"
+    },
+    {
+      "word": "umgehen",
+      "forms": ["umgehen", "geht um", "ging um", "umgegangen", "mit etwas umgehen"],
+      "meaning": "to deal with - 'mit Stress umgehen' = deal with stress"
+    },
+    {
+      "word": "nehmen",
+      "forms": ["nehmen", "nimmt", "nahm", "genommen"],
+      "meaning": "to take - 'die Treppe nehmen', 'Platz nehmen', 'Rücksicht nehmen'"
+    },
+    {
+      "word": "verlieren",
+      "forms": ["verlieren", "verliert", "verlor", "verloren"],
+      "meaning": "to lose - 'den Anschluss verlieren' = fall behind"
+    },
+    {
+      "word": "treffen",
+      "forms": ["treffen", "trifft", "traf", "getroffen"],
+      "meaning": "to meet/make - 'eine Entscheidung treffen' = make a decision"
+    },
+    {
+      "word": "spielen",
+      "forms": ["spielen", "spielt", "spielte", "gespielt"],
+      "meaning": "to play - 'eine Rolle spielen' = play a role"
+    },
+    {
+      "word": "bleiben",
+      "forms": ["bleiben", "bleibt", "blieb", "geblieben"],
+      "meaning": "to stay/remain - 'in Kontakt bleiben', 'aktiv bleiben'"
+    },
+    {
+      "word": "treiben",
+      "forms": ["treiben", "treibt", "trieb", "getrieben"],
+      "meaning": "to do/drive - 'Sport treiben' = do sports"
+    },
+    {
+      "word": "nutzen",
+      "forms": ["nutzen", "nutzt", "nutzte", "genutzt"],
+      "meaning": "to use - 'die Zeit nutzen' = use the time"
+    },
+    {
+      "word": "achten",
+      "forms": ["achten", "achtet", "achtete", "geachtet", "achten auf"],
+      "meaning": "to pay attention - 'auf etwas achten' = pay attention to"
+    },
+    {
+      "word": "interessieren",
+      "forms": ["sich interessieren", "interessiert sich", "interessierte sich", "interessiert"],
+      "meaning": "to be interested - 'sich interessieren für' = be interested in"
+    },
+    {
+      "word": "freuen",
+      "forms": ["sich freuen", "freut sich", "freute sich", "gefreut"],
+      "meaning": "to be happy/look forward - 'sich freuen auf' (future), 'sich freuen über' (present)"
+    },
+    {
+      "word": "warten",
+      "forms": ["warten", "wartet", "wartete", "gewartet", "warten auf"],
+      "meaning": "to wait - 'warten auf' = wait for (NOT 'warten für'!)"
+    },
+    {
+      "word": "kümmern",
+      "forms": ["sich kümmern", "kümmert sich", "kümmerte sich", "gekümmert"],
+      "meaning": "to take care - 'sich kümmern um' = take care of"
+    },
+    {
+      "word": "denken",
+      "forms": ["denken", "denkt", "dachte", "gedacht", "denken an"],
+      "meaning": "to think - 'denken an' = think of/about"
+    },
+    {
+      "word": "bestehen",
+      "forms": ["bestehen", "besteht", "bestand", "bestanden", "bestehen aus"],
+      "meaning": "to consist - 'bestehen aus' = consist of"
+    },
+    {
+      "word": "vorbereiten",
+      "forms": ["sich vorbereiten", "bereitet sich vor", "bereitete sich vor", "vorbereitet"],
+      "meaning": "to prepare - 'sich vorbereiten auf' = prepare for"
+    },
+    {
+      "word": "sondern",
+      "forms": ["sondern"],
+      "meaning": "but rather - ONLY after negation! 'nicht X, sondern Y', 'nicht nur..., sondern auch'"
+    },
+    {
+      "word": "obwohl",
+      "forms": ["obwohl", "Obwohl"],
+      "meaning": "although - subordinate conjunction, verb to END. Shows contrast/concession."
+    },
+    {
+      "word": "deshalb",
+      "forms": ["deshalb", "Deshalb"],
+      "meaning": "therefore - adverb/connector, verb position 2. Shows logical result."
+    },
+    {
+      "word": "trotzdem",
+      "forms": ["trotzdem", "Trotzdem"],
+      "meaning": "nevertheless - adverb/connector, verb position 2. Shows unexpected result."
+    },
+    {
+      "word": "weil",
+      "forms": ["weil", "Weil"],
+      "meaning": "because - subordinate conjunction, verb to END. Shows reason/cause."
+    },
+    {
+      "word": "wenn",
+      "forms": ["wenn", "Wenn"],
+      "meaning": "if/when - subordinate conjunction, verb to END. Conditional/temporal."
+    },
+    {
+      "word": "dass",
+      "forms": ["dass", "Dass"],
+      "meaning": "that - introduces reported speech/facts: 'Er sagt, dass...'"
+    },
+    {
+      "word": "ob",
+      "forms": ["ob", "Ob"],
+      "meaning": "whether/if - indirect yes/no questions: 'Ich frage mich, ob...'"
+    },
+    {
+      "word": "während",
+      "forms": ["während", "Während"],
+      "meaning": "while/during - temporal conjunction OR preposition + genitive"
+    },
+    {
+      "word": "jedoch",
+      "forms": ["jedoch", "Jedoch"],
+      "meaning": "however - adverb/connector like 'trotzdem', shows contrast"
+    },
+    {
+      "word": "dennoch",
+      "forms": ["dennoch", "Dennoch"],
+      "meaning": "nevertheless - formal version of 'trotzdem'"
+    },
+    {
+      "word": "außerdem",
+      "forms": ["außerdem", "Außerdem"],
+      "meaning": "besides/moreover - adds information"
+    },
+    {
+      "word": "wichtig",
+      "forms": ["wichtig", "wichtiger", "am wichtigsten", "wichtig für"],
+      "meaning": "important - 'wichtig für' = important for"
+    },
+    {
+      "word": "aktiv",
+      "forms": ["aktiv", "aktiver", "am aktivsten", "aktiv bleiben"],
+      "meaning": "active - 'aktiv bleiben' = stay active"
+    },
+    {
+      "word": "gesund",
+      "forms": ["gesund", "gesünder", "am gesündesten", "gesund leben"],
+      "meaning": "healthy - 'gesund leben' = live healthily"
+    },
+    {
+      "word": "günstig",
+      "forms": ["günstig", "günstiger", "am günstigsten"],
+      "meaning": "cheap/favorable - opposite of 'teuer'"
+    },
+    {
+      "word": "teuer",
+      "forms": ["teuer", "teurer", "am teuersten"],
+      "meaning": "expensive - 'nicht teuer, sondern günstig'"
+    },
+    {
+      "word": "schwierig",
+      "forms": ["schwierig", "schwieriger", "am schwierigsten"],
+      "meaning": "difficult - 'obwohl es schwierig ist'"
+    },
+    {
+      "word": "einfach",
+      "forms": ["einfach", "einfacher", "am einfachsten"],
+      "meaning": "simple/easy - 'eine einfache Möglichkeit'"
+    },
+    {
+      "word": "regelmäßig",
+      "forms": ["regelmäßig", "regelmäßiger", "am regelmäßigsten"],
+      "meaning": "regular(ly) - 'regelmäßige Bewegung'"
+    },
+    {
+      "word": "körperlich",
+      "forms": ["körperlich", "körperliche", "körperlichen"],
+      "meaning": "physical - 'körperliche Gesundheit'"
+    },
+    {
+      "word": "geistig",
+      "forms": ["geistig", "geistige", "geistigen"],
+      "meaning": "mental - 'geistige Gesundheit'"
+    },
+    {
+      "word": "für",
+      "forms": ["für"],
+      "meaning": "for (+ accusative) - 'wichtig für', 'gut für', 'sich interessieren für'"
+    },
+    {
+      "word": "auf",
+      "forms": ["auf"],
+      "meaning": "on/for (+ acc/dat) - 'warten auf', 'sich freuen auf', 'achten auf'"
+    },
+    {
+      "word": "über",
+      "forms": ["über"],
+      "meaning": "about/over (+ acc/dat) - 'sich freuen über' (happy about)"
+    },
+    {
+      "word": "an",
+      "forms": ["an"],
+      "meaning": "at/to (+ acc/dat) - 'denken an' = think of"
+    },
+    {
+      "word": "um",
+      "forms": ["um"],
+      "meaning": "around/for (+ acc) - 'sich kümmern um', 'um...zu' (in order to)"
+    },
+    {
+      "word": "mit",
+      "forms": ["mit"],
+      "meaning": "with (+ dative) - 'mit Stress umgehen', 'arbeiten mit'"
+    },
+    {
+      "word": "bei",
+      "forms": ["bei"],
+      "meaning": "at/with (+ dative) - 'arbeiten bei' = work at (company)"
+    },
+    {
+      "word": "vor",
+      "forms": ["vor"],
+      "meaning": "before/in front of (+ acc/dat) - 'Angst haben vor' = be afraid of"
+    },
+    {
+      "word": "aus",
+      "forms": ["aus"],
+      "meaning": "from/out of (+ dative) - 'bestehen aus' = consist of"
+    },
+    {
+      "word": "durch",
+      "forms": ["durch"],
+      "meaning": "through (+ accusative) - 'sich verändern durch' = change through"
+    }
+  ],
+  "quick_reference": {
+    "title": "🎯 TEIL 2 CHEAT SHEET - Print This!",
+    "step_1": {
+      "name": "Categorize Words (1 min)",
+      "actions": [
+        "Circle all CONJUNCTIONS (weil, obwohl, wenn, dass, ob, sondern...)",
+        "Underline all VERBS (infinitives ending in -en)",
+        "Box all NOUNS (capital letters!)",
+        "Star PREPOSITIONS (für, mit, auf, an, über, um...)"
+      ]
+    },
+    "step_2": {
+      "name": "Find Easy Gaps First (5 min)",
+      "patterns": [
+        "'nicht nur... ___' → ALWAYS 'sondern'",
+        "'ein/eine/einen ___' → ALWAYS a NOUN",
+        "'zu ___' → ALWAYS VERB INFINITIVE",
+        "'wichtig/gut für ___' → CHECK: für + accusative"
+      ]
+    },
+    "step_3": {
+      "name": "Fixed Expressions (automatic points!)",
+      "expressions": [
+        "einen Unterschied MACHEN",
+        "die Treppe NEHMEN",
+        "mit Stress UMGEHEN",
+        "eine Rolle SPIELEN",
+        "in Kontakt BLEIBEN",
+        "Angst HABEN",
+        "den Anschluss VERLIEREN",
+        "eine Entscheidung TREFFEN"
+      ]
+    },
+    "step_4": {
+      "name": "Fixed Prepositions (memorize!)",
+      "prepositions": [
+        "wichtig FÜR",
+        "sich interessieren FÜR",
+        "warten AUF",
+        "sich freuen AUF (future) / ÜBER (present)",
+        "Angst haben VOR",
+        "denken AN",
+        "sich kümmern UM",
+        "achten AUF"
+      ]
+    },
+    "step_5": {
+      "name": "Elimination (cross out!)",
+      "rules": [
+        "After article → cross out all verbs & conjunctions",
+        "After 'zu' → cross out all nouns",
+        "Already used word → cross out immediately",
+        "Wrong word type → cross out"
+      ]
+    }
+  }
+}
