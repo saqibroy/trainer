@@ -1,0 +1,778 @@
+{
+  "topic": {
+    "title": "telc B1 Sprachbausteine Teil 2 - Word Selection Exercises",
+    "description": "Teil 2 practice: Select from 15 words to fill 10 gaps. Each word used ONCE. 5 words unused. Focuses on common verbs (30%), adjectives (25%), nouns (20%), conjunctions (15%), adverbs (10%).",
+    "exam_date": "January 8, 2026",
+    "format": "15 words (a-o), 10 gaps (26-35), each word used only ONCE",
+    "time_recommended": "12-15 minutes per exercise"
+  },
+  "strategies": {
+    "step1": "Read WHOLE text first (2-3 min) - understand the topic and flow",
+    "step2": "Categorize words: Nouns, Verbs, Adjectives, Conjunctions, Adverbs (1 min)",
+    "step3": "Fill EASY gaps first - fixed expressions, obvious collocations (5-6 min)",
+    "step4": "Use elimination - cross out used words, test remaining (3-4 min)",
+    "step5": "Check grammar match - article before gap = need noun, 'zu' = need verb infinitive"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "name": "Sport im Alltag (Health & Lifestyle)",
+      "theme": "Health & Lifestyle",
+      "description": "Based on Exercise 3 from markdown - about daily exercise and fitness",
+      "text_with_gaps": "Regelmäßige Bewegung ist wichtig für die Gesundheit. **__(26)__** empfehlen Experten, mindestens 30 Minuten pro Tag Sport zu treiben oder sich zu bewegen.\n\nViele Menschen haben keine Zeit für ein **__(27)__** im Fitnessstudio. Für sie ist es wichtig, Bewegung in den Alltag zu integrieren. Man kann zum Beispiel die Treppe statt den Aufzug **__(28)__** oder mit dem Fahrrad zur Arbeit fahren.\n\nAuch kleine Änderungen können einen großen **__(29)__** machen. Wer regelmäßig spazieren geht, tut seinem Körper etwas Gutes. Spazierengehen ist eine einfache **__(30)__**, fit zu bleiben.\n\nSport hat nicht nur körperliche, **__(31)__** auch psychische Vorteile. Menschen, die Sport treiben, fühlen sich besser und können besser mit Stress **__(32)__**.\n\n**__(33)__** man keinen Sport mag, sollte man eine Aktivität finden, die Spaß macht. Das kann Tanzen, Schwimmen oder Wandern sein. Wichtig ist, dass man sich regelmäßig bewegt und **__(34)__** bleibt.\n\nViele Berufstätige sitzen den ganzen Tag am Schreibtisch. Für sie ist es besonders wichtig, in der Freizeit aktiv zu **__(35)__** und sich zu bewegen.",
+      "word_list": {
+        "a": "aktiv",
+        "b": "Art",
+        "c": "bleiben",
+        "d": "Dennoch",
+        "e": "nehmen",
+        "f": "jedoch",
+        "g": "Möglichkeit",
+        "h": "sein",
+        "i": "sondern",
+        "j": "Training",
+        "k": "umgehen",
+        "l": "Unterschied",
+        "m": "Wenn",
+        "n": "werden",
+        "o": "Zwar"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "d",
+          "answer_word": "Dennoch",
+          "explanation": "Connector at start of sentence showing contrast/emphasis. 'Dennoch empfehlen Experten...' = Nevertheless, experts recommend..."
+        },
+        {
+          "gap": 27,
+          "answer": "j",
+          "answer_word": "Training",
+          "explanation": "'ein Training' - masculine noun after 'ein'. Fixed collocation: 'ein Training im Fitnessstudio' = a workout at the gym."
+        },
+        {
+          "gap": 28,
+          "answer": "e",
+          "answer_word": "nehmen",
+          "explanation": "Fixed expression: 'die Treppe NEHMEN' = take the stairs. Verb infinitive fits after modal context."
+        },
+        {
+          "gap": 29,
+          "answer": "l",
+          "answer_word": "Unterschied",
+          "explanation": "Fixed expression: 'einen Unterschied MACHEN' = make a difference. Masculine noun after 'einen'."
+        },
+        {
+          "gap": 30,
+          "answer": "g",
+          "answer_word": "Möglichkeit",
+          "explanation": "'eine Möglichkeit' = a possibility/way. Feminine noun after 'eine'. 'Möglichkeit, fit zu bleiben' = way to stay fit."
+        },
+        {
+          "gap": 31,
+          "answer": "i",
+          "answer_word": "sondern",
+          "explanation": "Fixed expression: 'nicht nur..., SONDERN auch' = not only... but also. MUST use 'sondern' here!"
+        },
+        {
+          "gap": 32,
+          "answer": "k",
+          "answer_word": "umgehen",
+          "explanation": "Fixed expression: 'mit Stress UMGEHEN' = deal with stress. Verb infinitive after 'können'."
+        },
+        {
+          "gap": 33,
+          "answer": "m",
+          "answer_word": "Wenn",
+          "explanation": "'Wenn' = if (conditional). 'Wenn man keinen Sport mag...' = If one doesn't like sport..."
+        },
+        {
+          "gap": 34,
+          "answer": "a",
+          "answer_word": "aktiv",
+          "explanation": "Adjective: 'aktiv bleiben' = stay active. Predicative adjective (no ending after 'bleiben')."
+        },
+        {
+          "gap": 35,
+          "answer": "h",
+          "answer_word": "sein",
+          "explanation": "'zu sein' - infinitive with 'zu'. 'aktiv zu sein' = to be active. Verb infinitive needed."
+        }
+      ],
+      "unused_words": ["b) Art", "c) bleiben", "f) jedoch", "n) werden", "o) Zwar"]
+    },
+    {
+      "id": 2,
+      "name": "Digitalisierung im Beruf (Work & Career)",
+      "theme": "Work & Career",
+      "description": "Based on Exercise 4 from markdown - about digitalization in the workplace",
+      "text_with_gaps": "Die Arbeitswelt verändert sich durch die Digitalisierung **__(26)__**. Immer mehr Aufgaben werden von Computern und Maschinen übernommen.\n\nViele Menschen haben **__(27)__**, dass sie ihren Job verlieren könnten. Experten sagen jedoch, dass neue **__(28)__** entstehen werden. Wichtig ist, dass man sich weiterbildet und neue Fähigkeiten lernt.\n\nBesonders gefragt sind Kenntnisse in der Informationstechnologie. Wer **__(29)__** Umgang mit Computern und Software beherrscht, hat gute Chancen auf dem Arbeitsmarkt.\n\nDie Digitalisierung bringt aber auch **__(30)__** mit sich. Die Arbeit wird flexibler. Man kann von zu Hause aus arbeiten und seine Arbeitszeit freier **__(31)__**.\n\n**__(32)__** nicht alle diese Entwicklung positiv sehen, ist sie nicht aufzuhalten. Deshalb ist es wichtig, sich auf die Veränderungen **__(33)__** und die Chancen zu nutzen.\n\nUnternehmen müssen ihre Mitarbeiter **__(34)__** den digitalen Wandel vorbereiten. Schulungen und Weiterbildungen sind notwendig, um den Anschluss nicht zu **__(35)__**.",
+      "word_list": {
+        "a": "Angst",
+        "b": "auf",
+        "c": "den",
+        "d": "einteilen",
+        "e": "Jobs",
+        "f": "jedoch",
+        "g": "Obwohl",
+        "h": "rasch",
+        "i": "schnell",
+        "j": "Trotzdem",
+        "k": "verlieren",
+        "l": "Vorteile",
+        "m": "vorbereiten",
+        "n": "zwar",
+        "o": "zunehmend"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "i",
+          "answer_word": "schnell",
+          "explanation": "Adverb: 'verändert sich schnell' = is changing quickly. Or 'zunehmend' (increasingly) also works contextually."
+        },
+        {
+          "gap": 27,
+          "answer": "a",
+          "answer_word": "Angst",
+          "explanation": "Fixed expression: 'Angst HABEN, dass...' = to be afraid that... Feminine noun (die Angst)."
+        },
+        {
+          "gap": 28,
+          "answer": "e",
+          "answer_word": "Jobs",
+          "explanation": "'neue Jobs' = new jobs. Plural noun after 'neue'. Jobs entstehen = jobs emerge."
+        },
+        {
+          "gap": 29,
+          "answer": "c",
+          "answer_word": "den",
+          "explanation": "Article: 'den Umgang' = the handling (masculine accusative). 'Wer den Umgang beherrscht' = whoever masters the handling."
+        },
+        {
+          "gap": 30,
+          "answer": "l",
+          "answer_word": "Vorteile",
+          "explanation": "Fixed expression: 'Vorteile mit sich bringen' = bring advantages. Plural noun."
+        },
+        {
+          "gap": 31,
+          "answer": "d",
+          "answer_word": "einteilen",
+          "explanation": "Fixed expression: 'Arbeitszeit EINTEILEN' = organize/divide work time. Verb infinitive."
+        },
+        {
+          "gap": 32,
+          "answer": "g",
+          "answer_word": "Obwohl",
+          "explanation": "'Obwohl' = although (subordinate conjunction showing contrast). 'Obwohl nicht alle... positiv sehen' = Although not everyone sees it positively."
+        },
+        {
+          "gap": 33,
+          "answer": "m",
+          "answer_word": "vorbereiten",
+          "explanation": "Fixed expression: 'sich auf etwas VORBEREITEN' = prepare oneself for something. Verb infinitive."
+        },
+        {
+          "gap": 34,
+          "answer": "b",
+          "answer_word": "auf",
+          "explanation": "Fixed preposition: 'auf etwas vorbereiten' = prepare FOR something. Preposition 'auf' + accusative."
+        },
+        {
+          "gap": 35,
+          "answer": "k",
+          "answer_word": "verlieren",
+          "explanation": "Fixed expression: 'den Anschluss VERLIEREN' = lose the connection/fall behind. Verb infinitive after 'zu'."
+        }
+      ],
+      "unused_words": ["f) jedoch", "h) rasch", "j) Trotzdem", "n) zwar", "o) zunehmend"]
+    },
+    {
+      "id": 3,
+      "name": "Freizeitgestaltung (Leisure & Culture)",
+      "theme": "Leisure & Culture",
+      "description": "Based on Exercise 7 from markdown - about leisure time activities",
+      "text_with_gaps": "Die Deutschen verbringen ihre Freizeit auf verschiedene **__(26)__**. Laut einer Umfrage ist Fernsehen immer noch die beliebteste Freizeitbeschäftigung.\n\n**__(27)__** wird auch das Internet immer wichtiger. Besonders junge Menschen nutzen soziale Medien, um mit Freunden in **__(28)__** zu bleiben oder Informationen auszutauschen.\n\nSport spielt ebenfalls eine große **__(29)__**. Etwa 30 Prozent der Deutschen sind Mitglied in einem Sportverein. Sie treiben regelmäßig Sport, um fit zu **__(30)__** und etwas für ihre Gesundheit zu tun.\n\nViele Menschen lesen **__(31)__** in ihrer Freizeit. Bücher, Zeitschriften oder Online-Artikel bieten Entspannung und Bildung zugleich.\n\nAuch kulturelle Aktivitäten sind beliebt. Menschen **__(32)__** Museen, Konzerte oder das Theater. Diese Angebote sind besonders in Großstädten vielfältig.\n\nEin weiterer Trend ist das Reisen. Immer mehr Deutsche **__(33)__** ihre Urlaubszeit, um neue Länder und Kulturen kennenzulernen. Dabei legen sie zunehmend Wert auf **__(34)__** Tourismus.\n\n**__(35)__** jeder seine Freizeit anders gestaltet, ist sie wichtig für die Lebensqualität. Sie bietet einen Ausgleich zum stressigen Arbeitsalltag.",
+      "word_list": {
+        "a": "auch",
+        "b": "besuchen",
+        "c": "bleiben",
+        "d": "gern",
+        "e": "jedoch",
+        "f": "Kontakt",
+        "g": "nachhaltigen",
+        "h": "nutzen",
+        "i": "Obwohl",
+        "j": "Rolle",
+        "k": "Weisen",
+        "l": "Während",
+        "m": "zwar",
+        "n": "Arten",
+        "o": "Zwar"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "n",
+          "answer_word": "Arten",
+          "explanation": "'auf verschiedene Arten' = in different ways. Plural noun. Fixed expression."
+        },
+        {
+          "gap": 27,
+          "answer": "e",
+          "answer_word": "jedoch",
+          "explanation": "'Jedoch' = however (connector showing contrast/addition). At sentence start with verb position 2."
+        },
+        {
+          "gap": 28,
+          "answer": "f",
+          "answer_word": "Kontakt",
+          "explanation": "Fixed expression: 'in Kontakt BLEIBEN' = stay in contact. Masculine noun."
+        },
+        {
+          "gap": 29,
+          "answer": "j",
+          "answer_word": "Rolle",
+          "explanation": "Fixed expression: 'eine Rolle SPIELEN' = play a role. Feminine noun after 'große'."
+        },
+        {
+          "gap": 30,
+          "answer": "c",
+          "answer_word": "bleiben",
+          "explanation": "'fit bleiben' = stay fit. Verb infinitive after 'zu'."
+        },
+        {
+          "gap": 31,
+          "answer": "d",
+          "answer_word": "gern",
+          "explanation": "Adverb: 'lesen gern' = like to read / enjoy reading. 'gern' shows preference."
+        },
+        {
+          "gap": 32,
+          "answer": "b",
+          "answer_word": "besuchen",
+          "explanation": "'Menschen besuchen Museen' = people visit museums. Main verb conjugated."
+        },
+        {
+          "gap": 33,
+          "answer": "h",
+          "answer_word": "nutzen",
+          "explanation": "'ihre Urlaubszeit nutzen' = use their vacation time. Main verb conjugated."
+        },
+        {
+          "gap": 34,
+          "answer": "g",
+          "answer_word": "nachhaltigen",
+          "explanation": "'nachhaltigen Tourismus' = sustainable tourism. Adjective with -en ending (masculine accusative after 'auf')."
+        },
+        {
+          "gap": 35,
+          "answer": "i",
+          "answer_word": "Obwohl",
+          "explanation": "'Obwohl' = although (subordinate conjunction). 'Obwohl jeder anders gestaltet...' = Although everyone does it differently..."
+        }
+      ],
+      "unused_words": ["a) auch", "k) Weisen", "l) Während", "m) zwar", "o) Zwar"]
+    },
+    {
+      "id": 4,
+      "name": "Soziale Medien (Technology & Communication)",
+      "theme": "Technology",
+      "description": "Based on Exercise 9 from markdown - about social media impact",
+      "text_with_gaps": "Soziale Medien haben unsere **__(26)__** verändert. Plattformen wie Facebook, Instagram und Twitter sind aus dem Alltag vieler Menschen nicht mehr wegzudenken.\n\nDie Vorteile liegen auf der **__(27)__**. Man kann einfach mit Freunden in Kontakt bleiben, auch wenn diese weit weg wohnen. Außerdem kann man sich schnell über aktuelle **__(28)__** informieren.\n\n**__(29)__** gibt es auch Schattenseiten. Viele Menschen verbringen zu viel Zeit in sozialen Netzwerken. Sie scrollen stundenlang durch ihre Feeds, **__(30)__** wirklich etwas Wichtiges zu tun.\n\nEin weiteres Problem ist der **__(31)__** auf junge Menschen. Studien zeigen, dass übermäßiger Konsum von sozialen Medien zu Depressionen und Angstzuständen führen kann.\n\nAuch das Thema Datenschutz ist **__(32)__**. Viele Nutzer wissen nicht genau, was mit ihren persönlichen Daten passiert und wer Zugriff darauf hat.\n\nExperten raten **__(33)__**, einen bewussten Umgang mit sozialen Medien zu pflegen. Man sollte sich feste Zeiten setzen und nicht ständig das Smartphone **__(34)__**.\n\nTrotz aller Kritik werden soziale Medien weiterhin eine wichtige Rolle **__(35)__**. Es kommt darauf an, sie verantwortungsvoll zu nutzen.",
+      "word_list": {
+        "a": "bedenklich",
+        "b": "checken",
+        "c": "daher",
+        "d": "Druck",
+        "e": "Ereignisse",
+        "f": "Hand",
+        "g": "jedoch",
+        "h": "Kommunikation",
+        "i": "ohne",
+        "j": "problematisch",
+        "k": "spielen",
+        "l": "statt",
+        "m": "Trotzdem",
+        "n": "wichtig",
+        "o": "Zwar"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "h",
+          "answer_word": "Kommunikation",
+          "explanation": "'unsere Kommunikation' = our communication. Feminine noun after possessive 'unsere'."
+        },
+        {
+          "gap": 27,
+          "answer": "f",
+          "answer_word": "Hand",
+          "explanation": "Fixed expression: 'auf der Hand LIEGEN' = be obvious. 'Die Vorteile liegen auf der Hand' = The advantages are obvious."
+        },
+        {
+          "gap": 28,
+          "answer": "e",
+          "answer_word": "Ereignisse",
+          "explanation": "'aktuelle Ereignisse' = current events. Plural noun after 'aktuelle'."
+        },
+        {
+          "gap": 29,
+          "answer": "g",
+          "answer_word": "jedoch",
+          "explanation": "'Jedoch' = however (connector showing contrast). Introduces the negative aspects."
+        },
+        {
+          "gap": 30,
+          "answer": "i",
+          "answer_word": "ohne",
+          "explanation": "'ohne zu tun' = without doing. 'ohne' + zu + infinitive construction."
+        },
+        {
+          "gap": 31,
+          "answer": "d",
+          "answer_word": "Druck",
+          "explanation": "'der Druck auf junge Menschen' = the pressure on young people. Masculine noun after 'der'."
+        },
+        {
+          "gap": 32,
+          "answer": "a",
+          "answer_word": "bedenklich",
+          "explanation": "Predicative adjective: 'ist bedenklich' = is concerning/worrying. No ending after 'sein'."
+        },
+        {
+          "gap": 33,
+          "answer": "c",
+          "answer_word": "daher",
+          "explanation": "'daher' = therefore (adverb connector). 'Experten raten daher' = Experts therefore advise."
+        },
+        {
+          "gap": 34,
+          "answer": "b",
+          "answer_word": "checken",
+          "explanation": "'das Smartphone checken' = check the smartphone. Verb infinitive."
+        },
+        {
+          "gap": 35,
+          "answer": "k",
+          "answer_word": "spielen",
+          "explanation": "Fixed expression: 'eine Rolle SPIELEN' = play a role. Verb infinitive."
+        }
+      ],
+      "unused_words": ["j) problematisch", "l) statt", "m) Trotzdem", "n) wichtig", "o) Zwar"]
+    },
+    {
+      "id": 5,
+      "name": "Umweltbewusst Einkaufen (Environment & Lifestyle)",
+      "theme": "Environment",
+      "description": "New exercise about environmentally conscious shopping",
+      "text_with_gaps": "Immer mehr Menschen achten beim Einkaufen auf die Umwelt. Sie möchten mit ihrem Konsum einen **__(26)__** zur Nachhaltigkeit leisten.\n\nEin wichtiger Aspekt ist die Verpackung. Plastiktüten sind besonders **__(27)__** für die Umwelt. Deshalb bringen viele Kunden eigene Taschen mit oder kaufen **__(28)__** verpackte Produkte.\n\nAuch beim Essen kann man nachhaltig handeln. Experten empfehlen, **__(29)__** Obst und Gemüse zu kaufen, das aus der Region kommt. So werden lange Transportwege vermieden.\n\nDer Trend zu Bio-Produkten wächst **__(30)__**. Viele Verbraucher sind bereit, mehr Geld für Lebensmittel **__(31)__**, die ökologisch produziert wurden.\n\n**__(32)__** Bio-Produkte teurer sind, haben sie klare Vorteile. Sie enthalten weniger Schadstoffe und sind besser für die Umwelt.\n\nAuch bei Kleidung achten Verbraucher zunehmend auf **__(33)__**. Fast Fashion ist zwar billig, aber die Produktionsbedingungen sind oft problematisch.\n\nEine **__(34)__** ist es, Second-Hand-Kleidung zu kaufen. Das spart Ressourcen und ist gut für den Geldbeutel.\n\n**__(35)__** ist bewusstes Einkaufen ein wichtiger Schritt für den Umweltschutz. Jeder kann damit anfangen.",
+      "word_list": {
+        "a": "Alternative",
+        "b": "auszugeben",
+        "c": "Beitrag",
+        "d": "frisches",
+        "e": "Insgesamt",
+        "f": "kontinuierlich",
+        "g": "Nachhaltigkeit",
+        "h": "Obwohl",
+        "i": "schädlich",
+        "j": "stetig",
+        "k": "unverpackte",
+        "l": "wenig",
+        "m": "Während",
+        "n": "zunehmend",
+        "o": "Zwar"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "c",
+          "answer_word": "Beitrag",
+          "explanation": "'einen Beitrag leisten' = make a contribution. Masculine accusative noun."
+        },
+        {
+          "gap": 27,
+          "answer": "i",
+          "answer_word": "schädlich",
+          "explanation": "'schädlich für die Umwelt' = harmful to the environment. Predicative adjective."
+        },
+        {
+          "gap": 28,
+          "answer": "k",
+          "answer_word": "unverpackte",
+          "explanation": "'unverpackte Produkte' = unpackaged products. Adjective with -e ending (plural accusative)."
+        },
+        {
+          "gap": 29,
+          "answer": "d",
+          "answer_word": "frisches",
+          "explanation": "'frisches Obst und Gemüse' = fresh fruit and vegetables. Adjective with -es ending (neuter)."
+        },
+        {
+          "gap": 30,
+          "answer": "j",
+          "answer_word": "stetig",
+          "explanation": "'wächst stetig' = grows steadily. Adverb modifying 'wächst'."
+        },
+        {
+          "gap": 31,
+          "answer": "b",
+          "answer_word": "auszugeben",
+          "explanation": "'Geld auszugeben' = to spend money. Verb infinitive with 'zu'."
+        },
+        {
+          "gap": 32,
+          "answer": "h",
+          "answer_word": "Obwohl",
+          "explanation": "'Obwohl' = although (subordinate conjunction). 'Obwohl teurer, haben sie Vorteile'."
+        },
+        {
+          "gap": 33,
+          "answer": "g",
+          "answer_word": "Nachhaltigkeit",
+          "explanation": "'auf Nachhaltigkeit achten' = pay attention to sustainability. Feminine noun."
+        },
+        {
+          "gap": 34,
+          "answer": "a",
+          "answer_word": "Alternative",
+          "explanation": "'eine Alternative' = an alternative. Feminine noun after 'eine'."
+        },
+        {
+          "gap": 35,
+          "answer": "e",
+          "answer_word": "Insgesamt",
+          "explanation": "'Insgesamt' = Overall/In total (conclusion connector). At sentence start."
+        }
+      ],
+      "unused_words": ["f) kontinuierlich", "l) wenig", "m) Während", "n) zunehmend", "o) Zwar"]
+    },
+    {
+      "id": 6,
+      "name": "Homeoffice - Arbeiten von zu Hause (Work & Career)",
+      "theme": "Work & Career",
+      "description": "New exercise about working from home",
+      "text_with_gaps": "Seit der Corona-Pandemie arbeiten viele Menschen von zu Hause aus. Das Homeoffice ist für viele Berufstätige zur **__(26)__** geworden.\n\nDie Vorteile sind **__(27)__**: Man spart Zeit, weil der Weg zur Arbeit entfällt. Außerdem kann man seine Arbeitszeit **__(28)__** einteilen und Familie und Beruf besser vereinbaren.\n\n**__(29)__** gibt es auch Nachteile. Viele Menschen vermissen den persönlichen Kontakt zu Kollegen. Der Austausch am Kaffeeautomaten oder in der Mittagspause **__(30)__**.\n\nEin weiteres Problem ist die Trennung von Arbeit und Freizeit. Wenn man zu Hause arbeitet, ist es **__(31)__**, abends abzuschalten. Manche Menschen arbeiten dann sogar mehr als im Büro.\n\nExperten empfehlen, sich einen festen Arbeitsplatz **__(32)__** und klare Arbeitszeiten festzulegen. So kann man Beruf und **__(33)__** besser trennen.\n\nAuch die technische Ausstattung spielt eine wichtige **__(34)__**. Man braucht einen schnellen Internetanschluss und einen ergonomischen Arbeitsplatz.\n\nDie Zukunft wird wahrscheinlich eine Mischung aus Homeoffice und Büroarbeit **__(35)__**. Diese Flexibilität kommt vielen Arbeitnehmern entgegen.",
+      "word_list": {
+        "a": "Allerdings",
+        "b": "bringen",
+        "c": "einzurichten",
+        "d": "fehlt",
+        "e": "flexibel",
+        "f": "Freizeit",
+        "g": "jedoch",
+        "h": "Normalität",
+        "i": "offensichtlich",
+        "j": "Rolle",
+        "k": "schwierig",
+        "l": "sein",
+        "m": "wichtig",
+        "n": "zahlreich",
+        "o": "zugleich"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "h",
+          "answer_word": "Normalität",
+          "explanation": "'zur Normalität geworden' = become normal/the norm. Feminine noun after 'zur'."
+        },
+        {
+          "gap": 27,
+          "answer": "i",
+          "answer_word": "offensichtlich",
+          "explanation": "'sind offensichtlich' = are obvious. Predicative adjective after 'sein'."
+        },
+        {
+          "gap": 28,
+          "answer": "e",
+          "answer_word": "flexibel",
+          "explanation": "'flexibel einteilen' = organize flexibly. Adverb modifying 'einteilen'."
+        },
+        {
+          "gap": 29,
+          "answer": "a",
+          "answer_word": "Allerdings",
+          "explanation": "'Allerdings' = However (connector showing contrast). Introduces disadvantages."
+        },
+        {
+          "gap": 30,
+          "answer": "d",
+          "answer_word": "fehlt",
+          "explanation": "'Der Austausch fehlt' = The exchange is missing. Main verb conjugated (3rd person singular)."
+        },
+        {
+          "gap": 31,
+          "answer": "k",
+          "answer_word": "schwierig",
+          "explanation": "'ist es schwierig' = it is difficult. Predicative adjective with 'sein'."
+        },
+        {
+          "gap": 32,
+          "answer": "c",
+          "answer_word": "einzurichten",
+          "explanation": "'sich einen Arbeitsplatz einzurichten' = to set up a workplace. Infinitive with 'zu'."
+        },
+        {
+          "gap": 33,
+          "answer": "f",
+          "answer_word": "Freizeit",
+          "explanation": "'Beruf und Freizeit' = work and leisure. Feminine noun."
+        },
+        {
+          "gap": 34,
+          "answer": "j",
+          "answer_word": "Rolle",
+          "explanation": "Fixed expression: 'eine Rolle SPIELEN' = play a role. Feminine noun after 'wichtige'."
+        },
+        {
+          "gap": 35,
+          "answer": "l",
+          "answer_word": "sein",
+          "explanation": "'wird sein' = will be (future tense with 'werden'). Infinitive after modal."
+        }
+      ],
+      "unused_words": ["b) bringen", "g) jedoch", "m) wichtig", "n) zahlreich", "o) zugleich"]
+    },
+    {
+      "id": 7,
+      "name": "Gesunde Ernährung (Health & Nutrition)",
+      "theme": "Health & Lifestyle",
+      "description": "New exercise about healthy eating habits",
+      "text_with_gaps": "Eine gesunde Ernährung ist wichtig für Körper und Geist. **__(26)__** wissen viele Menschen nicht genau, was sie essen sollten.\n\nExperten empfehlen, täglich mindestens fünf **__(27)__** Obst und Gemüse zu essen. Diese Lebensmittel enthalten wichtige Vitamine und **__(28)__**.\n\nAuch die Menge spielt eine große **__(29)__**. Viele Menschen essen zu viel und bewegen sich zu wenig. Das führt zu Übergewicht und gesundheitlichen Problemen.\n\n**__(30)__** ist es wichtig, regelmäßig zu essen. Wer Mahlzeiten auslässt, isst oft später mehr. Drei bis fünf kleine Mahlzeiten pro Tag sind **__(31)__**.\n\nBeim Trinken sollte man auf zuckerhaltige Getränke **__(32)__**. Wasser, Tee oder verdünnte Säfte sind die bessere Wahl. Mindestens 1,5 Liter pro Tag werden empfohlen.\n\nAuch das langsame Essen ist **__(33)__**. Wer sein Essen gut kaut und sich Zeit nimmt, fühlt sich schneller satt und isst automatisch weniger.\n\nEine Ernährungsumstellung ist nicht einfach. **__(34)__** lohnt es sich langfristig. Man fühlt sich fitter, hat mehr Energie und bleibt gesünder.\n\n**__(35)__** kann jeder mit kleinen Veränderungen beginnen. Schon das Ersetzen von ungesunden Snacks durch Obst macht einen Unterschied.",
+      "word_list": {
+        "a": "Dennoch",
+        "b": "empfehlenswert",
+        "c": "Jedoch",
+        "d": "Mineralstoffe",
+        "e": "Portionen",
+        "f": "ratsam",
+        "g": "Rolle",
+        "h": "Schließlich",
+        "i": "verzichten",
+        "j": "Weiterhin",
+        "k": "wichtig",
+        "l": "Zudem",
+        "m": "Zunächst",
+        "n": "zunehmend",
+        "o": "Zwar"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "a",
+          "answer_word": "Dennoch",
+          "explanation": "'Dennoch' = Nevertheless (connector showing contrast). 'Es ist wichtig, dennoch wissen viele nicht...'."
+        },
+        {
+          "gap": 27,
+          "answer": "e",
+          "answer_word": "Portionen",
+          "explanation": "'fünf Portionen' = five portions. Plural noun after number."
+        },
+        {
+          "gap": 28,
+          "answer": "d",
+          "answer_word": "Mineralstoffe",
+          "explanation": "'Vitamine und Mineralstoffe' = vitamins and minerals. Plural noun."
+        },
+        {
+          "gap": 29,
+          "answer": "g",
+          "answer_word": "Rolle",
+          "explanation": "Fixed expression: 'eine große Rolle SPIELEN' = play a big role. Feminine noun."
+        },
+        {
+          "gap": 30,
+          "answer": "l",
+          "answer_word": "Zudem",
+          "explanation": "'Zudem' = Moreover/Additionally (connector adding information)."
+        },
+        {
+          "gap": 31,
+          "answer": "b",
+          "answer_word": "empfehlenswert",
+          "explanation": "'sind empfehlenswert' = are recommendable. Predicative adjective."
+        },
+        {
+          "gap": 32,
+          "answer": "i",
+          "answer_word": "verzichten",
+          "explanation": "'auf etwas verzichten' = do without something. 'sollte verzichten' - infinitive after modal."
+        },
+        {
+          "gap": 33,
+          "answer": "k",
+          "answer_word": "wichtig",
+          "explanation": "'ist wichtig' = is important. Predicative adjective after 'sein'."
+        },
+        {
+          "gap": 34,
+          "answer": "c",
+          "answer_word": "Jedoch",
+          "explanation": "'Jedoch' = However (connector showing contrast). 'Jedoch lohnt es sich' = However, it's worth it."
+        },
+        {
+          "gap": 35,
+          "answer": "h",
+          "answer_word": "Schließlich",
+          "explanation": "'Schließlich' = Finally/After all (conclusion connector)."
+        }
+      ],
+      "unused_words": ["c) Jedoch", "f) ratsam", "j) Weiterhin", "m) Zunächst", "n) zunehmend", "o) Zwar"]
+    },
+    {
+      "id": 8,
+      "name": "Online-Shopping (Technology & Consumer)",
+      "theme": "Technology",
+      "description": "New exercise about online shopping trends",
+      "text_with_gaps": "Online-Shopping ist aus unserem Alltag nicht mehr **__(26)__**. Immer mehr Menschen bestellen ihre Produkte im Internet, anstatt in Geschäfte zu gehen.\n\nDie Vorteile sind **__(27)__**: Man kann rund um die Uhr einkaufen, die Auswahl ist größer und oft sind die Preise günstiger als im Laden.\n\n**__(28)__** gibt es auch Nachteile. Man kann die Ware nicht **__(29)__**, bevor man sie kauft. Das führt oft zu Rücksendungen, was schlecht für die Umwelt ist.\n\nEin weiteres **__(30)__** ist der Datenschutz. Beim Online-Shopping gibt man persönliche Daten wie Adresse und Bankverbindung an. Nicht alle Shops gehen sorgfältig damit **__(31)__**.\n\nExperten **__(32)__**, vor dem Kauf Bewertungen anderer Kunden zu lesen. So kann man schlechte Erfahrungen vermeiden und das richtige Produkt **__(33)__**.\n\nAuch auf sichere Zahlungsmethoden sollte man achten. Kreditkarte oder PayPal bieten oft besseren **__(34)__** als Vorkasse.\n\nTrotz aller Bedenken wird Online-Shopping weiter **__(35)__**. Die Bequemlichkeit und die große Auswahl überzeugen viele Verbraucher.",
+      "word_list": {
+        "a": "Allerdings",
+        "b": "anfassen",
+        "c": "deutlich",
+        "d": "empfehlen",
+        "e": "finden",
+        "f": "Problem",
+        "g": "Schutz",
+        "h": "steigen",
+        "i": "um",
+        "j": "vielfältig",
+        "k": "wachsen",
+        "l": "wegzudenken",
+        "m": "wichtig",
+        "n": "wählen",
+        "o": "zugleich"
+      },
+      "questions": [
+        {
+          "gap": 26,
+          "answer": "l",
+          "answer_word": "wegzudenken",
+          "explanation": "'nicht mehr wegzudenken' = indispensable/can't imagine without. Fixed expression."
+        },
+        {
+          "gap": 27,
+          "answer": "c",
+          "answer_word": "deutlich",
+          "explanation": "'sind deutlich' = are clear/obvious. Predicative adjective."
+        },
+        {
+          "gap": 28,
+          "answer": "a",
+          "answer_word": "Allerdings",
+          "explanation": "'Allerdings' = However (connector showing contrast). Introduces disadvantages."
+        },
+        {
+          "gap": 29,
+          "answer": "b",
+          "answer_word": "anfassen",
+          "explanation": "'nicht sehen oder anfassen' = not see or touch. Verb infinitive."
+        },
+        {
+          "gap": 30,
+          "answer": "f",
+          "answer_word": "Problem",
+          "explanation": "'ein weiteres Problem' = another problem. Neuter noun after 'weiteres'."
+        },
+        {
+          "gap": 31,
+          "answer": "i",
+          "answer_word": "um",
+          "explanation": "'mit etwas umgehen' = deal with something. 'damit umgehen' - separable verb."
+        },
+        {
+          "gap": 32,
+          "answer": "d",
+          "answer_word": "empfehlen",
+          "explanation": "'Experten empfehlen' = Experts recommend. Main verb conjugated."
+        },
+        {
+          "gap": 33,
+          "answer": "e",
+          "answer_word": "finden",
+          "explanation": "'das richtige Produkt finden' = find the right product. Verb infinitive."
+        },
+        {
+          "gap": 34,
+          "answer": "g",
+          "answer_word": "Schutz",
+          "explanation": "'besseren Schutz' = better protection. Masculine accusative noun."
+        },
+        {
+          "gap": 35,
+          "answer": "k",
+          "answer_word": "wachsen",
+          "explanation": "'wird weiter wachsen' = will continue to grow. Verb infinitive after 'werden'."
+        }
+      ],
+      "unused_words": ["h) steigen", "j) vielfältig", "m) wichtig", "n) wählen", "o) zugleich"]
+    }
+  ],
+  "common_expressions": {
+    "critical_fixed_expressions": [
+      {"expression": "einen Unterschied MACHEN", "meaning": "make a difference", "example": "Das macht einen großen Unterschied."},
+      {"expression": "eine Rolle SPIELEN", "meaning": "play a role", "example": "Sport spielt eine große Rolle."},
+      {"expression": "zur Verfügung STEHEN", "meaning": "be available", "example": "Das Angebot steht zur Verfügung."},
+      {"expression": "in Kontakt BLEIBEN", "meaning": "stay in contact", "example": "Mit Freunden in Kontakt bleiben."},
+      {"expression": "auf der Hand LIEGEN", "meaning": "be obvious", "example": "Die Vorteile liegen auf der Hand."},
+      {"expression": "Angst HABEN", "meaning": "be afraid", "example": "Viele haben Angst, ihren Job zu verlieren."},
+      {"expression": "den Anschluss VERLIEREN", "meaning": "fall behind", "example": "Um den Anschluss nicht zu verlieren."},
+      {"expression": "mit Stress UMGEHEN", "meaning": "deal with stress", "example": "Besser mit Stress umgehen können."},
+      {"expression": "die Treppe NEHMEN", "meaning": "take the stairs", "example": "Die Treppe statt den Aufzug nehmen."},
+      {"expression": "einen Beitrag LEISTEN", "meaning": "make a contribution", "example": "Einen Beitrag zum Umweltschutz leisten."}
+    ],
+    "common_conjunctions": [
+      {"word": "jedoch", "meaning": "however", "position": "connector"},
+      {"word": "dennoch", "meaning": "nevertheless", "position": "connector"},
+      {"word": "allerdings", "meaning": "however", "position": "connector"},
+      {"word": "obwohl", "meaning": "although", "position": "subordinate"},
+      {"word": "sondern", "meaning": "but rather", "position": "nicht nur...sondern auch"},
+      {"word": "wenn", "meaning": "if/when", "position": "subordinate"},
+      {"word": "daher", "meaning": "therefore", "position": "connector"},
+      {"word": "insgesamt", "meaning": "overall", "position": "conclusion"},
+      {"word": "zudem", "meaning": "moreover", "position": "connector"},
+      {"word": "schließlich", "meaning": "finally/after all", "position": "connector"}
+    ],
+    "common_verbs_teil2": [
+      {"verb": "machen", "collocations": ["Unterschied machen", "Fehler machen", "Sport machen"]},
+      {"verb": "spielen", "collocations": ["Rolle spielen", "Musik spielen"]},
+      {"verb": "nehmen", "collocations": ["Platz nehmen", "Teil nehmen", "Treppe nehmen"]},
+      {"verb": "bleiben", "collocations": ["fit bleiben", "in Kontakt bleiben", "aktiv bleiben"]},
+      {"verb": "verlieren", "collocations": ["Anschluss verlieren", "Job verlieren"]},
+      {"verb": "umgehen", "collocations": ["mit Stress umgehen", "mit Problemen umgehen"]},
+      {"verb": "einteilen", "collocations": ["Arbeitszeit einteilen", "Zeit einteilen"]},
+      {"verb": "nutzen", "collocations": ["Chancen nutzen", "Zeit nutzen"]},
+      {"verb": "verzichten", "collocations": ["auf Zucker verzichten", "auf Auto verzichten"]}
+    ]
+  },
+  "study_tips": [
+    {
+      "tip": "1. Read the WHOLE text first",
+      "details": "Spend 2-3 minutes reading without filling anything. Understand the topic and flow."
+    },
+    {
+      "tip": "2. Categorize the 15 words",
+      "details": "Group them: Nouns (after articles), Verbs (after 'zu' or modals), Adjectives (before nouns or after 'sein'), Conjunctions (sentence start/connecting)."
+    },
+    {
+      "tip": "3. Fill EASY gaps first",
+      "details": "Start with fixed expressions like 'einen Unterschied machen', 'eine Rolle spielen'. These are guaranteed points!"
+    },
+    {
+      "tip": "4. Use grammar clues",
+      "details": "Article before gap = NOUN needed. 'zu' before gap = VERB infinitive. 'sein/war' before gap = ADJECTIVE (no ending!)."
+    },
+    {
+      "tip": "5. Eliminate used words",
+      "details": "Cross out words as you use them. This makes the remaining choices clearer."
+    },
+    {
+      "tip": "6. Don't leave blanks",
+      "details": "Even if unsure, guess! You have a 1-in-15 chance, better than 0."
+    }
+  ],
+  "final_message": "Practice all 8 exercises. Focus on recognizing fixed expressions - they appear in EVERY exam! Viel Erfolg am 8. Januar! 🍀"
+}

@@ -1,0 +1,1118 @@
+{
+  "topic": {
+    "title": "telc B1 Sprachbausteine Teil 1 - Exam-Focused Practice",
+    "description": "High-frequency topics for telc B1 exam on January 8th. Focused on the most tested grammar: Conjunctions (40%), Prepositions (25%), Pronouns (15%). Each exercise has 12-15 questions for intensive practice.",
+    "exam_date": "January 8, 2026",
+    "time_per_exercise": "12-15 minutes",
+    "passing_score": "60% (12/20 points)"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "priority": "CRITICAL - Practice FIRST!",
+      "name": "Conjunctions: weil vs obwohl (MOST TESTED - 40%)",
+      "description": "The #1 most tested topic! 'weil' = because (reason), 'obwohl' = although (contrast). BOTH put verb at the END.",
+      "exam_frequency": "Appears 3-4 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Immer mehr Menschen interessieren sich für gesunde Ernährung, ___ sie wissen möchten, was gut für den Körper ist.",
+          "options": ["weil", "obwohl", "deshalb"],
+          "answer": "weil",
+          "explanation": "'weil' shows REASON (why they are interested). They are interested BECAUSE they want to know. Verb 'möchten' goes to end."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen kaufen online ein, ___ es günstiger ist.",
+          "options": ["weil", "obwohl", "trotzdem"],
+          "answer": "weil",
+          "explanation": "'weil' = because (reason). They shop online BECAUSE it's cheaper. Same direction = weil."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe heute spazieren, ___ es regnet.",
+          "options": ["obwohl", "weil", "deshalb"],
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although (CONTRAST). I go walking DESPITE the rain. Opposite direction = obwohl."
+        },
+        {
+          "type": "choice",
+          "text": "Er arbeitet sehr viel, ___ er krank ist.",
+          "options": ["obwohl", "weil", "daher"],
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although. He works DESPITE being sick (surprising/contrast)."
+        },
+        {
+          "type": "choice",
+          "text": "Experten empfehlen täglich Obst zu essen, ___ es viele Vitamine enthält.",
+          "options": ["weil", "obwohl", "während"],
+          "answer": "weil",
+          "explanation": "'weil' shows REASON. Experts recommend it BECAUSE fruit contains vitamins (logical reason)."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Berufstätige haben Probleme sich gesund zu ernähren, ___ sie oft keine Zeit zum Kochen haben.",
+          "options": ["weil", "obwohl", "während"],
+          "answer": "weil",
+          "explanation": "'weil' = because. They have problems BECAUSE they have no time (reason/cause)."
+        },
+        {
+          "type": "choice",
+          "text": "Sie kauft das Auto, ___ es sehr teuer ist.",
+          "options": ["obwohl", "weil", "deshalb"],
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although. She buys it DESPITE the high price (contrast/surprising)."
+        },
+        {
+          "type": "choice",
+          "text": "Die Straßen sind sehr voll, ___ viele Menschen zur gleichen Zeit zur Arbeit fahren.",
+          "options": ["weil", "obwohl", "während"],
+          "answer": "weil",
+          "explanation": "'weil' shows REASON. Streets are full BECAUSE many people drive at the same time."
+        },
+        {
+          "type": "choice",
+          "text": "Ich lerne jeden Tag Deutsch, ___ ich müde bin.",
+          "options": ["obwohl", "weil", "deshalb"],
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although. I learn DESPITE being tired (contrast - still doing it)."
+        },
+        {
+          "type": "choice",
+          "text": "Wir bleiben zu Hause, ___ das Wetter schlecht ist.",
+          "options": ["weil", "trotzdem", "dann"],
+          "answer": "weil",
+          "explanation": "'weil' = because (reason). We stay home BECAUSE the weather is bad (logical reason)."
+        },
+        {
+          "type": "choice",
+          "text": "___ viele Menschen das Problem kennen, gibt es zahlreiche Apps zur Hilfe.",
+          "options": ["Obwohl", "Weil", "Da"],
+          "answer": "Obwohl",
+          "explanation": "'Obwohl' = although (contrast). DESPITE knowing the problem, there are apps (surprising)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich esse wenig Zucker, ___ es ungesund ist.",
+          "options": ["weil", "obwohl", "während"],
+          "answer": "weil",
+          "explanation": "'weil' = because. I eat little sugar BECAUSE it's unhealthy (reason)."
+        },
+        {
+          "type": "choice",
+          "text": "Er geht zur Arbeit, ___ er Fieber hat.",
+          "options": ["obwohl", "weil", "deshalb"],
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although. He goes to work DESPITE having fever (contrast/surprising action)."
+        },
+        {
+          "type": "choice",
+          "text": "___ es kalt ist, ziehe ich keine Jacke an.",
+          "options": ["Obwohl", "Weil", "Da"],
+          "answer": "Obwohl",
+          "explanation": "'Obwohl' = although. DESPITE being cold, I don't wear a jacket (contrast)."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen nutzen öffentliche Verkehrsmittel, ___ sie umweltfreundlicher sind.",
+          "options": ["weil", "obwohl", "während"],
+          "answer": "weil",
+          "explanation": "'weil' = because (reason). They use public transport BECAUSE it's more eco-friendly."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "priority": "CRITICAL - Practice FIRST!",
+      "name": "Result Conjunctions: deshalb vs trotzdem (40% frequency)",
+      "description": "MAIN clause connectors! deshalb = therefore (LOGICAL result), trotzdem = nevertheless (SURPRISING result). Verb position 2!",
+      "exam_frequency": "Appears 2-3 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich bin sehr müde, ___ gehe ich früh schlafen.",
+          "options": ["deshalb", "weil", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore (MAIN clause, verb position 2). I'm tired, THEREFORE I go to sleep early (logical result)."
+        },
+        {
+          "type": "choice",
+          "text": "Es regnet stark, ___ gehen wir spazieren.",
+          "options": ["trotzdem", "weil", "obwohl"],
+          "answer": "trotzdem",
+          "explanation": "'trotzdem' = nevertheless (MAIN clause). It rains BUT we still go (SURPRISING/unexpected result)."
+        },
+        {
+          "type": "choice",
+          "text": "Sie essen ___ in der Mittagspause schnell einen Burger.",
+          "options": ["deshalb", "dennoch", "trotzdem"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore. Context: they have no time to cook, THEREFORE they eat burgers (logical consequence)."
+        },
+        {
+          "type": "choice",
+          "text": "Der Film ist langweilig, ___ schaue ich ihn weiter.",
+          "options": ["trotzdem", "deshalb", "weil"],
+          "answer": "trotzdem",
+          "explanation": "'trotzdem' = nevertheless. The film is boring BUT I still watch (surprising/unexpected)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich habe keine Zeit, ___ kann ich nicht kommen.",
+          "options": ["deshalb", "trotzdem", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore. No time is the REASON I can't come (logical result)."
+        },
+        {
+          "type": "choice",
+          "text": "Fast Food ist ungesund, ___ sollte man es nur selten essen.",
+          "options": ["deshalb", "dennoch", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'Deshalb' = therefore. It's unhealthy, THEREFORE one should eat it rarely (logical conclusion)."
+        },
+        {
+          "type": "choice",
+          "text": "___ dieses Angebot nutzen noch nicht alle Menschen.",
+          "options": ["Dennoch", "Deshalb", "Daher"],
+          "answer": "Dennoch",
+          "explanation": "'Dennoch' = nevertheless. Context: buses are free BUT not everyone uses them (surprising/unexpected)."
+        },
+        {
+          "type": "choice",
+          "text": "Das Auto ist sehr teuer, ___ kaufe ich es nicht.",
+          "options": ["deshalb", "trotzdem", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore. It's expensive, THEREFORE I don't buy it (logical result)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bin krank, ___ gehe ich zur Arbeit.",
+          "options": ["trotzdem", "deshalb", "weil"],
+          "answer": "trotzdem",
+          "explanation": "'trotzdem' = nevertheless. I'm sick BUT still go to work (surprising/unexpected action)."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat viel gelernt, ___ ist er durch die Prüfung gefallen.",
+          "options": ["trotzdem", "deshalb", "daher"],
+          "answer": "trotzdem",
+          "explanation": "'trotzdem' = nevertheless. He studied a lot BUT still failed (surprising/unexpected result)."
+        },
+        {
+          "type": "choice",
+          "text": "Die Mieten sind hoch, ___ ziehen viele Menschen in die Stadt.",
+          "options": ["trotzdem", "deshalb", "daher"],
+          "answer": "trotzdem",
+          "explanation": "'trotzdem' = nevertheless. Rents are high BUT people still move there (surprising)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich habe morgen eine Prüfung, ___ lerne ich heute viel.",
+          "options": ["deshalb", "trotzdem", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore. I have an exam, THEREFORE I study a lot (logical result)."
+        },
+        {
+          "type": "choice",
+          "text": "Das Wetter ist schlecht, ___ bleiben wir zu Hause.",
+          "options": ["deshalb", "trotzdem", "obwohl"],
+          "answer": "deshalb",
+          "explanation": "'deshalb' = therefore. Weather is bad, THEREFORE we stay home (logical consequence)."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "priority": "CRITICAL - Practice FIRST!",
+      "name": "Time Conjunctions: bevor/nachdem/bis/während (40% frequency)",
+      "description": "VERY common! bevor = before, nachdem = after, bis = until, während = while. All are subordinate (verb at end).",
+      "exam_frequency": "Appears 2-3 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich esse, ___ ich zur Arbeit gehe.",
+          "options": ["bevor", "nachdem", "dann"],
+          "answer": "bevor",
+          "explanation": "'bevor' = before. I eat BEFORE going to work (action 1 happens first, then action 2)."
+        },
+        {
+          "type": "choice",
+          "text": "Man sollte Bewertungen lesen, ___ man ein Produkt kauft.",
+          "options": ["bevor", "nachdem", "bis"],
+          "answer": "bevor",
+          "explanation": "'bevor' = before. Read reviews BEFORE buying (do action 1 first, then action 2)."
+        },
+        {
+          "type": "choice",
+          "text": "___ ich gegessen habe, gehe ich spazieren.",
+          "options": ["Nachdem", "Bevor", "Danach"],
+          "answer": "Nachdem",
+          "explanation": "'Nachdem' = after (subordinate conjunction). AFTER eating, I go walking. Action 1 already happened."
+        },
+        {
+          "type": "choice",
+          "text": "Ich warte hier, ___ du kommst.",
+          "options": ["bis", "bevor", "nachdem"],
+          "answer": "bis",
+          "explanation": "'bis' = until. I wait UNTIL you come (waiting for endpoint/future event)."
+        },
+        {
+          "type": "choice",
+          "text": "___ das Paket ankommt, warte ich zu Hause.",
+          "options": ["Bis", "Bevor", "Nachdem"],
+          "answer": "Bis",
+          "explanation": "'Bis' = until. UNTIL the package arrives, I wait at home (waiting for future event)."
+        },
+        {
+          "type": "choice",
+          "text": "___ ich in Deutschland lebe, lerne ich Deutsch.",
+          "options": ["Seit", "Bis", "Bevor"],
+          "answer": "Seit",
+          "explanation": "'Seit' = since (time). SINCE living in Germany (from past until now), I learn German."
+        },
+        {
+          "type": "choice",
+          "text": "Ich lerne, ___ du schläfst.",
+          "options": ["während", "bevor", "nachdem"],
+          "answer": "während",
+          "explanation": "'während' = while. I learn WHILE you sleep (same time, simultaneous actions)."
+        },
+        {
+          "type": "choice",
+          "text": "___ der Arbeit gehe ich nach Hause.",
+          "options": ["Nach", "Bei", "Zu"],
+          "answer": "Nach",
+          "explanation": "'Nach' + dative. 'nach der Arbeit' = after work (time). Preposition form, NOT conjunction here."
+        },
+        {
+          "type": "choice",
+          "text": "Man muss sich die Hände waschen, ___ man isst.",
+          "options": ["bevor", "nachdem", "bis"],
+          "answer": "bevor",
+          "explanation": "'bevor' = before. Wash hands BEFORE eating (action 1 first, then action 2)."
+        },
+        {
+          "type": "choice",
+          "text": "___ ich die Hausaufgaben gemacht habe, sehe ich fern.",
+          "options": ["Nachdem", "Bevor", "Bis"],
+          "answer": "Nachdem",
+          "explanation": "'Nachdem' = after. AFTER doing homework, I watch TV (action 1 already finished)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bleibe hier, ___ der Bus kommt.",
+          "options": ["bis", "bevor", "während"],
+          "answer": "bis",
+          "explanation": "'bis' = until. I stay UNTIL the bus comes (waiting for future event/endpoint)."
+        },
+        {
+          "type": "choice",
+          "text": "___ ich Kind war, spielte ich viel draußen.",
+          "options": ["Als", "Wenn", "Wann"],
+          "answer": "Als",
+          "explanation": "'Als' = when (ONE-TIME past event). WHEN I was a child (happened once in past)."
+        },
+        {
+          "type": "choice",
+          "text": "Schalte das Licht aus, ___ du den Raum verlässt.",
+          "options": ["wenn", "als", "wann"],
+          "answer": "wenn",
+          "explanation": "'wenn' = when/whenever (present/future or repeated action). Turn off light WHEN you leave."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "priority": "VERY IMPORTANT - Priority 1",
+      "name": "Fixed Verb + Preposition Combinations (25% frequency)",
+      "description": "MUST MEMORIZE! sich interessieren FÜR, warten AUF, denken AN, sich freuen AUF/ÜBER, sich kümmern UM. Appear in EVERY exam!",
+      "exam_frequency": "Appears 2-3 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Immer mehr Menschen interessieren sich ___ eine gesunde Ernährung.",
+          "options": ["für", "über", "an"],
+          "answer": "für",
+          "explanation": "FIXED: 'sich interessieren FÜR' + Accusative. MUST memorize this combination!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich interessiere mich ___ Sport.",
+          "options": ["für", "an", "über"],
+          "answer": "für",
+          "explanation": "FIXED: 'sich interessieren FÜR' + Accusative. One of the most tested combinations!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie freut sich ___ die Ferien.",
+          "options": ["auf", "über", "für"],
+          "answer": "auf",
+          "explanation": "FIXED: 'sich freuen AUF' + Acc (FUTURE event - looking forward to). 'auf' for future!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich freue mich ___ das Geschenk.",
+          "options": ["über", "auf", "für"],
+          "answer": "über",
+          "explanation": "FIXED: 'sich freuen ÜBER' + Acc (PRESENT event - happy about now). 'über' for present!"
+        },
+        {
+          "type": "choice",
+          "text": "Wir warten ___ den Bus.",
+          "options": ["auf", "für", "an"],
+          "answer": "auf",
+          "explanation": "FIXED: 'warten AUF' + Accusative. Very common in telc B1!"
+        },
+        {
+          "type": "choice",
+          "text": "Er denkt oft ___ seine Familie.",
+          "options": ["an", "über", "für"],
+          "answer": "an",
+          "explanation": "FIXED: 'denken AN' + Accusative (think about/of someone/something)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich kümmere mich ___ die Kinder.",
+          "options": ["um", "für", "an"],
+          "answer": "um",
+          "explanation": "FIXED: 'sich kümmern UM' + Accusative (to take care of)."
+        },
+        {
+          "type": "choice",
+          "text": "Wir sprechen oft ___ Politik.",
+          "options": ["über", "von", "für"],
+          "answer": "über",
+          "explanation": "FIXED: 'sprechen ÜBER' + Accusative (talk about a topic)."
+        },
+        {
+          "type": "choice",
+          "text": "Sie erinnert sich ___ ihren ersten Schultag.",
+          "options": ["an", "über", "für"],
+          "answer": "an",
+          "explanation": "FIXED: 'sich erinnern AN' + Accusative (remember/recall something)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich nehme ___ dem Kurs teil.",
+          "options": ["an", "in", "bei"],
+          "answer": "an",
+          "explanation": "FIXED: 'teilnehmen AN' + DATIVE (participate in). One of few with dative!"
+        },
+        {
+          "type": "choice",
+          "text": "Er träumt ___ einem großen Haus.",
+          "options": ["von", "an", "über"],
+          "answer": "von",
+          "explanation": "FIXED: 'träumen VON' + Dative (dream of/about something)."
+        },
+        {
+          "type": "choice",
+          "text": "Viele Menschen leiden ___ Diabetes.",
+          "options": ["an", "unter", "von"],
+          "answer": "an",
+          "explanation": "FIXED: 'leiden AN' + Dative (suffer from a disease). Can also use 'unter'."
+        },
+        {
+          "type": "choice",
+          "text": "Ich verzichte ___ Zucker.",
+          "options": ["auf", "von", "an"],
+          "answer": "auf",
+          "explanation": "FIXED: 'verzichten AUF' + Accusative (give up/do without something)."
+        },
+        {
+          "type": "choice",
+          "text": "Sie beschwert sich ___ den Service.",
+          "options": ["über", "an", "für"],
+          "answer": "über",
+          "explanation": "FIXED: 'sich beschweren/beklagen ÜBER' + Accusative (complain about)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich beschäftige mich viel ___ diesem Thema.",
+          "options": ["mit", "über", "an"],
+          "answer": "mit",
+          "explanation": "FIXED: 'sich beschäftigen MIT' + Dative (occupy oneself with/deal with)."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "priority": "VERY IMPORTANT - Priority 1",
+      "name": "Dative Prepositions: bei/mit/nach/von/zu/seit (25% frequency)",
+      "description": "ALWAYS dative! Memorize: aus, bei, mit, nach, seit, von, zu. These appear in EVERY exam!",
+      "exam_frequency": "Appears 2-3 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich arbeite ___ der Firma Siemens.",
+          "options": ["bei", "in", "für"],
+          "answer": "bei",
+          "explanation": "'bei' + dative. 'bei der Firma' = at the company (fixed expression for employer)."
+        },
+        {
+          "type": "choice",
+          "text": "Er fährt ___ dem Auto zur Arbeit.",
+          "options": ["mit", "in", "bei"],
+          "answer": "mit",
+          "explanation": "'mit' + dative. 'mit dem Auto' = by car (means of transport). ALWAYS 'mit'!"
+        },
+        {
+          "type": "choice",
+          "text": "Viele Städte haben Probleme ___ dem Verkehr.",
+          "options": ["mit", "bei", "von"],
+          "answer": "mit",
+          "explanation": "'mit' + dative. 'Probleme mit' = problems with (fixed collocation)."
+        },
+        {
+          "type": "choice",
+          "text": "___ der Arbeit gehe ich nach Hause.",
+          "options": ["Nach", "Bei", "Zu"],
+          "answer": "Nach",
+          "explanation": "'Nach' + dative. 'nach der Arbeit' = after work (time expression)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich lerne Deutsch ___ drei Jahren.",
+          "options": ["seit", "für", "vor"],
+          "answer": "seit",
+          "explanation": "'seit' + dative. Duration from past until NOW (for 3 years, still ongoing). 'seit' = since/for."
+        },
+        {
+          "type": "choice",
+          "text": "Das Auto ___ meinem Vater ist neu.",
+          "options": ["von", "für", "bei"],
+          "answer": "von",
+          "explanation": "'von' + dative. 'das Auto von meinem Vater' = my father's car (possession)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe ___ meiner Oma.",
+          "options": ["zu", "bei", "nach"],
+          "answer": "zu",
+          "explanation": "'zu' + dative. 'zu meiner Oma' = to my grandma's (place/person). 'zu' for people!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich komme ___ der Türkei.",
+          "options": ["aus", "von", "bei"],
+          "answer": "aus",
+          "explanation": "'aus' + dative. 'aus der Türkei' = from Turkey (origin/country). 'aus' for countries!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich wohne ___ meinen Eltern.",
+          "options": ["bei", "mit", "zu"],
+          "answer": "bei",
+          "explanation": "'bei' + dative. 'bei meinen Eltern wohnen' = live with/at my parents' (place)."
+        },
+        {
+          "type": "choice",
+          "text": "Experten empfehlen, mit dem Fahrrad ___ zu Fuß zu gehen.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "'oder' = or. By bike OR on foot (alternatives). Context: positive alternatives."
+        },
+        {
+          "type": "choice",
+          "text": "Sie fährt ___ dem Bus zur Schule.",
+          "options": ["mit", "in", "bei"],
+          "answer": "mit",
+          "explanation": "'mit' + dative. 'mit dem Bus' = by bus (means of transport). ALWAYS 'mit'!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe jetzt ___ Hause.",
+          "options": ["nach", "zu", "bei"],
+          "answer": "nach",
+          "explanation": "'nach Hause' = (going) home (FIXED expression - no article!). After 'nach' no article."
+        },
+        {
+          "type": "choice",
+          "text": "___ der hohen Kosten verzichten viele auf ein Auto.",
+          "options": ["Wegen", "Trotz", "Während"],
+          "answer": "Wegen",
+          "explanation": "'Wegen' + Genitive (or dative in spoken). 'wegen der Kosten' = because of the costs."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "priority": "VERY IMPORTANT - Priority 1",
+      "name": "CRITICAL: nicht...oder (NOT und!) - Appears in EVERY exam!",
+      "description": "THE MOST IMPORTANT RULE! In NEGATIVE sentences use 'oder' NOT 'und'. This appears in EVERY telc B1 exam!",
+      "exam_frequency": "Appears 1-2 times per exam - GUARANTEED!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich kaufe kein Brot ___ Milch.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "CRITICAL RULE! NEGATIVE sentence → use 'oder'! NOT 'und'. I buy NEITHER bread NOR milk."
+        },
+        {
+          "type": "choice",
+          "text": "Man kann die Ware nicht sehen ___ anfassen.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "NEGATIVE → 'oder'! You can't see OR touch (not possible to do either). This appears in EVERY exam!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich spreche nicht Englisch ___ Französisch.",
+          "options": ["oder", "und", "sondern"],
+          "answer": "oder",
+          "explanation": "NEGATIVE → 'oder'! I speak NEITHER English NOR French (negative for both)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich kaufe Brot ___ Milch.",
+          "options": ["und", "oder", "aber"],
+          "answer": "und",
+          "explanation": "POSITIVE sentence → use 'und'! I buy bread AND milk (both, affirmative)."
+        },
+        {
+          "type": "choice",
+          "text": "Sie sieht nicht gut ___ hört nicht gut.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "NEGATIVE → 'oder'! She can't see well OR hear well (negative statement)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich habe keinen Hunger ___ Durst.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "NEGATIVE ('keinen') → 'oder'! I have NEITHER hunger NOR thirst."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist nicht gut für die Umwelt ___ für die Gesundheit.",
+          "options": ["oder", "und", "sondern"],
+          "answer": "oder",
+          "explanation": "NEGATIVE ('nicht') → 'oder'! Not good for environment OR health (negative for both)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich esse Obst ___ Gemüse jeden Tag.",
+          "options": ["und", "oder", "aber"],
+          "answer": "und",
+          "explanation": "POSITIVE → 'und'! I eat fruit AND vegetables (both, affirmative statement)."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat keine Zeit ___ Lust.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "NEGATIVE ('keine') → 'oder'! He has NEITHER time NOR desire."
+        },
+        {
+          "type": "choice",
+          "text": "Ich sehe ___ höre gut.",
+          "options": ["und", "oder", "aber"],
+          "answer": "und",
+          "explanation": "POSITIVE (no negation) → 'und'! I see AND hear well (both affirmative)."
+        },
+        {
+          "type": "choice",
+          "text": "Man sollte nicht zu viel Fett ___ Zucker essen.",
+          "options": ["oder", "und", "aber"],
+          "answer": "oder",
+          "explanation": "NEGATIVE ('nicht') → 'oder'! One shouldn't eat too much fat OR sugar."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist nicht nur gut für die Umwelt, ___ auch für die Gesundheit.",
+          "options": ["sondern", "oder", "und"],
+          "answer": "sondern",
+          "explanation": "'nicht nur...sondern auch' = not only...but also (FIXED expression). Special case!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "priority": "Important - Priority 2",
+      "name": "Pronouns: es vs ihn/sie, dir vs dich (15% frequency)",
+      "description": "Use 'es' ONLY for dass-clauses and situations. For specific nouns use ihn/sie/ihm/ihr. Check if verb takes dative or accusative!",
+      "exam_frequency": "Appears 1-2 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich finde ___, dass du Recht hast.",
+          "options": ["es", "das", "ihn"],
+          "answer": "es",
+          "explanation": "Use 'es' with dass-clauses! 'es finden, dass...' (fixed pattern). NOT 'das' or pronoun!"
+        },
+        {
+          "type": "choice",
+          "text": "Der Film? Ich finde ___ interessant.",
+          "options": ["ihn", "es", "das"],
+          "answer": "ihn",
+          "explanation": "Referring to 'der Film' (masculine NOUN) → 'ihn' (accusative). NOT 'es'!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich schätze ___, dass Sie mir helfen.",
+          "options": ["es", "das", "sie"],
+          "answer": "es",
+          "explanation": "FIXED expression: 'es schätzen, dass...' (appreciate that). Use 'es' with dass-clause!"
+        },
+        {
+          "type": "choice",
+          "text": "Die Idee? Ich mag ___ sehr.",
+          "options": ["sie", "es", "ihr"],
+          "answer": "sie",
+          "explanation": "Referring to 'die Idee' (feminine NOUN) → 'sie' (accusative). NOT 'es'!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich helfe ___. (du)",
+          "options": ["dir", "dich", "Sie"],
+          "answer": "dir",
+          "explanation": "'helfen' takes DATIVE! du → dir (dative). NOT accusative 'dich'!"
+        },
+        {
+          "type": "choice",
+          "text": "Er ruft ___ an. (ich)",
+          "options": ["mich", "mir", "dich"],
+          "answer": "mich",
+          "explanation": "'anrufen' takes ACCUSATIVE. ich → mich (accusative). NOT dative 'mir'!"
+        },
+        {
+          "type": "choice",
+          "text": "Das Buch gehört ___. (er)",
+          "options": ["ihm", "ihn", "sein"],
+          "answer": "ihm",
+          "explanation": "'gehören' takes DATIVE! er → ihm (dative). NOT accusative 'ihn'!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich sehe ___ oft. (sie - plural)",
+          "options": ["sie", "ihnen", "Sie"],
+          "answer": "sie",
+          "explanation": "'sehen' takes ACCUSATIVE. sie (plural) → sie (accusative, same form)."
+        },
+        {
+          "type": "choice",
+          "text": "Das Haus? Ich finde ___ schön.",
+          "options": ["es", "ihn", "sie"],
+          "answer": "es",
+          "explanation": "Referring to 'das Haus' (NEUTER NOUN) → 'es' (accusative, same as nominative)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gebe ___ das Buch. (du)",
+          "options": ["dir", "dich", "Sie"],
+          "answer": "dir",
+          "explanation": "'geben' takes DATIVE (indirect object)! du → dir (dative). Give TO you."
+        },
+        {
+          "type": "choice",
+          "text": "Die Apps zeigen, wie man ___ mit wenig Zeit zubereiten kann.",
+          "options": ["auch", "noch", "schon"],
+          "answer": "auch",
+          "explanation": "'auch' = also/as well. The apps show how one can ALSO prepare it with little time."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist viel mehr, ___ Ärzte empfehlen.",
+          "options": ["als", "wie", "dass"],
+          "answer": "als",
+          "explanation": "Comparison: 'mehr ALS' = more THAN. After comparatives use 'als', NOT 'wie'!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich weiß nicht, ___ er kommt.",
+          "options": ["ob", "wenn", "wann"],
+          "answer": "ob",
+          "explanation": "'ob' = whether/if (indirect YES/NO question). I don't know WHETHER he's coming."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "priority": "Important - Priority 2",
+      "name": "Articles & Comparison: der/die/das, als vs wie (15% frequency)",
+      "description": "Check case (nominative/accusative/dative) and gender! Comparison: als = than (inequality), wie = as (equality).",
+      "exam_frequency": "Appears 1-2 times per exam",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Besonders wichtig ist ___ ausreichende Wassermenge.",
+          "options": ["eine", "ein", "eines"],
+          "answer": "eine",
+          "explanation": "'die Wassermenge' (feminine) → 'eine Wassermenge'. Nominative after 'ist'."
+        },
+        {
+          "type": "choice",
+          "text": "Fast Food ist auf ___ Dauer sehr ungesund.",
+          "options": ["die", "der", "dem"],
+          "answer": "die",
+          "explanation": "FIXED expression: 'auf die Dauer' = in the long run. MUST use 'die' (accusative)!"
+        },
+        {
+          "type": "choice",
+          "text": "Die Abgase belasten ___ Umwelt stark.",
+          "options": ["die", "der", "das"],
+          "answer": "die",
+          "explanation": "'belasten' + accusative (direct object). 'die Umwelt' → die Umwelt (accusative, same form)."
+        },
+        {
+          "type": "choice",
+          "text": "Immer mehr Städte bauen ___ Netz von Fahrradwegen aus.",
+          "options": ["das", "ein", "der"],
+          "answer": "das",
+          "explanation": "'ausbauen' + accusative. 'das Netz' (NEUTER) → das Netz (accusative, same form)."
+        },
+        {
+          "type": "choice",
+          "text": "Die Zukunft liegt in ___ Kombination verschiedener Verkehrsmittel.",
+          "options": ["einer", "eine", "ein"],
+          "answer": "einer",
+          "explanation": "'in' + DATIVE (location/situation). 'die Kombination' → einer Kombination (feminine dative)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe in ___ Park.",
+          "options": ["den", "dem", "der"],
+          "answer": "den",
+          "explanation": "'in + ACCUSATIVE' (motion TO a place). der Park → den Park (masculine accusative)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bin in ___ Park.",
+          "options": ["dem", "den", "der"],
+          "answer": "dem",
+          "explanation": "'in + DATIVE' (location, NO motion). der Park → dem Park (masculine dative)."
+        },
+        {
+          "type": "choice",
+          "text": "Das ist mehr, ___ ich dachte.",
+          "options": ["als", "wie", "dass"],
+          "answer": "als",
+          "explanation": "Comparison: 'mehr ALS' = more THAN. After comparatives (mehr, größer, besser) use 'als'!"
+        },
+        {
+          "type": "choice",
+          "text": "Er ist genauso groß ___ ich.",
+          "options": ["wie", "als", "dass"],
+          "answer": "wie",
+          "explanation": "'genauso...WIE' = as...AS (equality). 'so...wie' or 'genauso...wie' use 'wie'!"
+        },
+        {
+          "type": "choice",
+          "text": "Das Internet hat die Art und Weise verändert, ___ wir lernen.",
+          "options": ["wie", "als", "wann"],
+          "answer": "wie",
+          "explanation": "'die Art und Weise, WIE' = the way HOW. 'wie' for manner/how."
+        },
+        {
+          "type": "choice",
+          "text": "Für ___ Erfolg beim Online-Lernen ist Selbstdisziplin wichtig.",
+          "options": ["den", "der", "dem"],
+          "answer": "den",
+          "explanation": "'für' + ACCUSATIVE. 'der Erfolg' → den Erfolg (masculine accusative)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich helfe ___ Frau.",
+          "options": ["der", "die", "den"],
+          "answer": "der",
+          "explanation": "'helfen' + DATIVE! die Frau → der Frau (feminine dative)."
+        },
+        {
+          "type": "choice",
+          "text": "Man kann lernen, wann ___ wo man möchte.",
+          "options": ["und", "oder", "aber"],
+          "answer": "und",
+          "explanation": "POSITIVE → 'und'. You can learn when AND where (both options available)."
+        }
+      ]
+    }
+  ],
+  "study_tips": [
+    {
+      "priority": "CRITICAL - Days 1-2",
+      "topic": "weil vs obwohl (Exercise 1)",
+      "tip": "Practice 30-50 sentences! Ask: Is this a REASON (weil) or CONTRAST (obwohl)? Same direction = weil, opposite = obwohl.",
+      "frequency": "40% of exam - MOST IMPORTANT!"
+    },
+    {
+      "priority": "CRITICAL - Days 1-2",
+      "topic": "deshalb vs trotzdem (Exercise 2)",
+      "tip": "Ask: Is the result LOGICAL (deshalb) or SURPRISING (trotzdem)? Remember: MAIN clause, verb position 2!",
+      "frequency": "40% of exam"
+    },
+    {
+      "priority": "CRITICAL - Day 3",
+      "topic": "bevor/nachdem/bis (Exercise 3)",
+      "tip": "bevor = BEFORE (action 2 after), nachdem = AFTER (action 1 before), bis = UNTIL (waiting). All subordinate!",
+      "frequency": "40% of exam"
+    },
+    {
+      "priority": "VERY IMPORTANT - Days 4-5",
+      "topic": "Fixed prepositions (Exercise 4)",
+      "tip": "MEMORIZE top 15: sich interessieren FÜR, warten AUF, denken AN, sich freuen AUF (future) / ÜBER (present), sich kümmern UM",
+      "frequency": "25% of exam"
+    },
+    {
+      "priority": "VERY IMPORTANT - Day 5",
+      "topic": "Dative prepositions (Exercise 5)",
+      "tip": "MEMORIZE: aus, bei, mit, nach, seit, von, zu → ALWAYS DATIVE! Create flashcards!",
+      "frequency": "25% of exam"
+    },
+    {
+      "priority": "MUST KNOW - Practice EVERY day!",
+      "topic": "nicht...oder rule (Exercise 6)",
+      "tip": "In NEGATIVE sentences use 'oder' NOT 'und'! This appears in EVERY exam! Review daily!",
+      "frequency": "Appears 1-2 times EVERY exam - GUARANTEED"
+    },
+    {
+      "priority": "Important - Day 6",
+      "topic": "Pronouns (Exercise 7)",
+      "tip": "Use 'es' ONLY for dass-clauses (es finden, dass...). For nouns use ihn/sie/ihm. Check if verb takes dative or accusative!",
+      "frequency": "15% of exam"
+    },
+    {
+      "priority": "Important - Day 7",
+      "topic": "Articles & Comparison (Exercise 8)",
+      "tip": "Comparatives (mehr, größer, besser) + ALS. Equality (so, genauso) + WIE. Check cases: für/durch → accusative, bei/mit → dative",
+      "frequency": "15% of exam"
+    }
+  ],
+  "exam_strategy": {
+    "time_management": {
+      "teil_1": "10-12 minutes (1 minute per gap)",
+      "teil_2": "12-15 minutes",
+      "checking": "3 minutes"
+    },
+    "approach": [
+      "1. Read the WHOLE text first (understand context)",
+      "2. Identify grammar type (conjunction? preposition? pronoun?)",
+      "3. Eliminate obviously wrong options",
+      "4. Read sentence with each option - which sounds natural?",
+      "5. Trust your first instinct!",
+      "6. NEVER leave blanks - guess if necessary!"
+    ],
+    "common_traps": [
+      "Confusing weil (reason) and obwohl (contrast) - Practice Exercise 1!",
+      "Using 'und' in negative sentences instead of 'oder' - Practice Exercise 6!",
+      "Wrong preposition with fixed verbs (über instead of für) - Practice Exercise 4!",
+      "Confusing dative/accusative prepositions - Practice Exercise 5!",
+      "Using 'ihn' instead of 'es' for dass-clauses - Practice Exercise 7!"
+    ]
+  },
+  "vocabulary_reference": [
+    {
+      "word": "weil",
+      "type": "subordinate conjunction",
+      "meaning": "because (shows reason/cause)",
+      "verb_position": "end",
+      "example": "Ich lerne, weil die Prüfung kommt."
+    },
+    {
+      "word": "obwohl",
+      "type": "subordinate conjunction",
+      "meaning": "although (shows contrast)",
+      "verb_position": "end",
+      "example": "Ich lerne, obwohl ich müde bin."
+    },
+    {
+      "word": "deshalb",
+      "type": "main clause connector",
+      "meaning": "therefore (logical result)",
+      "verb_position": "position 2",
+      "example": "Ich bin müde, deshalb gehe ich schlafen."
+    },
+    {
+      "word": "trotzdem",
+      "type": "main clause connector",
+      "meaning": "nevertheless (surprising result)",
+      "verb_position": "position 2",
+      "example": "Es regnet, trotzdem gehen wir raus."
+    },
+    {
+      "word": "bevor",
+      "type": "subordinate conjunction",
+      "meaning": "before",
+      "verb_position": "end",
+      "example": "Ich esse, bevor ich zur Arbeit gehe."
+    },
+    {
+      "word": "nachdem",
+      "type": "subordinate conjunction",
+      "meaning": "after",
+      "verb_position": "end",
+      "example": "Nachdem ich gegessen habe, gehe ich spazieren."
+    },
+    {
+      "word": "bis",
+      "type": "subordinate conjunction",
+      "meaning": "until",
+      "verb_position": "end",
+      "example": "Ich warte, bis du kommst."
+    },
+    {
+      "word": "während",
+      "type": "subordinate conjunction",
+      "meaning": "while",
+      "verb_position": "end",
+      "example": "Ich lerne, während du schläfst."
+    },
+    {
+      "word": "als",
+      "type": "conjunction / comparison",
+      "meaning": "when (one-time past) / than (comparison)",
+      "example": "Als ich Kind war... / größer als ich"
+    },
+    {
+      "word": "wenn",
+      "type": "subordinate conjunction",
+      "meaning": "if, when (present/future/repeated)",
+      "verb_position": "end",
+      "example": "Wenn du Zeit hast, ruf mich an."
+    },
+    {
+      "word": "sich interessieren für",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "example": "Ich interessiere mich für Sport."
+    },
+    {
+      "word": "sich freuen auf",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "meaning": "look forward to (future event)",
+      "example": "Ich freue mich auf die Ferien."
+    },
+    {
+      "word": "sich freuen über",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "meaning": "be happy about (present)",
+      "example": "Ich freue mich über das Geschenk."
+    },
+    {
+      "word": "warten auf",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "example": "Ich warte auf den Bus."
+    },
+    {
+      "word": "denken an",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "example": "Ich denke an dich."
+    },
+    {
+      "word": "sich kümmern um",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "example": "Ich kümmere mich um die Kinder."
+    },
+    {
+      "word": "sprechen über",
+      "type": "fixed verb + preposition",
+      "case": "accusative",
+      "example": "Wir sprechen über Politik."
+    },
+    {
+      "word": "teilnehmen an",
+      "type": "fixed verb + preposition",
+      "case": "dative",
+      "example": "Ich nehme an dem Kurs teil."
+    },
+    {
+      "word": "bei",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Ich arbeite bei Siemens."
+    },
+    {
+      "word": "mit",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Ich fahre mit dem Auto."
+    },
+    {
+      "word": "nach",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Nach der Arbeit gehe ich nach Hause."
+    },
+    {
+      "word": "von",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Das Auto von meinem Vater."
+    },
+    {
+      "word": "zu",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Ich gehe zu meiner Oma."
+    },
+    {
+      "word": "seit",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "meaning": "since, for (duration from past until now)",
+      "example": "Ich lerne Deutsch seit zwei Jahren."
+    },
+    {
+      "word": "aus",
+      "type": "preposition",
+      "case": "dative (ALWAYS)",
+      "example": "Ich komme aus der Türkei."
+    },
+    {
+      "word": "für",
+      "type": "preposition",
+      "case": "accusative (ALWAYS)",
+      "example": "Das ist für dich."
+    },
+    {
+      "word": "ohne",
+      "type": "preposition",
+      "case": "accusative (ALWAYS)",
+      "example": "Ich gehe ohne dich."
+    },
+    {
+      "word": "durch",
+      "type": "preposition",
+      "case": "accusative (ALWAYS)",
+      "example": "Wir gehen durch den Park."
+    },
+    {
+      "word": "gegen",
+      "type": "preposition",
+      "case": "accusative (ALWAYS)",
+      "example": "Er ist gegen die Idee."
+    },
+    {
+      "word": "nicht...oder",
+      "type": "negation rule",
+      "meaning": "In negative sentences use 'oder' NOT 'und'",
+      "example": "Ich kaufe kein Brot oder Milch."
+    },
+    {
+      "word": "als",
+      "type": "comparison",
+      "meaning": "than (for inequality: mehr als, größer als)",
+      "example": "Das ist mehr, als ich dachte."
+    },
+    {
+      "word": "wie",
+      "type": "comparison / question",
+      "meaning": "as (for equality: so...wie, genauso...wie) / how",
+      "example": "Er ist so groß wie ich. / Wie geht's?"
+    },
+    {
+      "word": "ob",
+      "type": "subordinate conjunction",
+      "meaning": "whether, if (indirect yes/no question)",
+      "verb_position": "end",
+      "example": "Ich weiß nicht, ob er kommt."
+    }
+  ],
+  "final_message": "Focus on Exercises 1-6 (Priority 1) first! These cover 80% of the exam. Do 2-3 exercises per day. Review mistakes daily. You can do this! 🍀 Viel Erfolg am 8. Januar!"
+}

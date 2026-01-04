@@ -8,13 +8,11 @@ import ConversationQuestion from './components/ConversationQuestion';
 // Import all default topics from /src/topics/ folder
 // To add more default topics, simply add JSON files to /src/topics/ and import them here
 import familyTopic from './topics/family.json';
-// Add more imports here as you add more topic files:
-// import workTopic from './topics/work.json';
-// import foodTopic from './topics/food.json';
-// etc.
+import teil1GrammerTopic from './topics/teil1grammer.json';
+import teil2GrammerTopic from './topics/teil2grammer.json';
 
 const STORAGE_KEY = 'german-practice-data';
-const APP_VERSION = '2.0.0'; // Increment this when making breaking changes
+const APP_VERSION = '2.0.1'; // Increment this when making breaking changes - added grammar topics support
 const VERSION_KEY = 'app-version';
 
 // Question interface with all required fields
@@ -24,6 +22,7 @@ interface Question {
   text: string;
   answer: string | string[]; // Array for multiple answers, or sample answer for practice-only types
   context?: string; // Optional context/hints - used for choices in CHOICE type, passage in CLOZE, etc.
+  explanation?: string; // Optional explanation for the answer (shown after answering)
   timesAnswered: number;
   timesCorrect: number;
   lastReviewed: string | null;
@@ -253,23 +252,60 @@ const transformDefaultTopic = (topicData: any, topicId: string): Topic => {
     title: topicData.topic.title,
     description: topicData.topic.description,
     createdAt: new Date('2024-01-01').toISOString(),
-    exercises: topicData.exercises.map((ex: any) => ({
-      id: ex.id || `ex-${topicId}-${Math.random()}`,
-      name: ex.name,
-      description: ex.description,
-      instructions: ex.instructions,
-      questions: ex.questions.map((q: any) => ({
-        id: q.id || `q-${topicId}-${Math.random()}`,
-        type: q.type,
-        text: q.text,
-        answer: q.answer,
-        context: q.context,
-        timesAnswered: 0,
-        timesCorrect: 0,
-        lastReviewed: null,
-        createdAt: new Date().toISOString()
-      }))
-    }))
+    exercises: topicData.exercises.map((ex: any) => {
+      // Check if this is a Teil 2 style exercise (has text_with_gaps and word_list)
+      if (ex.text_with_gaps && ex.word_list) {
+        // Convert Teil 2 format to choice questions
+        const wordListOptions = Object.entries(ex.word_list as Record<string, string>)
+          .map(([key, word]) => `${key}) ${word}`)
+          .join(', ');
+        
+        return {
+          id: ex.id || `ex-${topicId}-${Math.random()}`,
+          name: ex.name,
+          description: `${ex.description || ''}\n\n**Full Text:**\n${ex.text_with_gaps}\n\n**Word Bank:** ${wordListOptions}`,
+          instructions: ex.instructions,
+          questions: (ex.questions || [])
+            .filter((q: any) => q && q.gap && q.answer_word)
+            .map((q: any) => ({
+              id: q.id || `q-${topicId}-gap${q.gap}-${Math.random()}`,
+              type: 'choice' as const,
+              text: `Gap (${q.gap}): What word fits here? Context from the text above.`,
+              answer: q.answer_word,
+              context: wordListOptions,
+              explanation: q.explanation,
+              timesAnswered: 0,
+              timesCorrect: 0,
+              lastReviewed: null,
+              createdAt: new Date().toISOString()
+            }))
+        };
+      }
+      
+      // Standard format (Teil 1 style with individual questions)
+      return {
+        id: ex.id || `ex-${topicId}-${Math.random()}`,
+        name: ex.name,
+        description: ex.description,
+        instructions: ex.instructions,
+        questions: (ex.questions || [])
+          .filter((q: any) => q && q.text && q.answer) // Filter out incomplete questions
+          .map((q: any) => ({
+            id: q.id || `q-${topicId}-${Math.random()}`,
+            type: q.type || 'fill-blank',
+            text: q.text,
+            answer: q.answer,
+            // Handle both 'context' (comma-separated string) and 'options' (array) formats
+            context: q.context || (Array.isArray(q.options) ? q.options.join(', ') : undefined),
+            // Also store explanation for choice questions
+            explanation: q.explanation,
+            timesAnswered: 0,
+            timesCorrect: 0,
+            lastReviewed: null,
+            createdAt: new Date().toISOString()
+          }))
+      };
+    })
   };
 };
 
@@ -292,9 +328,8 @@ const transformDefaultVocabulary = (vocabData: any[], topicId: string): Vocabula
 // Add new topics to this array as you import them above
 const DEFAULT_TOPICS_CONFIG = [
   { data: familyTopic, id: 'default-family-topic' },
-  // Add more here:
-  // { data: workTopic, id: 'default-work-topic' },
-  // { data: foodTopic, id: 'default-food-topic' },
+  { data: teil1GrammerTopic, id: 'default-teil1-grammar-topic' },
+  { data: teil2GrammerTopic, id: 'default-teil2-grammar-topic' },
 ];
 
 // ========== EXERCISE PARSING FUNCTIONS ==========
@@ -512,7 +547,9 @@ function App() {
                         type: q.type || 'fill-blank',
                         text: q.text || '',
                         answer: q.answer || '',
-                        context: q.context,
+                        // Handle both 'context' (comma-separated string) and 'options' (array) formats
+                        context: q.context || (Array.isArray(q.options) ? q.options.join(', ') : undefined),
+                        explanation: q.explanation,
                         timesAnswered: q.timesAnswered || 0,
                         timesCorrect: q.timesCorrect || 0,
                         lastReviewed: q.lastReviewed || null,
@@ -3716,6 +3753,30 @@ function App() {
                         </div>
                       )}
 
+                      {/* Choice Type Fallback - when no options provided, show as fill-blank */}
+                      {currentQuestion.type === 'choice' && !currentQuestion.context && (
+                        <div>
+                          <div className="mb-6 p-5 bg-white border-2 border-purple-200 rounded-lg">
+                            <h4 className="text-xl font-bold text-gray-900 mb-2">
+                              {highlightVocabulary(currentQuestion.text, handleWordClick)}
+                            </h4>
+                            <p className="text-sm text-purple-700">
+                              📝 Type your answer below
+                            </p>
+                          </div>
+                          <input
+                            type="text"
+                            value={userAnswer}
+                            onChange={(e) => setUserAnswer(e.target.value)}
+                            onKeyPress={(e) => e.key === 'Enter' && !feedback && checkAnswer()}
+                            disabled={feedback !== null}
+                            placeholder="Type your answer..."
+                            className="w-full px-6 py-4 border-2 border-gray-300 rounded-lg text-lg focus:border-indigo-500 focus:outline-none disabled:bg-gray-100 bg-white text-gray-900"
+                            autoFocus
+                          />
+                        </div>
+                      )}
+
                       {/* Matching Exercise Type - Drag & Drop */}
                       {(() => {
                         if (currentQuestion.type !== 'match' || !currentQuestion.context) {
@@ -4173,6 +4234,14 @@ function App() {
                                 : feedback.correctAnswer}
                             </span>
                           </p>
+                        )}
+                        
+                        {/* Show explanation if available */}
+                        {currentQuestion.explanation && (
+                          <div className="mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg">
+                            <p className="text-sm font-semibold text-blue-900 mb-1">💡 Explanation:</p>
+                            <p className="text-blue-800">{currentQuestion.explanation}</p>
+                          </div>
                         )}
                       </div>
                     )}
