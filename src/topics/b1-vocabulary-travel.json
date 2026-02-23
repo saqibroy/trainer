@@ -1,0 +1,297 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Reisen & Verkehr (Buch Kap. G)",
+    "description": "Travel and transportation vocabulary from Deutsch üben B1 Chapter G. Covers booking trips, public transport, hotels, airports - all frequent telc B1 Listening and Reading topics."
+  },
+  "vocabulary": [
+    { "word": "in den Urlaub fahren", "forms": ["in den Urlaub fahren", "fuhr", "ist gefahren"], "meaning": "to go on vacation" },
+    { "word": "die Fähre", "forms": ["die Fähre", "die Fähren"], "meaning": "ferry" },
+    { "word": "die Sehenswürdigkeit", "forms": ["die Sehenswürdigkeit", "die Sehenswürdigkeiten"], "meaning": "sight/attraction" },
+    { "word": "die Ferienwohnung", "forms": ["die Ferienwohnung", "die Ferienwohnungen"], "meaning": "holiday apartment" },
+    { "word": "das Appartement", "forms": ["das Appartement", "die Appartements"], "meaning": "apartment" },
+    { "word": "verbringen", "forms": ["verbringen", "verbrachte", "hat verbracht"], "meaning": "to spend (time)" },
+    { "word": "flexibel", "forms": ["flexibel"], "meaning": "flexible" },
+    { "word": "entspannend", "forms": ["entspannend"], "meaning": "relaxing" },
+    { "word": "entfernt", "forms": ["entfernt"], "meaning": "away (distance)" },
+    { "word": "sich kümmern um", "forms": ["sich kümmern um"], "meaning": "to take care of" },
+    { "word": "das Verkehrsmittel", "forms": ["das Verkehrsmittel", "die Verkehrsmittel"], "meaning": "means of transport" },
+    { "word": "die Haltestelle", "forms": ["die Haltestelle", "die Haltestellen"], "meaning": "bus/tram stop" },
+    { "word": "umsteigen", "forms": ["umsteigen", "stieg um", "ist umgestiegen"], "meaning": "to change (trains)" },
+    { "word": "einsteigen", "forms": ["einsteigen", "stieg ein", "ist eingestiegen"], "meaning": "to get on (train)" },
+    { "word": "aussteigen", "forms": ["aussteigen", "stieg aus", "ist ausgestiegen"], "meaning": "to get off (train)" },
+    { "word": "die Verbindung", "forms": ["die Verbindung", "die Verbindungen"], "meaning": "connection" },
+    { "word": "verpassen", "forms": ["verpassen", "verpasste", "hat verpasst"], "meaning": "to miss (bus/train)" },
+    { "word": "sich beeilen", "forms": ["sich beeilen", "beeilte sich", "hat sich beeilt"], "meaning": "to hurry" },
+    { "word": "die Verspätung", "forms": ["die Verspätung", "die Verspätungen"], "meaning": "delay" },
+    { "word": "die Durchsage", "forms": ["die Durchsage", "die Durchsagen"], "meaning": "announcement" },
+    { "word": "der Hauptbahnhof", "forms": ["der Hauptbahnhof", "die Hauptbahnhöfe"], "meaning": "main train station" },
+    { "word": "abholen", "forms": ["abholen", "holte ab", "hat abgeholt"], "meaning": "to pick up (person)" },
+    { "word": "die Hin- und Rückfahrt", "forms": ["die Hin- und Rückfahrt"], "meaning": "round trip" },
+    { "word": "reservieren", "forms": ["reservieren", "reservierte", "hat reserviert"], "meaning": "to reserve" },
+    { "word": "preiswert", "forms": ["preiswert"], "meaning": "affordable/good value" },
+    { "word": "günstig", "forms": ["günstig"], "meaning": "cheap/affordable" },
+    { "word": "die Halbpension", "forms": ["die Halbpension"], "meaning": "half board" },
+    { "word": "die Vollpension", "forms": ["die Vollpension"], "meaning": "full board" },
+    { "word": "inklusive", "forms": ["inklusive"], "meaning": "including/inclusive" },
+    { "word": "besichtigen", "forms": ["besichtigen", "besichtigte", "hat besichtigt"], "meaning": "to visit/tour (a sight)" },
+    { "word": "rechtzeitig", "forms": ["rechtzeitig"], "meaning": "on time/in time" },
+    { "word": "das Gepäck", "forms": ["das Gepäck"], "meaning": "luggage" },
+    { "word": "der Reiseführer", "forms": ["der Reiseführer", "die Reiseführer"], "meaning": "travel guide" },
+    { "word": "die Bordkarte", "forms": ["die Bordkarte", "die Bordkarten"], "meaning": "boarding pass" }
+  ],
+  "exercises": [
+    {
+      "name": "Urlaubsplanung - Reisewortschatz",
+      "description": "Practice vacation planning vocabulary. These words appear frequently in telc B1 Listening Teil 1-3.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Wohin ___ ihr dieses Jahr in den Urlaub? (travel/drive)",
+          "answer": "fahrt",
+          "explanation": "in den Urlaub fahren = to go on vacation. 'Wohin fahrt ihr?' = Where are you going?"
+        },
+        {
+          "type": "choice",
+          "text": "Wir möchten nicht den ganzen Urlaub am Strand ___.",
+          "context": "verbringen, reisen, fahren, fliegen",
+          "answer": "verbringen",
+          "explanation": "verbringen = to spend (time). 'Zeit/Urlaub verbringen' = to spend time/vacation."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wir haben im Internet ein nettes ___ gefunden, das nur 600 Meter vom Strand entfernt ist. (apartment)",
+          "answer": "Appartement",
+          "explanation": "das Appartement = apartment (for vacation). Also: die Ferienwohnung."
+        },
+        {
+          "type": "choice",
+          "text": "Wir schauen uns gerne ___ an oder machen Wanderungen.",
+          "context": "Sehenswürdigkeiten, Verkehrsmittel, Durchsagen, Verbindungen",
+          "answer": "Sehenswürdigkeiten",
+          "explanation": "die Sehenswürdigkeiten = sights/attractions. sehenswert = worth seeing."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wir nehmen den ___ nach Menorca. (plane, colloquial)",
+          "answer": "Flieger",
+          "explanation": "der Flieger = plane (colloquial). Formal: das Flugzeug."
+        },
+        {
+          "type": "choice",
+          "text": "Ich finde es einfach ___, wenn ich mich nicht um das Essen kümmern muss.",
+          "context": "entspannend, flexibel, entfernt, preiswert",
+          "answer": "entspannend",
+          "explanation": "entspannend = relaxing. All-inclusive is relaxing because no cooking needed."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Hotel hat einen großen ___ und eine Hotelbar. (swimming pool)",
+          "answer": "Swimmingpool",
+          "explanation": "der Swimmingpool = swimming pool. Also: das Schwimmbad, das Freibad."
+        }
+      ]
+    },
+    {
+      "name": "Öffentliche Verkehrsmittel - Wegbeschreibung",
+      "description": "Public transport vocabulary and giving/understanding directions. Key for telc Listening Teil 1.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Wie komme ich mit öffentlichen ___ vom Königsplatz zu dir? (means of transport)",
+          "answer": "Verkehrsmitteln",
+          "explanation": "die Verkehrsmittel = means of transport. Dativ Plural: Verkehrsmitteln."
+        },
+        {
+          "type": "choice",
+          "text": "Du nimmst am besten die U-Bahn und ___ die U2 Richtung Messestadt Ost.",
+          "context": "steigst ... ein, steigst ... aus, steigst ... um, fährst ... ab",
+          "answer": "steigst ... ein",
+          "explanation": "einsteigen = to get on/board. 'Du steigst in die U2 ein' = you get on the U2."
+        },
+        {
+          "type": "fill-blank",
+          "text": "An der Haltestelle Innsbrucker Ring musst du in die U5 ___. (change trains)",
+          "answer": "umsteigen",
+          "explanation": "umsteigen = to change/transfer (to another line/train)."
+        },
+        {
+          "type": "choice",
+          "text": "Du musst schnell laufen, sonst ___ du den Bus.",
+          "context": "verpasst, verlierst, vergisst, vermisst",
+          "answer": "verpasst",
+          "explanation": "verpassen = to miss (a bus/train). 'Den Bus verpassen' = to miss the bus."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Hallo, ich hab den Bus ___. Der nächste fährt erst in zwanzig Minuten. (missed)",
+          "answer": "verpasst",
+          "explanation": "verpassen - verpasste - hat verpasst = to miss. Regelmäßiges Verb."
+        },
+        {
+          "type": "choice",
+          "text": "Ich ___ dich ___. Bis gleich!",
+          "context": "hole ... ab, steige ... ein, fahre ... mit, rufe ... an",
+          "answer": "hole ... ab",
+          "explanation": "abholen = to pick up (a person). 'Ich hole dich ab' = I'll pick you up."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wie viel ___ hat der Zug? Ich habe die Durchsage nicht verstanden. (delay)",
+          "answer": "Verspätung",
+          "explanation": "die Verspätung = delay. 'Der Zug hat Verspätung' = the train is delayed."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die ___ ist verlegt worden. Der Bus hält jetzt an der Putzbrunner Straße. (bus stop)",
+          "answer": "Haltestelle",
+          "explanation": "die Haltestelle = (bus/tram) stop. die Endstation = final stop."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Du musst dich ___, sonst verpasst du den Zug! (hurry)",
+          "answer": "beeilen",
+          "explanation": "sich beeilen = to hurry. 'Beeile dich!' = Hurry up!"
+        }
+      ]
+    },
+    {
+      "name": "Am Fahrkartenschalter - Dialogübung",
+      "description": "Practice buying train tickets. Based on the dialogue from Chapter G.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich hätte gerne eine Fahrkarte ___ München - Nürnberg mit dem ICE. (round trip)",
+          "answer": "Hin- und Rückfahrt",
+          "explanation": "die Hin- und Rückfahrt = round trip. Gegenteil: einfache Fahrt = one-way."
+        },
+        {
+          "type": "choice",
+          "text": "Erste oder ___ Klasse?",
+          "context": "zweite, andere, nächste, letzte",
+          "answer": "zweite",
+          "explanation": "erste Klasse / zweite Klasse = first class / second class."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Möchten Sie einen Sitzplatz ___? (reserve)",
+          "answer": "reservieren",
+          "explanation": "reservieren = to reserve. 'Einen Sitzplatz reservieren' = to reserve a seat."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Einen ___ mit Tisch, wenn das geht. (window seat)",
+          "answer": "Fensterplatz",
+          "explanation": "der Fensterplatz = window seat. der Gangplatz = aisle seat."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Hier ist Ihr ___. Angenehme Reise! (ticket)",
+          "answer": "Fahrschein",
+          "explanation": "der Fahrschein = ticket (for train). Also: die Fahrkarte, das Ticket."
+        },
+        {
+          "type": "choice",
+          "text": "Sie müssen das Ticket noch ___. (validate)",
+          "context": "entwerten, reservieren, bezahlen, aufgeben",
+          "answer": "entwerten",
+          "explanation": "entwerten = to validate (a ticket). In machines before boarding."
+        }
+      ]
+    },
+    {
+      "name": "Im Hotel - Übernachtung buchen",
+      "description": "Hotel booking vocabulary. Common in telc B1 Listening situations.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Können Sie mir ein ___ Hotel empfehlen? (affordable)",
+          "answer": "preiswertes",
+          "explanation": "preiswert = affordable/good value. With neuter noun: ein preiswertes Hotel."
+        },
+        {
+          "type": "choice",
+          "text": "Das Doppelzimmer kostet ___ Frühstücksbuffet 95 Euro.",
+          "context": "inklusive, exklusive, ohne, neben",
+          "answer": "inklusive",
+          "explanation": "inklusive = including. 'Inklusive Frühstück' = breakfast included."
+        },
+        {
+          "type": "choice",
+          "text": "Wir möchten ___: Übernachtung mit Frühstück und Abendessen.",
+          "context": "Halbpension, Vollpension, Einzelzimmer, Übernachtung",
+          "answer": "Halbpension",
+          "explanation": "Halbpension = half board (breakfast + dinner). Vollpension = full board (all meals)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Könnten Sie das Zimmer gleich für uns ___? (reserve)",
+          "answer": "reservieren",
+          "explanation": "reservieren = to reserve. 'Ein Zimmer reservieren' = to reserve a room."
+        },
+        {
+          "type": "choice",
+          "text": "Füllen Sie bitte den Meldezettel aus. Geben Sie auch die ___ der Kinder an.",
+          "context": "Daten, Termine, Nummern, Formulare",
+          "answer": "Daten",
+          "explanation": "die Daten = data/details. 'Persönliche Daten angeben' = to provide personal details."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Bestellst du bitte beim ___ ein kleines Gericht? (room service)",
+          "answer": "Zimmerservice",
+          "explanation": "der Zimmerservice = room service. 'Beim Zimmerservice bestellen' = to order from room service."
+        }
+      ]
+    },
+    {
+      "name": "Am Flughafen - Check-in",
+      "description": "Airport vocabulary from Chapter G. Important for Listening comprehension.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Guten Morgen, ich habe den ___ nach London um 8.30 Uhr gebucht. (flight)",
+          "answer": "Flug",
+          "explanation": "der Flug = flight. 'Einen Flug buchen' = to book a flight."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ihren ___ bitte. (passport)",
+          "answer": "Pass",
+          "explanation": "der Pass = passport. Also: der Reisepass, der Personalausweis (ID card)."
+        },
+        {
+          "type": "choice",
+          "text": "Haben Sie ___ zum Aufgeben?",
+          "context": "Gepäck, Gericht, Daten, Termine",
+          "answer": "Gepäck",
+          "explanation": "das Gepäck = luggage. 'Gepäck aufgeben' = to check in luggage."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Diese Tasche hier ist ___. (hand luggage)",
+          "answer": "Handgepäck",
+          "explanation": "das Handgepäck = hand luggage/carry-on."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Hier, Ihre ___. Das Boarding beginnt in 40 Minuten. (boarding pass)",
+          "answer": "Bordkarte",
+          "explanation": "die Bordkarte = boarding pass. Also: die Boarding-Karte."
+        },
+        {
+          "type": "choice",
+          "text": "Gehen Sie bitte ___ zur Sicherheitskontrolle.",
+          "context": "rechtzeitig, verspätet, langsam, schnell",
+          "answer": "rechtzeitig",
+          "explanation": "rechtzeitig = on time/in time. Important to go through security in time."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Der Koffer ___ 12 Kilo mehr als das zulässige Freigepäck. (weighs)",
+          "answer": "wiegt",
+          "explanation": "wiegen = to weigh. 'Der Koffer wiegt 30 Kilo' = the suitcase weighs 30 kg."
+        }
+      ]
+    }
+  ]
+}

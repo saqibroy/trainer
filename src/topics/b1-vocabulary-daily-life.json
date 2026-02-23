@@ -1,0 +1,362 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Alltag & Kontakte (Buch Kap. A-C)",
+    "description": "Essential B1 vocabulary from Deutsch üben B1 - Chapters A (Kontakte), B (Familie & Freunde), C (Charakter & Eigenschaften). These words appear frequently in telc B1 Reading, Listening, and Writing sections."
+  },
+  "vocabulary": [
+    { "word": "das Antragsformular", "forms": ["das Antragsformular", "die Antragsformulare"], "meaning": "application form" },
+    { "word": "die Unterschrift", "forms": ["die Unterschrift", "die Unterschriften"], "meaning": "signature" },
+    { "word": "die Ermäßigung", "forms": ["die Ermäßigung", "die Ermäßigungen"], "meaning": "discount/reduction" },
+    { "word": "der Beitrag", "forms": ["der Beitrag", "die Beiträge"], "meaning": "contribution/fee" },
+    { "word": "halbtags", "forms": ["halbtags"], "meaning": "part-time (half day)" },
+    { "word": "berufstätig", "forms": ["berufstätig"], "meaning": "employed/working" },
+    { "word": "arbeitslos", "forms": ["arbeitslos"], "meaning": "unemployed" },
+    { "word": "der Arbeitsplatz", "forms": ["der Arbeitsplatz", "die Arbeitsplätze"], "meaning": "workplace" },
+    { "word": "sich vorstellen", "forms": ["sich vorstellen", "stellte sich vor", "hat sich vorgestellt"], "meaning": "to introduce oneself" },
+    { "word": "die Verabredung", "forms": ["die Verabredung", "die Verabredungen"], "meaning": "appointment/date" },
+    { "word": "die Einladung", "forms": ["die Einladung", "die Einladungen"], "meaning": "invitation" },
+    { "word": "zusagen", "forms": ["zusagen", "sagte zu", "hat zugesagt"], "meaning": "to accept (an invitation)" },
+    { "word": "absagen", "forms": ["absagen", "sagte ab", "hat abgesagt"], "meaning": "to cancel/decline" },
+    { "word": "die Veranstaltung", "forms": ["die Veranstaltung", "die Veranstaltungen"], "meaning": "event" },
+    { "word": "sich unterhalten über", "forms": ["sich unterhalten über", "unterhielt sich", "hat sich unterhalten"], "meaning": "to talk about/discuss" },
+    { "word": "sich verabschieden", "forms": ["sich verabschieden", "verabschiedete sich", "hat sich verabschiedet"], "meaning": "to say goodbye" },
+    { "word": "die Stimmung", "forms": ["die Stimmung", "die Stimmungen"], "meaning": "mood/atmosphere" },
+    { "word": "das Gespräch", "forms": ["das Gespräch", "die Gespräche"], "meaning": "conversation" },
+    { "word": "vorbeikommen bei", "forms": ["vorbeikommen", "kam vorbei", "ist vorbeigekommen"], "meaning": "to stop by/visit" },
+    { "word": "zuverlässig", "forms": ["zuverlässig"], "meaning": "reliable" },
+    { "word": "neugierig", "forms": ["neugierig"], "meaning": "curious" },
+    { "word": "streng", "forms": ["streng"], "meaning": "strict" },
+    { "word": "gerecht", "forms": ["gerecht"], "meaning": "fair/just" },
+    { "word": "die Geduld", "forms": ["die Geduld"], "meaning": "patience" },
+    { "word": "wütend", "forms": ["wütend"], "meaning": "angry/furious" },
+    { "word": "beliebt", "forms": ["beliebt"], "meaning": "popular" },
+    { "word": "unsympathisch", "forms": ["unsympathisch"], "meaning": "unpleasant/unlikeable" },
+    { "word": "ernst", "forms": ["ernst"], "meaning": "serious" },
+    { "word": "komisch", "forms": ["komisch"], "meaning": "strange/funny" },
+    { "word": "der Witz", "forms": ["der Witz", "die Witze"], "meaning": "joke" },
+    { "word": "stolz", "forms": ["stolz"], "meaning": "proud" },
+    { "word": "nervös", "forms": ["nervös"], "meaning": "nervous" },
+    { "word": "höflich", "forms": ["höflich"], "meaning": "polite" },
+    { "word": "mutig", "forms": ["mutig"], "meaning": "brave/courageous" },
+    { "word": "feige", "forms": ["feige"], "meaning": "cowardly" },
+    { "word": "ehrlich", "forms": ["ehrlich"], "meaning": "honest" },
+    { "word": "fleißig", "forms": ["fleißig"], "meaning": "hardworking/diligent" },
+    { "word": "faul", "forms": ["faul"], "meaning": "lazy" },
+    { "word": "treu", "forms": ["treu"], "meaning": "loyal/faithful" },
+    { "word": "schlank", "forms": ["schlank"], "meaning": "slim" },
+    { "word": "sportlich", "forms": ["sportlich"], "meaning": "sporty/athletic" },
+    { "word": "gemeinsam", "forms": ["gemeinsam"], "meaning": "together/shared" },
+    { "word": "sich ärgern", "forms": ["sich ärgern", "ärgerte sich", "hat sich geärgert"], "meaning": "to be annoyed" },
+    { "word": "sich freuen auf", "forms": ["sich freuen auf"], "meaning": "to look forward to" },
+    { "word": "sich freuen über", "forms": ["sich freuen über"], "meaning": "to be happy about" },
+    { "word": "die Hoffnung", "forms": ["die Hoffnung", "die Hoffnungen"], "meaning": "hope" },
+    { "word": "enttäuscht", "forms": ["enttäuscht"], "meaning": "disappointed" },
+    { "word": "sich wohlfühlen", "forms": ["sich wohlfühlen", "fühlte sich wohl", "hat sich wohlgefühlt"], "meaning": "to feel comfortable" },
+    { "word": "beschließen", "forms": ["beschließen", "beschloss", "hat beschlossen"], "meaning": "to decide" },
+    { "word": "die Laune", "forms": ["die Laune", "die Launen"], "meaning": "mood" }
+  ],
+  "exercises": [
+    {
+      "name": "Kontakte & Anmeldung - Wortschatz",
+      "description": "Important vocabulary for forms, registrations, and official situations. These words appear in telc Reading Teil 1-3.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Bitte füllen Sie das ___ aus und unterschreiben Sie es.",
+          "context": "Antragsformular, Unterschrift, Ermäßigung, Beitrag",
+          "answer": "Antragsformular",
+          "explanation": "das Antragsformular = application form. You fill out (ausfüllen) a form."
+        },
+        {
+          "type": "choice",
+          "text": "Studenten bekommen eine ___. Sie zahlen weniger.",
+          "context": "Ermäßigung, Unterschrift, Verabredung, Stimmung",
+          "answer": "Ermäßigung",
+          "explanation": "die Ermäßigung = discount/reduction. Students get a reduction on fees."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Vergessen Sie nicht Ihre ___ auf dem Formular. (signature)",
+          "answer": "Unterschrift",
+          "explanation": "die Unterschrift = signature. Always needed on official forms."
+        },
+        {
+          "type": "choice",
+          "text": "Die ___ für den Sportverein werden vierteljährlich abgebucht.",
+          "context": "Beiträge, Ermäßigungen, Unterschriften, Formulare",
+          "answer": "Beiträge",
+          "explanation": "die Beiträge = membership fees/contributions. Paid to clubs and organizations."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie arbeitet nur vormittags, also arbeitet sie ___.",
+          "answer": "halbtags",
+          "explanation": "halbtags = part-time (half day). Gegenteil: ganztags = full-time."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat seine Stelle verloren. Er ist jetzt ___.",
+          "context": "berufstätig, arbeitslos, halbtags, selbstständig",
+          "answer": "arbeitslos",
+          "explanation": "arbeitslos = unemployed. Gegenteil: berufstätig = employed."
+        },
+        {
+          "type": "choice",
+          "text": "Darf ich ___ ___? Mein Name ist Thomas Müller.",
+          "context": "mich vorstellen, mir anmelden, sich verabschieden, uns treffen",
+          "answer": "mich vorstellen",
+          "explanation": "sich vorstellen = to introduce oneself. 'Darf ich mich vorstellen?' is a formal introduction."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich bin mit Herrn Schmidt um 14 Uhr ___. (have an appointment)",
+          "answer": "verabredet",
+          "explanation": "verabredet sein mit = to have an appointment with. From: die Verabredung."
+        },
+        {
+          "type": "choice",
+          "text": "Kommst du zu meiner Party? - Ja, ich sage gerne ___!",
+          "context": "zu, ab, an, auf",
+          "answer": "zu",
+          "explanation": "zusagen = to accept/say yes. Gegenteil: absagen = to cancel/decline."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die ___ war sehr schön. Wir haben getanzt und gelacht. (event)",
+          "answer": "Veranstaltung",
+          "explanation": "die Veranstaltung = event. Used for official or organized gatherings."
+        },
+        {
+          "type": "choice",
+          "text": "Wir haben ___ den ganzen Abend ___ Sport unterhalten.",
+          "context": "uns ... über, sich ... auf, mich ... von, euch ... für",
+          "answer": "uns ... über",
+          "explanation": "sich unterhalten über = to talk about. Reflexive verb with über + Akkusativ."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Es war ein schöner Abend. Wir haben ___ voneinander ___. (said goodbye)",
+          "answer": "uns verabschiedet",
+          "explanation": "sich verabschieden = to say goodbye. Reflexive verb."
+        }
+      ]
+    },
+    {
+      "name": "Charakter & Eigenschaften - Adjektive erkennen",
+      "description": "Learn key personality adjectives and their opposites. Telc B1 often tests these in Reading and Listening.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Die Lehrerin ist nicht beliebt, weil sie sehr ___ ist.",
+          "context": "streng, nett, geduldig, freundlich",
+          "answer": "streng",
+          "explanation": "streng = strict. A strict teacher is not popular (beliebt)."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'freundlich'?",
+          "context": "unfreundlich, unsympathisch, komisch, nervös",
+          "answer": "unfreundlich",
+          "explanation": "freundlich ↔ unfreundlich. Many German opposites use the prefix 'un-'."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'fleißig'?",
+          "context": "faul, ernst, mutig, streng",
+          "answer": "faul",
+          "explanation": "fleißig (hardworking) ↔ faul (lazy). Important pair for B1!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er war sehr ___ und hat sie beschimpft. (angry/furious)",
+          "answer": "wütend",
+          "explanation": "wütend = angry/furious. Stronger than 'sauer' or 'ärgerlich'."
+        },
+        {
+          "type": "choice",
+          "text": "Sie waren ___ auf den Erfolg ihres Sohnes.",
+          "context": "stolz, wütend, nervös, neugierig",
+          "answer": "stolz",
+          "explanation": "stolz auf + Akk = proud of. 'Stolz auf den Erfolg' = proud of the success."
+        },
+        {
+          "type": "fill-blank",
+          "text": "David liebt seine Lehrerin. Sie hat ___ und behandelt alle Schüler gleich. (patience)",
+          "answer": "Geduld",
+          "explanation": "die Geduld = patience. 'Geduld haben' = to have patience. Adjektiv: geduldig."
+        },
+        {
+          "type": "choice",
+          "text": "Er kommt immer pünktlich. Er ist sehr ___.",
+          "context": "zuverlässig, neugierig, komisch, feige",
+          "answer": "zuverlässig",
+          "explanation": "zuverlässig = reliable. Important quality word for B1."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'mutig'?",
+          "context": "feige, ehrlich, treu, höflich",
+          "answer": "feige",
+          "explanation": "mutig (brave) ↔ feige (cowardly). Both from the Sprichwörter exercise."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Simon war vor dem Referat ein bisschen ___. (nervous)",
+          "answer": "nervös",
+          "explanation": "nervös = nervous. Common before exams (Prüfungen) or presentations (Referate)."
+        },
+        {
+          "type": "choice",
+          "text": "Er lacht nur selten. Er ist ein ___ Mensch.",
+          "context": "ernster, lustiger, fröhlicher, komischer",
+          "answer": "ernster",
+          "explanation": "ernst = serious. 'Ein ernster Mensch' = a serious person. Gegenteil: lustig."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'unsympathisch'?",
+          "context": "sympathisch, freundlich, nett, beliebt",
+          "answer": "sympathisch",
+          "explanation": "unsympathisch ↔ sympathisch. Adding 'un-' creates the opposite."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'aktiv'?",
+          "context": "passiv, faul, langweilig, müde",
+          "answer": "passiv",
+          "explanation": "aktiv ↔ passiv. Learn adjectives always with their opposite!"
+        }
+      ]
+    },
+    {
+      "name": "Gefühle & Einstellungen - Wichtige Verben",
+      "description": "Key emotion verbs and expressions from Chapter C. These verbs with reflexive forms are tested in Sprachbausteine and Writing.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ mich, weil er mich angelogen hat. (am annoyed)",
+          "answer": "ärgere",
+          "explanation": "sich ärgern = to be annoyed. 'Ich ärgere mich' - reflexive verb."
+        },
+        {
+          "type": "choice",
+          "text": "Er ___ sich schon sehr ___ die Geburtstagsparty.",
+          "context": "freut ... auf, freut ... über, ärgert ... über, fürchtet ... vor",
+          "answer": "freut ... auf",
+          "explanation": "sich freuen auf = to look forward to (future event). sich freuen über = to be happy about (present)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich hoffe, sie hat sich ___ das Geschenk gefreut. (about)",
+          "answer": "über",
+          "explanation": "sich freuen ÜBER + Akk = to be happy about something you received/experienced."
+        },
+        {
+          "type": "choice",
+          "text": "Wegen der Absage bin ich sehr ___.",
+          "context": "enttäuscht, wütend, stolz, nervös",
+          "answer": "enttäuscht",
+          "explanation": "enttäuscht = disappointed. 'Enttäuscht sein' = to be disappointed."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat ___, sich eine neue Arbeitsstelle zu suchen. (decided)",
+          "answer": "beschlossen",
+          "explanation": "beschließen - beschloss - hat beschlossen = to decide. Formal alternative to 'entscheiden'."
+        },
+        {
+          "type": "choice",
+          "text": "Warum hat er heute so schlechte ___?",
+          "context": "Laune, Stimmung, Geduld, Hoffnung",
+          "answer": "Laune",
+          "explanation": "schlechte Laune haben = to be in a bad mood. 'Die Laune' = mood (personal)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Mein kleiner Sohn ___ sich, wenn es ein Gewitter gibt. (is afraid)",
+          "answer": "fürchtet",
+          "explanation": "sich fürchten = to be afraid. 'Er fürchtet sich vor + Dat' = he's afraid of."
+        },
+        {
+          "type": "choice",
+          "text": "Er bekam einen Strafzettel und ___ sich fürchterlich darüber ___.",
+          "context": "regte ... auf, freute ... auf, ärgerte ... über, fürchtete ... vor",
+          "answer": "regte ... auf",
+          "explanation": "sich aufregen über = to get upset about. Very common in everyday German!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ es, im Stau zu stehen. (hate)",
+          "answer": "hasse",
+          "explanation": "hassen = to hate. Strong emotion verb. 'Ich hasse es' = I hate it."
+        },
+        {
+          "type": "choice",
+          "text": "Meine neue Arbeit macht mir große ___.",
+          "context": "Freude, Laune, Hoffnung, Geduld",
+          "answer": "Freude",
+          "explanation": "Freude machen = to bring joy. 'Die Arbeit macht mir Freude' = the work brings me joy."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie hatte das ___, dass etwas nicht stimmt. (feeling)",
+          "answer": "Gefühl",
+          "explanation": "das Gefühl = feeling. 'Das Gefühl haben, dass...' = to have the feeling that..."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat sich ___, die Klasse zu wiederholen.",
+          "context": "entschlossen, geärgert, aufgeregt, gewohnt",
+          "answer": "entschlossen",
+          "explanation": "sich entschließen = to decide/resolve. Past: hat sich entschlossen."
+        }
+      ]
+    },
+    {
+      "name": "Einladungen & Verabredungen - Dialogübung",
+      "description": "Practice matching questions and answers in social situations. Based on Chapter B matching exercise.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Wollen Sie gleich einen neuen Termin ausmachen?",
+          "context": "Nein, ich rufe Sie nächste Woche noch einmal an., Ja, gerne mit Orangensaft., Wir erwarten 200 Personen., Ja, wir wollen morgen essen gehen.",
+          "answer": "Nein, ich rufe Sie nächste Woche noch einmal an.",
+          "explanation": "einen Termin ausmachen = to arrange an appointment. The polite decline suggests calling back."
+        },
+        {
+          "type": "choice",
+          "text": "Wie viele Gäste werden zum Sommerfest erwartet?",
+          "context": "Wir erwarten zirka 200 Personen., Nein, ich rufe nächste Woche an., Ja, mit Orangensaft., Über ein Geschenk habe ich nicht nachgedacht.",
+          "answer": "Wir erwarten zirka 200 Personen.",
+          "explanation": "erwarten = to expect. 'Wie viele Gäste?' asks about the number of guests."
+        },
+        {
+          "type": "choice",
+          "text": "Darf ich Ihnen ein Glas Sekt anbieten?",
+          "context": "Ja, gerne. Aber bitte mit Orangensaft., Nein, ich rufe Sie nächste Woche an., Wir erwarten 200 Personen., Über ein Geschenk habe ich nicht nachgedacht.",
+          "answer": "Ja, gerne. Aber bitte mit Orangensaft.",
+          "explanation": "anbieten = to offer. Polite acceptance with a modification request."
+        },
+        {
+          "type": "choice",
+          "text": "Bist du mit Frau Ludwig verabredet?",
+          "context": "Ja, wir wollen morgen Mittag zusammen essen gehen., Nein, ich rufe nächste Woche an., Wir erwarten 200 Personen., Ja, mit Orangensaft.",
+          "answer": "Ja, wir wollen morgen Mittag zusammen essen gehen.",
+          "explanation": "verabredet sein mit = to have a date/appointment with someone."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich bin mit Herrn Agert ___. (have an appointment)",
+          "answer": "verabredet",
+          "explanation": "verabredet sein mit + Dativ = to have an appointment with."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Warten Sie noch auf den ___ der Teilnehmer? (remainder)",
+          "answer": "Rest",
+          "explanation": "der Rest = the rest/remainder. 'Der Rest der Teilnehmer' = the rest of the participants."
+        }
+      ]
+    }
+  ]
+}

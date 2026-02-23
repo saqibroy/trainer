@@ -1,0 +1,594 @@
+{
+  "topic": {
+    "title": "telc B1 Prüfungstraining - Schlüsselphrasen & Redemittel",
+    "description": "Comprehensive exam preparation covering ALL telc B1 sections: Schreiben (formal/informal emails), Lesen (signal words), Hören (key phrases), and Sprachbausteine. 75+ exercises with diverse interactive question types."
+  },
+  "vocabulary": [
+    { "word": "Sehr geehrte Damen und Herren", "meaning": "Dear Sir or Madam (formal greeting)", "forms": ["Sehr geehrter Herr...", "Sehr geehrte Frau..."] },
+    { "word": "Mit freundlichen Grüßen", "meaning": "Kind regards (formal closing)", "forms": ["MfG (abbreviation)"] },
+    { "word": "die Anrede", "meaning": "the salutation/greeting", "forms": ["Anreden (Pl.)"] },
+    { "word": "der Betreff", "meaning": "the subject line", "forms": ["Betreffs (Pl.)"] },
+    { "word": "die Beschwerde", "meaning": "the complaint", "forms": ["Beschwerden (Pl.)", "sich beschweren (v.)"] },
+    { "word": "die Anfrage", "meaning": "the inquiry/request", "forms": ["Anfragen (Pl.)", "anfragen (v.)"] },
+    { "word": "die Anmeldung", "meaning": "the registration", "forms": ["Anmeldungen (Pl.)", "sich anmelden (v.)"] },
+    { "word": "die Kündigung", "meaning": "the cancellation/termination", "forms": ["Kündigungen (Pl.)", "kündigen (v.)"] },
+    { "word": "der Antrag", "meaning": "the application/request", "forms": ["Anträge (Pl.)", "beantragen (v.)"] },
+    { "word": "die Einladung", "meaning": "the invitation", "forms": ["Einladungen (Pl.)", "einladen (v.)"] },
+    { "word": "die Absage", "meaning": "the rejection/cancellation", "forms": ["Absagen (Pl.)", "absagen (v.)"] },
+    { "word": "die Zusage", "meaning": "the acceptance/confirmation", "forms": ["Zusagen (Pl.)", "zusagen (v.)"] },
+    { "word": "der Empfänger", "meaning": "the recipient", "forms": ["Empfänger (Pl.)"] },
+    { "word": "der Absender", "meaning": "the sender", "forms": ["Absender (Pl.)"] },
+    { "word": "die Anlage", "meaning": "the attachment/enclosure", "forms": ["Anlagen (Pl.)"] },
+    { "word": "die Frist", "meaning": "the deadline", "forms": ["Fristen (Pl.)", "fristgerecht (adj.)"] },
+    { "word": "die Reklamation", "meaning": "the complaint about a product", "forms": ["Reklamationen (Pl.)", "reklamieren (v.)"] },
+    { "word": "sich erkundigen", "meaning": "to inquire", "forms": ["erkundigte sich", "hat sich erkundigt"] },
+    { "word": "mitteilen", "meaning": "to inform/let know", "forms": ["teilte mit", "hat mitgeteilt", "die Mitteilung"] },
+    { "word": "bitten um", "meaning": "to ask for/request", "forms": ["bat um", "hat gebeten um", "die Bitte"] },
+    { "word": "sich bewerben um", "meaning": "to apply for", "forms": ["bewarb sich", "hat sich beworben", "die Bewerbung"] },
+    { "word": "sich bedanken für", "meaning": "to thank for", "forms": ["bedankte sich", "hat sich bedankt"] },
+    { "word": "sich entschuldigen für", "meaning": "to apologize for", "forms": ["entschuldigte sich", "hat sich entschuldigt", "die Entschuldigung"] },
+    { "word": "in Bezug auf", "meaning": "with regard to", "forms": ["bezüglich (+ Gen.)"] },
+    { "word": "hiermit", "meaning": "hereby", "forms": [] },
+    { "word": "allerdings", "meaning": "however/though", "forms": [] },
+    { "word": "außerdem", "meaning": "moreover/furthermore", "forms": ["darüber hinaus", "zusätzlich"] },
+    { "word": "deshalb", "meaning": "therefore", "forms": ["deswegen", "daher", "aus diesem Grund"] },
+    { "word": "trotzdem", "meaning": "nevertheless", "forms": ["dennoch", "nichtsdestotrotz"] },
+    { "word": "einerseits ... andererseits", "meaning": "on the one hand ... on the other hand", "forms": [] },
+    { "word": "sowohl ... als auch", "meaning": "both ... and", "forms": [] },
+    { "word": "weder ... noch", "meaning": "neither ... nor", "forms": [] },
+    { "word": "entweder ... oder", "meaning": "either ... or", "forms": [] },
+    { "word": "im Vergleich zu", "meaning": "compared to", "forms": [] },
+    { "word": "im Durchschnitt", "meaning": "on average", "forms": [] },
+    { "word": "in der Regel", "meaning": "as a rule/usually", "forms": ["normalerweise", "üblicherweise"] },
+    { "word": "vor allem", "meaning": "above all/especially", "forms": ["besonders", "insbesondere"] },
+    { "word": "ab sofort", "meaning": "from now on/immediately", "forms": [] },
+    { "word": "die Verspätung", "meaning": "the delay", "forms": ["Verspätungen (Pl.)", "sich verspäten (v.)"] },
+    { "word": "stattfinden", "meaning": "to take place", "forms": ["fand statt", "hat stattgefunden"] },
+    { "word": "ausfallen", "meaning": "to be cancelled", "forms": ["fiel aus", "ist ausgefallen"] },
+    { "word": "verschieben", "meaning": "to postpone", "forms": ["verschob", "hat verschoben", "die Verschiebung"] },
+    { "word": "kostenlos", "meaning": "free of charge", "forms": ["gratis", "umsonst"] },
+    { "word": "sich wenden an", "meaning": "to contact/turn to", "forms": ["wandte sich an", "hat sich gewandt an"] },
+    { "word": "die Ermäßigung", "meaning": "the discount/reduction", "forms": ["Ermäßigungen (Pl.)", "ermäßigt (adj.)"] },
+    { "word": "die Unterlagen", "meaning": "the documents", "forms": ["die Dokumente"] },
+    { "word": "vorschlagen", "meaning": "to suggest", "forms": ["schlug vor", "hat vorgeschlagen", "der Vorschlag"] },
+    { "word": "Bescheid geben", "meaning": "to let someone know", "forms": ["gab Bescheid", "hat Bescheid gegeben"] },
+    { "word": "sich melden", "meaning": "to get in touch/respond", "forms": ["meldete sich", "hat sich gemeldet"] },
+    { "word": "die Rückmeldung", "meaning": "the feedback/response", "forms": ["Rückmeldungen (Pl.)"] }
+  ],
+  "exercises": [
+    {
+      "name": "Formelle E-Mail Phrasen (Lückentext)",
+      "description": "Master essential formal email phrases for telc B1 Schreiben (~80 words, semi-formal/formal email).",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Anrede formal: Sehr ___ Damen und Herren,",
+          "answer": "geehrte",
+          "explanation": "Sehr geehrte Damen und Herren, = Dear Sir or Madam."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Anrede mit Name: Sehr ___ Frau Müller,",
+          "answer": "geehrte",
+          "explanation": "Sehr geehrte Frau Müller, / Sehr geehrter Herr..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Grund: Ich ___ Ihnen, weil ich Ihre Anzeige gelesen habe.",
+          "answer": "schreibe",
+          "explanation": "'Ich schreibe Ihnen, weil...' = I am writing to you because..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Bezug: Ich habe Ihre ___ gelesen und interessiere mich dafür.",
+          "answer": "Anzeige",
+          "explanation": "'Ich habe Ihre Anzeige gelesen' = I have read your advertisement."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Bitte: Könnten Sie mir bitte ___? (inform)",
+          "answer": "mitteilen",
+          "explanation": "'Könnten Sie mir bitte mitteilen...' = Could you please let me know..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Frage: Ich ___ gerne wissen, ob der Kurs noch frei ist.",
+          "answer": "würde",
+          "explanation": "'Ich würde gerne wissen, ob...' = I would like to know whether..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Termin: Wäre es ___, einen Termin zu vereinbaren?",
+          "answer": "möglich",
+          "explanation": "'Wäre es möglich, ...?' = Would it be possible to...?"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Abschluss: Ich ___ mich auf Ihre Antwort.",
+          "answer": "freue",
+          "explanation": "'Ich freue mich auf Ihre Antwort.' = I look forward to your reply."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Gruß: Mit ___ Grüßen",
+          "answer": "freundlichen",
+          "explanation": "'Mit freundlichen Grüßen' = Kind regards."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Beschwerde: Leider muss ich mich über den Service ___.",
+          "answer": "beschweren",
+          "explanation": "'Leider muss ich mich beschweren über...' = I have to complain about..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Dringend: Ich bitte Sie ___, das Problem zu lösen.",
+          "answer": "dringend",
+          "explanation": "'Ich bitte Sie dringend' = I urgently ask you to..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Kündigung: ___ kündige ich meinen Vertrag zum 31.12.",
+          "answer": "Hiermit",
+          "explanation": "'Hiermit kündige ich...' = Hereby I cancel..."
+        }
+      ]
+    },
+    {
+      "name": "Formelle E-Mail - Satzordnung (Drag & Drop)",
+      "description": "Build complete formal email sentences by putting words in the correct order!",
+      "questions": [
+        {
+          "type": "order",
+          "text": "schreibe, Ihnen, ich, Anzeige, wegen, Ihrer",
+          "answer": "Ich schreibe Ihnen wegen Ihrer Anzeige.",
+          "explanation": "Verb in 2nd position!"
+        },
+        {
+          "type": "order",
+          "text": "Sie, könnten, mir, mitteilen, bitte, wann, beginnt, der, Kurs",
+          "answer": "Könnten Sie mir bitte mitteilen, wann der Kurs beginnt?",
+          "explanation": "Nebensatz: Verb am Ende!"
+        },
+        {
+          "type": "order",
+          "text": "mich, ich, freue, Antwort, auf, Ihre",
+          "answer": "Ich freue mich auf Ihre Antwort.",
+          "explanation": "sich freuen auf + Akk."
+        },
+        {
+          "type": "order",
+          "text": "möchte, Ihnen, gerne, ich, mitteilen, dass, umziehe, ich, nächsten, Monat",
+          "answer": "Ich möchte Ihnen gerne mitteilen, dass ich nächsten Monat umziehe.",
+          "explanation": "dass-Satz: Verb am Ende!"
+        },
+        {
+          "type": "order",
+          "text": "leider, muss, beschweren, ich, über, mich, den, Service",
+          "answer": "Leider muss ich mich über den Service beschweren.",
+          "explanation": "Modalverb + Infinitiv am Ende."
+        },
+        {
+          "type": "order",
+          "text": "wäre, möglich, es, den, Termin, zu, verschieben",
+          "answer": "Wäre es möglich, den Termin zu verschieben?",
+          "explanation": "Konjunktiv II for politeness."
+        },
+        {
+          "type": "order",
+          "text": "würde, gerne, wissen, ich, was, Teilnahme, die, kostet",
+          "answer": "Ich würde gerne wissen, was die Teilnahme kostet.",
+          "explanation": "Indirekte Frage: W-Wort + Verb am Ende."
+        },
+        {
+          "type": "order",
+          "text": "hiermit, kündige, Vertrag, ich, meinen, zum, 31, Dezember",
+          "answer": "Hiermit kündige ich meinen Vertrag zum 31. Dezember.",
+          "explanation": "Inversion nach Adverb!"
+        }
+      ]
+    },
+    {
+      "name": "Formal vs. Informal (Matching)",
+      "description": "Match formal with informal expressions. Know which register to use!",
+      "questions": [
+        {
+          "type": "match",
+          "text": "Sehr geehrte Damen und Herren, Ich möchte Ihnen mitteilen, Könnten Sie mir bitte mitteilen, Mit freundlichen Grüßen, Ich freue mich auf Ihre Antwort",
+          "context": "Lieber/Liebe ..., Ich wollte dir sagen, Kannst du mir sagen, Liebe Grüße, Ich freu mich auf deine Antwort",
+          "answer": ["Sehr geehrte Damen und Herren-Lieber/Liebe ...", "Ich möchte Ihnen mitteilen-Ich wollte dir sagen", "Könnten Sie mir bitte mitteilen-Kannst du mir sagen", "Mit freundlichen Grüßen-Liebe Grüße", "Ich freue mich auf Ihre Antwort-Ich freu mich auf deine Antwort"],
+          "explanation": "Formal = Sie, Informal = du. MUST use correct register in telc!"
+        },
+        {
+          "type": "match",
+          "text": "Ich bitte Sie dringend, Ich möchte mich beschweren, Wäre es möglich, Ich erkundige mich nach",
+          "context": "Bitte mach das schnell!, Ich finde das echt blöd, Geht das vielleicht?, Ich wollte mal fragen wegen",
+          "answer": ["Ich bitte Sie dringend-Bitte mach das schnell!", "Ich möchte mich beschweren-Ich finde das echt blöd", "Wäre es möglich-Geht das vielleicht?", "Ich erkundige mich nach-Ich wollte mal fragen wegen"],
+          "explanation": "Formal = polite distance, Informal = casual warmth."
+        },
+        {
+          "type": "match",
+          "text": "die Beschwerde, die Anfrage, die Kündigung, die Absage, die Zusage",
+          "context": "sich beschweren, anfragen, kündigen, absagen, zusagen",
+          "answer": ["die Beschwerde-sich beschweren", "die Anfrage-anfragen", "die Kündigung-kündigen", "die Absage-absagen", "die Zusage-zusagen"],
+          "explanation": "Nomen-Verb Paare: Know both forms!"
+        }
+      ]
+    },
+    {
+      "name": "Informelle E-Mail Phrasen",
+      "description": "Phrases for informal emails to friends.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Anrede informell: ___ Maria,",
+          "answer": "Liebe",
+          "explanation": "Liebe Maria / Lieber Thomas"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Vielen Dank für deine ___!",
+          "answer": "Nachricht",
+          "explanation": "'Vielen Dank für deine Nachricht!'"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Es ___ mir leid, dass ich so spät antworte.",
+          "answer": "tut",
+          "explanation": "'Es tut mir leid' = I'm sorry."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ vor, dass wir ins Kino gehen.",
+          "answer": "schlage",
+          "explanation": "'Ich schlage vor, dass...' = I suggest that..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Hast du ___, am Samstag zu meiner Party zu kommen?",
+          "answer": "Lust",
+          "explanation": "'Hast du Lust, ...?' = Do you feel like...?"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Gruß: Liebe ___!",
+          "answer": "Grüße",
+          "explanation": "'Liebe Grüße' = Kind regards (informal)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Kannst du mir bitte ___ geben, wann du kommst?",
+          "answer": "Bescheid",
+          "explanation": "'Bescheid geben' = to let someone know."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ mich schon auf unser Treffen!",
+          "answer": "freue",
+          "explanation": "'Ich freue mich auf...' = I look forward to..."
+        }
+      ]
+    },
+    {
+      "name": "E-Mail Cloze - Komplette Texte",
+      "description": "Fill in complete email texts with missing words.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Sehr {blank} Damen und Herren,\n\nich {blank} Ihnen, weil ich Ihre Anzeige für den Deutschkurs gelesen habe. Ich {blank} gerne wissen, ob noch Plätze {blank} sind. Könnten Sie mir bitte {blank}, wann der Kurs beginnt?\n\nMit {blank} Grüßen\nSaqib",
+          "answer": ["geehrte", "schreibe", "würde", "frei", "mitteilen", "freundlichen"],
+          "explanation": "Formal email: Anrede - Grund - Frage - Gruß. THE telc B1 pattern!"
+        },
+        {
+          "type": "cloze",
+          "text": "{blank} Thomas,\n\nvielen {blank} für deine Einladung! Ich komme sehr {blank} zu deiner Party. Soll ich etwas {blank}? Ich könnte einen Kuchen {blank}.\n\n{blank} Grüße\nMaria",
+          "answer": ["Lieber", "Dank", "gerne", "mitbringen", "backen", "Liebe"],
+          "explanation": "Informal: Lieber - Dank - Zusage - Angebot - Liebe Grüße"
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr geehrte Frau Schmidt,\n\n{blank} muss ich mich über den Service in Ihrem Restaurant {blank}. Am letzten Samstag mussten wir über eine {blank} auf unser Essen warten. {blank} war das Essen kalt. Ich {blank} Sie, das Problem zu lösen.\n\nMit freundlichen {blank}\nKlaus Weber",
+          "answer": ["leider", "beschweren", "Stunde", "Außerdem", "bitte", "Grüßen"],
+          "explanation": "Beschwerde: leider - Problem - Lösung fordern."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr geehrter Herr Müller,\n\nich möchte mich {blank} den Sprachkurs anmelden, der am 1. März {blank}. Ich hätte noch einige {blank}: Wie viel {blank} der Kurs? Und ist das Lehrbuch im {blank} enthalten?\n\nIch freue mich auf Ihre {blank}.\nAnna Becker",
+          "answer": ["für", "beginnt", "Fragen", "kostet", "Preis", "Antwort"],
+          "explanation": "Anmeldung + Fragen: sich anmelden - Fragen stellen - auf Antwort freuen."
+        }
+      ]
+    },
+    {
+      "name": "Hörverstehen - Schlüsselwörter",
+      "description": "Recognize key words in Listening comprehension.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "'Der Zug hat leider 20 Minuten Verspätung.' Schlüsselinfo?",
+          "context": "Train is 20 min late, Train arrives at 20:00, Train costs 20 Euro, Train has 20 wagons",
+          "answer": "Train is 20 min late",
+          "explanation": "'Verspätung' = delay."
+        },
+        {
+          "type": "choice",
+          "text": "'Die Veranstaltung findet statt.' Was bedeutet 'stattfinden'?",
+          "context": "takes place, is cancelled, is postponed, is moved",
+          "answer": "takes place",
+          "explanation": "stattfinden = to take place. Gegenteil: ausfallen."
+        },
+        {
+          "type": "choice",
+          "text": "'Die Veranstaltung fällt leider aus.' Was bedeutet 'ausfallen'?",
+          "context": "is cancelled, takes place, is postponed, starts late",
+          "answer": "is cancelled",
+          "explanation": "ausfallen = to be cancelled."
+        },
+        {
+          "type": "choice",
+          "text": "'Der Termin wurde verschoben.' Was bedeutet 'verschieben'?",
+          "context": "to postpone, to cancel, to confirm, to forget",
+          "answer": "to postpone",
+          "explanation": "verschieben = to postpone."
+        },
+        {
+          "type": "choice",
+          "text": "'Ab sofort gilt die neue Regelung.' Was bedeutet 'ab sofort'?",
+          "context": "from now on, until now, sometimes, never",
+          "answer": "from now on",
+          "explanation": "'Ab sofort' = from now on. Signals a CHANGE."
+        },
+        {
+          "type": "choice",
+          "text": "'Der Eintritt ist kostenlos.' Was bedeutet 'kostenlos'?",
+          "context": "free of charge, expensive, reduced, half price",
+          "answer": "free of charge",
+          "explanation": "kostenlos = free of charge."
+        },
+        {
+          "type": "choice",
+          "text": "Was signalisiert 'allerdings'?",
+          "context": "A restriction follows, Good news follows, A repetition follows, End of text",
+          "answer": "A restriction follows",
+          "explanation": "allerdings = however."
+        },
+        {
+          "type": "choice",
+          "text": "'Die Ermäßigung gilt nur für Studenten.' Was ist 'Ermäßigung'?",
+          "context": "discount, surcharge, tax, fee",
+          "answer": "discount",
+          "explanation": "Ermäßigung = discount."
+        }
+      ]
+    },
+    {
+      "name": "Konnektoren & Signalwörter (Matching)",
+      "description": "Match connectors with meanings for reading and Sprachbausteine.",
+      "questions": [
+        {
+          "type": "match",
+          "text": "deshalb, trotzdem, außerdem, allerdings, inzwischen",
+          "context": "therefore, nevertheless, moreover, however, meanwhile",
+          "answer": ["deshalb-therefore", "trotzdem-nevertheless", "außerdem-moreover", "allerdings-however", "inzwischen-meanwhile"],
+          "explanation": "These appear in EVERY telc B1 reading text!"
+        },
+        {
+          "type": "match",
+          "text": "sowohl...als auch, weder...noch, entweder...oder, einerseits...andererseits, nicht nur...sondern auch",
+          "context": "both...and, neither...nor, either...or, on one hand...on the other, not only...but also",
+          "answer": ["sowohl...als auch-both...and", "weder...noch-neither...nor", "entweder...oder-either...or", "einerseits...andererseits-on one hand...on the other", "nicht nur...sondern auch-not only...but also"],
+          "explanation": "Paired connectors - telc B1 Sprachbausteine favorites!"
+        },
+        {
+          "type": "match",
+          "text": "obwohl, falls, sobald, solange, bevor",
+          "context": "although, in case, as soon as, as long as, before",
+          "answer": ["obwohl-although", "falls-in case", "sobald-as soon as", "solange-as long as", "bevor-before"],
+          "explanation": "Nebensatz-Konnektoren: Verb goes to END!"
+        }
+      ]
+    },
+    {
+      "name": "Sprachbausteine - Konnektoren im Kontext",
+      "description": "Fill in the correct connector. Exactly like telc B1 Sprachbausteine Teil 1!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich möchte den Kurs besuchen, ___ ich habe keine Zeit.",
+          "context": "aber, und, deshalb, weil",
+          "answer": "aber",
+          "explanation": "'aber' = but. Contrast."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat die Prüfung bestanden, ___ er wenig gelernt hat.",
+          "context": "obwohl, weil, damit, falls",
+          "answer": "obwohl",
+          "explanation": "'obwohl' = although. Unexpected!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich lerne Deutsch, ___ ich in Deutschland arbeiten möchte.",
+          "context": "weil, obwohl, trotzdem, allerdings",
+          "answer": "weil",
+          "explanation": "'weil' = because. Verb at END!"
+        },
+        {
+          "type": "choice",
+          "text": "Das Wetter war schlecht. ___ sind wir zu Hause geblieben.",
+          "context": "Deshalb, Trotzdem, Obwohl, Außerdem",
+          "answer": "Deshalb",
+          "explanation": "'Deshalb' = therefore. Consequence."
+        },
+        {
+          "type": "choice",
+          "text": "Es hat geregnet. ___ sind wir spazieren gegangen.",
+          "context": "Trotzdem, Deshalb, Weil, Obwohl",
+          "answer": "Trotzdem",
+          "explanation": "'Trotzdem' = nevertheless. Unexpected!"
+        },
+        {
+          "type": "choice",
+          "text": "Bitte rufen Sie an, ___ Sie Fragen haben.",
+          "context": "falls, weil, obwohl, deshalb",
+          "answer": "falls",
+          "explanation": "'falls' = in case. Conditional."
+        },
+        {
+          "type": "choice",
+          "text": "Er kann ___ Deutsch ___ Englisch. Er spricht nur Türkisch.",
+          "context": "weder...noch, sowohl...als auch, entweder...oder, nicht nur...sondern auch",
+          "answer": "weder...noch",
+          "explanation": "'weder...noch' = neither...nor."
+        },
+        {
+          "type": "choice",
+          "text": "Sie spricht ___ Deutsch ___ Englisch. Sehr sprachbegabt!",
+          "context": "sowohl...als auch, weder...noch, entweder...oder, zwar...aber",
+          "answer": "sowohl...als auch",
+          "explanation": "'sowohl...als auch' = both...and."
+        }
+      ]
+    },
+    {
+      "name": "Redemittel nach Situation (Matching)",
+      "description": "Match each email situation with the correct opening phrase.",
+      "questions": [
+        {
+          "type": "match",
+          "text": "Beschwerde, Information bitten, Anmeldung, Termin absagen, Sich bedanken",
+          "context": "Leider muss ich mich beschweren, Könnten Sie mir bitte mitteilen, Hiermit möchte ich mich anmelden, Leider kann ich den Termin nicht wahrnehmen, Vielen Dank für Ihre Hilfe",
+          "answer": ["Beschwerde-Leider muss ich mich beschweren", "Information bitten-Könnten Sie mir bitte mitteilen", "Anmeldung-Hiermit möchte ich mich anmelden", "Termin absagen-Leider kann ich den Termin nicht wahrnehmen", "Sich bedanken-Vielen Dank für Ihre Hilfe"],
+          "explanation": "Each email type has its KEY PHRASE!"
+        },
+        {
+          "type": "match",
+          "text": "Wohnung suchen, Kurs buchen, Umtausch, Entschuldigung, Vertrag kündigen",
+          "context": "Ich suche eine 2-Zimmer-Wohnung, Ich möchte mich für den Kurs anmelden, Ich möchte das Produkt umtauschen, Es tut mir leid dass ich..., Hiermit kündige ich meinen Vertrag",
+          "answer": ["Wohnung suchen-Ich suche eine 2-Zimmer-Wohnung", "Kurs buchen-Ich möchte mich für den Kurs anmelden", "Umtausch-Ich möchte das Produkt umtauschen", "Entschuldigung-Es tut mir leid dass ich...", "Vertrag kündigen-Hiermit kündige ich meinen Vertrag"],
+          "explanation": "TOP 5 telc B1 Schreiben scenarios!"
+        }
+      ]
+    },
+    {
+      "name": "Wichtige Kollokationen",
+      "description": "Fixed verb-preposition combinations for natural writing.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich möchte mich über die Qualität ___. (complain)",
+          "answer": "beschweren",
+          "explanation": "sich beschweren über + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat sich um die Stelle ___. (applied)",
+          "answer": "beworben",
+          "explanation": "sich bewerben um + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wir haben uns für das Hotel ___. (decided)",
+          "answer": "entschieden",
+          "explanation": "sich entscheiden für + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat an der Veranstaltung ___. (participated)",
+          "answer": "teilgenommen",
+          "explanation": "teilnehmen an + Dat"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich muss mich auf die Prüfung ___. (prepare)",
+          "answer": "vorbereiten",
+          "explanation": "sich vorbereiten auf + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er hat sich für das Geschenk ___. (thanked)",
+          "answer": "bedankt",
+          "explanation": "sich bedanken für + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Können Sie sich um das Problem ___? (take care)",
+          "answer": "kümmern",
+          "explanation": "sich kümmern um + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich habe mich für den Kurs ___. (registered)",
+          "answer": "angemeldet",
+          "explanation": "sich anmelden für + Akk"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich muss einen Antrag auf Kindergeld ___. (submit)",
+          "answer": "stellen",
+          "explanation": "einen Antrag stellen = to submit an application."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie hat sich von ihrem Freund ___. (said goodbye)",
+          "answer": "verabschiedet",
+          "explanation": "sich verabschieden von + Dat"
+        }
+      ]
+    },
+    {
+      "name": "Durchsagen verstehen (Conversation)",
+      "description": "Practice understanding announcements at train stations and doctor offices.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Ansage einer Arztpraxis",
+          "context": "Ansage: Sie haben die Praxis von Doktor {blank} erreicht.|Ansage: Unsere Sprechzeiten sind Montag bis {blank} von 8 bis 12 Uhr.|Ansage: Am {blank} haben wir auch nachmittags von 14 bis {blank} Uhr geöffnet.|Ansage: Bitte hinterlassen Sie eine Nachricht nach dem {blank}.",
+          "answer": ["Schneider", "Freitag", "Donnerstag", "18", "Signalton"],
+          "explanation": "Key info: Name, days, times, instructions."
+        },
+        {
+          "type": "conversation",
+          "text": "Durchsage am Bahnhof",
+          "context": "Durchsage: Achtung auf Gleis {blank}!|Durchsage: Der ICE nach {blank} hat heute circa {blank} Minuten Verspätung.|Durchsage: Der Zug fährt heute von Gleis {blank} ab.|Durchsage: Wir bitten um {blank}.",
+          "answer": ["7", "München", "15", "9", "Entschuldigung"],
+          "explanation": "Track, destination, delay, platform change."
+        },
+        {
+          "type": "conversation",
+          "text": "Wetterbericht im Radio",
+          "context": "Moderator: Und jetzt der Wetterbericht für {blank}.|Moderator: Im Norden bleibt es {blank} bei Temperaturen um 10 Grad.|Moderator: Im Süden scheint die {blank} bei bis zu {blank} Grad.|Moderator: Am Wochenende wird es überall {blank}.",
+          "answer": ["morgen", "bewölkt", "Sonne", "25", "wärmer"],
+          "explanation": "When, where (N/S), what, temperature."
+        }
+      ]
+    },
+    {
+      "name": "Am Telefon & Behörden (Conversation)",
+      "description": "Practice phone calls and office visits.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Anruf bei der Sprachschule",
+          "context": "Sekretärin: Sprachschule Berlin, guten Tag. Was kann ich für Sie {blank}?|Sie: Guten Tag! Ich möchte mich für einen {blank} anmelden.|Sekretärin: Welches Niveau?|Sie: Niveau {blank}. Wann beginnt der nächste Kurs?|Sekretärin: Am ersten {blank}. Der Kurs kostet 350 Euro.",
+          "answer": ["tun", "Deutschkurs", "B1", "März"],
+          "explanation": "Begrüßung - Anmeldung - Niveau - Termin/Preis."
+        },
+        {
+          "type": "conversation",
+          "text": "Beim Einwohnermeldeamt",
+          "context": "Beamter: Guten Tag, Sie möchten sich {blank}?|Sie: Ja, ich bin letzte Woche {blank}.|Beamter: Haben Sie Ihren {blank} dabei?|Sie: Ja, hier sind meine {blank}.|Beamter: Gut, füllen Sie bitte dieses {blank} aus.",
+          "answer": ["ummelden", "umgezogen", "Personalausweis", "Unterlagen", "Formular"],
+          "explanation": "ummelden - Ausweis - Unterlagen - Formular."
+        },
+        {
+          "type": "conversation",
+          "text": "Arzttermin vereinbaren",
+          "context": "Hilfe: Praxis Dr. Weber, guten {blank}.|Sie: Guten Tag, ich hätte gerne einen {blank}.|Hilfe: Was haben Sie für {blank}?|Sie: Ich habe seit drei Tagen starke {blank}.|Hilfe: Können Sie morgen um {blank} Uhr kommen?",
+          "answer": ["Tag", "Termin", "Beschwerden", "Kopfschmerzen", "10"],
+          "explanation": "Begrüßung - Terminwunsch - Beschwerden - Uhrzeit."
+        }
+      ]
+    }
+  ]
+}

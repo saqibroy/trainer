@@ -1,0 +1,239 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Gesundheit & Körper (Buch Kap. D)",
+    "description": "Medical vocabulary, body parts, illnesses, and health situations from Deutsch üben B1 Chapter D. Essential for telc B1 Listening (doctor visits, health topics) and Reading (health articles)."
+  },
+  "vocabulary": [
+    { "word": "das Fieber", "forms": ["das Fieber"], "meaning": "fever" },
+    { "word": "schwitzen", "forms": ["schwitzen", "schwitzte", "hat geschwitzt"], "meaning": "to sweat" },
+    { "word": "frieren", "forms": ["frieren", "fror", "hat gefroren"], "meaning": "to freeze/be cold" },
+    { "word": "sich wohlfühlen", "forms": ["sich wohlfühlen", "fühlte sich wohl", "hat sich wohlgefühlt"], "meaning": "to feel well" },
+    { "word": "der Zustand", "forms": ["der Zustand", "die Zustände"], "meaning": "condition/state" },
+    { "word": "krankmelden", "forms": ["krankmelden", "meldete krank", "hat krankgemeldet"], "meaning": "to call in sick" },
+    { "word": "der Termin", "forms": ["der Termin", "die Termine"], "meaning": "appointment" },
+    { "word": "der Schlaf", "forms": ["der Schlaf"], "meaning": "sleep" },
+    { "word": "einschlafen", "forms": ["einschlafen", "schlief ein", "ist eingeschlafen"], "meaning": "to fall asleep" },
+    { "word": "aufwachen", "forms": ["aufwachen", "wachte auf", "ist aufgewacht"], "meaning": "to wake up" },
+    { "word": "sich ausruhen", "forms": ["sich ausruhen", "ruhte sich aus", "hat sich ausgeruht"], "meaning": "to rest" },
+    { "word": "die Schwangerschaft", "forms": ["die Schwangerschaft", "die Schwangerschaften"], "meaning": "pregnancy" },
+    { "word": "die Geburt", "forms": ["die Geburt", "die Geburten"], "meaning": "birth" },
+    { "word": "die Kraft", "forms": ["die Kraft", "die Kräfte"], "meaning": "strength/power" },
+    { "word": "sich erholen", "forms": ["sich erholen", "erholte sich", "hat sich erholt"], "meaning": "to recover" },
+    { "word": "krankschreiben", "forms": ["krankschreiben", "schrieb krank", "hat krankgeschrieben"], "meaning": "to give a sick note" },
+    { "word": "die Lunge", "forms": ["die Lunge", "die Lungen"], "meaning": "lung" },
+    { "word": "die Leber", "forms": ["die Leber", "die Lebern"], "meaning": "liver" },
+    { "word": "der Magen", "forms": ["der Magen", "die Mägen"], "meaning": "stomach" },
+    { "word": "das Herz", "forms": ["das Herz", "die Herzen"], "meaning": "heart" },
+    { "word": "der Darm", "forms": ["der Darm", "die Därme"], "meaning": "intestine" },
+    { "word": "das Blut", "forms": ["das Blut"], "meaning": "blood" },
+    { "word": "atmen", "forms": ["atmen", "atmete", "hat geatmet"], "meaning": "to breathe" },
+    { "word": "blind", "forms": ["blind"], "meaning": "blind" },
+    { "word": "taub", "forms": ["taub"], "meaning": "deaf" },
+    { "word": "körperbehindert", "forms": ["körperbehindert"], "meaning": "physically disabled" },
+    { "word": "schwanger", "forms": ["schwanger"], "meaning": "pregnant" },
+    { "word": "durstig", "forms": ["durstig"], "meaning": "thirsty" },
+    { "word": "hungrig", "forms": ["hungrig"], "meaning": "hungry" },
+    { "word": "müde", "forms": ["müde"], "meaning": "tired" }
+  ],
+  "exercises": [
+    {
+      "name": "Beim Arzt - Gesundheitswortschatz",
+      "description": "Practice health vocabulary used at the doctor's office. Important for Listening Teil 2-3 and Reading.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ralf, du musst jetzt ___ gehen. Es ist spät. (go to bed)",
+          "answer": "schlafen",
+          "explanation": "schlafen gehen = to go to bed. Important everyday expression."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bin gar nicht ___. Kann ich noch wach bleiben?",
+          "context": "müde, durstig, hungrig, wütend",
+          "answer": "müde",
+          "explanation": "müde = tired. 'Ich bin nicht müde' = I'm not tired."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich kann nicht ___. Ich bin so aufgeregt. (fall asleep)",
+          "answer": "einschlafen",
+          "explanation": "einschlafen = to fall asleep. Trennbares Verb: ich schlafe ein."
+        },
+        {
+          "type": "choice",
+          "text": "Ich ___ und friere abwechselnd. Ich glaube, ich habe Fieber.",
+          "context": "schwitze, atme, schlafe, ruhe",
+          "answer": "schwitze",
+          "explanation": "schwitzen = to sweat. Schwitzen und frieren = sweating and freezing (fever symptoms)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Du bist ja ganz heiß! In diesem ___ kannst du nicht in die Schule gehen. (condition)",
+          "answer": "Zustand",
+          "explanation": "der Zustand = condition/state. 'In diesem Zustand' = in this condition."
+        },
+        {
+          "type": "choice",
+          "text": "Ich rufe in der Schule an, um dich ___.",
+          "context": "krankzumelden, auszuruhen, einzuschlafen, aufzuwachen",
+          "answer": "krankzumelden",
+          "explanation": "krankmelden = to call in sick. 'Um dich krankzumelden' = to report you sick."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Kannst du bei Doktor Müller einen ___ ausmachen? (appointment)",
+          "answer": "Termin",
+          "explanation": "einen Termin ausmachen = to make an appointment. Very common at doctor's office."
+        },
+        {
+          "type": "choice",
+          "text": "Ich habe schlecht geträumt. Deshalb bin ich schon um fünf Uhr ___.",
+          "context": "aufgewacht, eingeschlafen, aufgestanden, weggegangen",
+          "answer": "aufgewacht",
+          "explanation": "aufwachen = to wake up. 'Ich bin aufgewacht' = I woke up. Uses 'sein' in Perfekt."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Du hast zu viel ___. Jetzt frühstücke erst einmal. (stress)",
+          "answer": "Stress",
+          "explanation": "der Stress = stress. 'Zu viel Stress haben' = to have too much stress."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ralf, du brauchst deinen ___. Hör eine Geschichte, dann kommst du zur Ruhe. (sleep)",
+          "answer": "Schlaf",
+          "explanation": "der Schlaf = sleep. 'Seinen Schlaf brauchen' = to need one's sleep."
+        }
+      ]
+    },
+    {
+      "name": "Körperteile & Organe",
+      "description": "Body parts and organs with articles. Testing your knowledge of gender (der/die/das) which is essential for correct German.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Welcher Artikel? ___ Kopf",
+          "context": "der, die, das, den",
+          "answer": "der",
+          "explanation": "der Kopf = the head. Maskulin."
+        },
+        {
+          "type": "choice",
+          "text": "Welcher Artikel? ___ Herz",
+          "context": "der, die, das, dem",
+          "answer": "das",
+          "explanation": "das Herz = the heart. Neutral."
+        },
+        {
+          "type": "choice",
+          "text": "Welcher Artikel? ___ Lunge",
+          "context": "der, die, das, dem",
+          "answer": "die",
+          "explanation": "die Lunge = the lung. Feminin."
+        },
+        {
+          "type": "choice",
+          "text": "___ ist das Organ, das das Blut durch die Adern pumpt.",
+          "context": "Das Herz, Die Lunge, Die Leber, Der Darm",
+          "answer": "Das Herz",
+          "explanation": "Das Herz pumpt das Blut durch die Adern = The heart pumps blood through the veins."
+        },
+        {
+          "type": "choice",
+          "text": "___ ist das Organ, das beim Atmen die Luft aufnimmt.",
+          "context": "Die Lunge, Das Herz, Die Leber, Der Magen",
+          "answer": "Die Lunge",
+          "explanation": "Die Lunge = the lung. atmen = to breathe, Luft aufnehmen = to take in air."
+        },
+        {
+          "type": "choice",
+          "text": "___ ist das Organ, das das Blut von giftigen Substanzen reinigt.",
+          "context": "Die Leber, Der Darm, Das Herz, Die Lunge",
+          "answer": "Die Leber",
+          "explanation": "Die Leber = the liver. reinigen = to clean/purify."
+        },
+        {
+          "type": "choice",
+          "text": "___ ist das Organ, in dem die Nahrung nach dem Essen bleibt.",
+          "context": "Der Magen, Der Darm, Die Leber, Das Herz",
+          "answer": "Der Magen",
+          "explanation": "Der Magen = the stomach. die Nahrung = food/nutrition."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Jemand, der nicht sehen kann, ist ___.",
+          "answer": "blind",
+          "explanation": "blind = blind. sehbehindert = visually impaired (milder form)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Jemand, der nicht hören kann, ist ___ oder gehörlos.",
+          "answer": "taub",
+          "explanation": "taub = deaf. gehörlos is the more modern/polite term."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Jemand, der im Rollstuhl sitzt, ist ___.",
+          "answer": "körperbehindert",
+          "explanation": "körperbehindert = physically disabled. der Rollstuhl = wheelchair."
+        }
+      ]
+    },
+    {
+      "name": "Schwangerschaft & Geburt - Leseverstehen",
+      "description": "Reading comprehension practice based on the 'Hannah ist schwanger' text from Chapter D.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "2017 setzte Hannah die ___ ab und erwartete bald darauf ihr erstes Kind. (contraceptive pill)",
+          "answer": "Pille",
+          "explanation": "die Pille = the pill (contraceptive). 'Die Pille absetzen' = to stop taking the pill."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ihr ging es in den ersten drei Monaten der ___ nicht gut. (pregnancy)",
+          "answer": "Schwangerschaft",
+          "explanation": "die Schwangerschaft = pregnancy. From: schwanger = pregnant."
+        },
+        {
+          "type": "choice",
+          "text": "Sie litt unter Übelkeit und ___.",
+          "context": "Müdigkeit, Kraft, Freude, Geduld",
+          "answer": "Müdigkeit",
+          "explanation": "die Müdigkeit = tiredness/fatigue. Common pregnancy symptom."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Hannah ließ sich von ihrem Arzt ___. (give sick note)",
+          "answer": "krankschreiben",
+          "explanation": "krankschreiben = to give a sick note. 'Sich krankschreiben lassen' = to get a sick note."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Im Frühling brachte Hannah eine gesunde Tochter zur ___. (world)",
+          "answer": "Welt",
+          "explanation": "zur Welt bringen = to give birth. 'Ein Kind zur Welt bringen' = to bring a child into the world."
+        },
+        {
+          "type": "choice",
+          "text": "Die ___ verlief normal, dauerte aber zwölf Stunden.",
+          "context": "Geburt, Schwangerschaft, Kraft, Müdigkeit",
+          "answer": "Geburt",
+          "explanation": "die Geburt = birth. 'Die Geburt verlief normal' = the birth went normally."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das hat Hannah viel ___ gekostet. (strength)",
+          "answer": "Kraft",
+          "explanation": "die Kraft = strength/power. 'Viel Kraft kosten' = to cost a lot of strength."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie ___ sich noch eine Woche im Krankenhaus. (recovered)",
+          "answer": "erholte",
+          "explanation": "sich erholen = to recover. 'Sie erholte sich' = she recovered. Reflexive verb."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Politik, Natur & Freizeit (Buch Kap. F, L, M)",
+    "description": "Advanced B1 vocabulary from Deutsch üben B1 - Weather & Nature (F), Leisure & Culture (L), Politics & Society (M). These topics appear in telc B1 Reading Teil 2-3 and Listening Teil 2-3."
+  },
+  "vocabulary": [
+    { "word": "der Wetterbericht", "forms": ["der Wetterbericht", "die Wetterberichte"], "meaning": "weather report" },
+    { "word": "schneien", "forms": ["schneien", "schneite", "hat geschneit"], "meaning": "to snow" },
+    { "word": "der Frost", "forms": ["der Frost"], "meaning": "frost" },
+    { "word": "das Glatteis", "forms": ["das Glatteis"], "meaning": "black ice" },
+    { "word": "mild", "forms": ["mild"], "meaning": "mild (weather)" },
+    { "word": "feucht", "forms": ["feucht"], "meaning": "humid/damp" },
+    { "word": "sinken", "forms": ["sinken", "sank", "ist gesunken"], "meaning": "to sink/drop" },
+    { "word": "steigen", "forms": ["steigen", "stieg", "ist gestiegen"], "meaning": "to rise/climb" },
+    { "word": "die Nachricht", "forms": ["die Nachricht", "die Nachrichten"], "meaning": "news/message" },
+    { "word": "die Gleichberechtigung", "forms": ["die Gleichberechtigung"], "meaning": "equal rights" },
+    { "word": "die Demokratie", "forms": ["die Demokratie", "die Demokratien"], "meaning": "democracy" },
+    { "word": "wählen", "forms": ["wählen", "wählte", "hat gewählt"], "meaning": "to vote/choose" },
+    { "word": "die Regierung", "forms": ["die Regierung", "die Regierungen"], "meaning": "government" },
+    { "word": "das Gesetz", "forms": ["das Gesetz", "die Gesetze"], "meaning": "law" },
+    { "word": "der Kompromiss", "forms": ["der Kompromiss", "die Kompromisse"], "meaning": "compromise" },
+    { "word": "fordern", "forms": ["fordern", "forderte", "hat gefordert"], "meaning": "to demand" },
+    { "word": "unterstützen", "forms": ["unterstützen", "unterstützte", "hat unterstützt"], "meaning": "to support" },
+    { "word": "die Ausstellung", "forms": ["die Ausstellung", "die Ausstellungen"], "meaning": "exhibition" },
+    { "word": "spannend", "forms": ["spannend"], "meaning": "exciting/thrilling" },
+    { "word": "der Verein", "forms": ["der Verein", "die Vereine"], "meaning": "club/association" }
+  ],
+  "exercises": [
+    {
+      "name": "Wetter & Natur - Wettervorhersage verstehen",
+      "description": "Weather vocabulary for understanding weather reports in Listening. Based on Chapter F.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Nimm einen Schirm mit, im ___ haben sie Regen vorhergesagt. (weather report)",
+          "answer": "Wetterbericht",
+          "explanation": "der Wetterbericht = weather report. Also: die Wettervorhersage = weather forecast."
+        },
+        {
+          "type": "choice",
+          "text": "Es soll heute Nacht ___ geben. Die Blumen müssen rein.",
+          "context": "Frost, Hitze, Nebel, Sturm",
+          "answer": "Frost",
+          "explanation": "der Frost = frost. Below 0°C. Plants need to be brought inside."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Es hat geschneit und die Straßen sind ___. (slippery)",
+          "answer": "glatt",
+          "explanation": "glatt = slippery. 'Glatte Straßen' = slippery roads. das Glatteis = black ice."
+        },
+        {
+          "type": "choice",
+          "text": "Warum hört man den Donner nach dem ___?",
+          "context": "Blitz, Regen, Wind, Schnee",
+          "answer": "Blitz",
+          "explanation": "der Blitz = lightning. der Donner = thunder. Light is faster than sound."
+        },
+        {
+          "type": "choice",
+          "text": "Die Temperaturen ___ morgen auf 30 Grad.",
+          "context": "steigen, sinken, fallen, schneien",
+          "answer": "steigen",
+          "explanation": "steigen = to rise. 'Die Temperaturen steigen' = temperatures are rising. Gegenteil: sinken/fallen."
+        },
+        {
+          "type": "choice",
+          "text": "Im Herbst ___ die Temperaturen oft stark.",
+          "context": "sinken, steigen, schneien, blasen",
+          "answer": "sinken",
+          "explanation": "sinken = to drop/fall. 'Die Temperaturen sinken' = temperatures drop."
+        },
+        {
+          "type": "choice",
+          "text": "Das Klima hier ist ___. Die Winter sind nicht so kalt.",
+          "context": "mild, feucht, trocken, heiß",
+          "answer": "mild",
+          "explanation": "mild = mild (moderate temperature). 'Mildes Klima' = mild climate."
+        }
+      ]
+    },
+    {
+      "name": "Politik & Gesellschaft - Leseverstehen",
+      "description": "Political and social vocabulary. These appear in telc Reading Teil 2-3 (newspaper articles).",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Die Staatsform, in der das Volk mitbestimmt, nennt man ___. (democracy)",
+          "answer": "Demokratie",
+          "explanation": "die Demokratie = democracy. 'In einer Demokratie wählt das Volk.'"
+        },
+        {
+          "type": "choice",
+          "text": "Alle Bürger mit deutschem Pass dürfen ab 18 Jahren ___.",
+          "context": "wählen, regieren, protestieren, streiken",
+          "answer": "wählen",
+          "explanation": "wählen = to vote. 'Wahlrecht ab 18' = voting rights from age 18."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Parlament stimmt über die ___ der Regierung ab. (laws)",
+          "answer": "Gesetze",
+          "explanation": "die Gesetze = laws. 'Über Gesetze abstimmen' = to vote on laws."
+        },
+        {
+          "type": "choice",
+          "text": "Die Partei, die die ___ im Bundestag hat, stellt den Bundeskanzler.",
+          "context": "Mehrheit, Minderheit, Hälfte, Stimme",
+          "answer": "Mehrheit",
+          "explanation": "die Mehrheit = majority. Gegenteil: die Minderheit = minority."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Viele Bürger ___ bessere Arbeitsbedingungen. (demand)",
+          "answer": "fordern",
+          "explanation": "fordern = to demand. 'Bessere Bedingungen fordern' = to demand better conditions."
+        },
+        {
+          "type": "choice",
+          "text": "Die UNO versucht, Konflikte in der Welt zu ___.",
+          "context": "lösen, fordern, wählen, regieren",
+          "answer": "lösen",
+          "explanation": "lösen = to solve. 'Konflikte lösen' = to solve conflicts. Also: Probleme lösen."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Am Weltfrauentag gab es Demonstrationen für ___. (equal rights)",
+          "answer": "Gleichberechtigung",
+          "explanation": "die Gleichberechtigung = equal rights/equality."
+        },
+        {
+          "type": "choice",
+          "text": "Man kann einen Kompromiss ___.",
+          "context": "finden, machen, verlangen, helfen",
+          "answer": "finden",
+          "explanation": "einen Kompromiss finden/suchen = to find/seek a compromise."
+        }
+      ]
+    },
+    {
+      "name": "Wirtschaft & Nachhaltigkeit",
+      "description": "Economy and sustainability vocabulary from Chapter M. Common in telc Reading.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "In der Wirtschaft regelt die ___ das Angebot.",
+          "context": "Nachfrage, Regierung, Demokratie, Mehrheit",
+          "answer": "Nachfrage",
+          "explanation": "die Nachfrage = demand. 'Angebot und Nachfrage' = supply and demand."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Der Markt für Bioprodukte ___. (is growing)",
+          "answer": "wächst",
+          "explanation": "wachsen = to grow. 'Der Markt wächst' = the market is growing."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'Gewinn'?",
+          "context": "Verlust, Export, Import, Kredit",
+          "answer": "Verlust",
+          "explanation": "der Gewinn (profit) ↔ der Verlust (loss). Important business vocabulary."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'Export'?",
+          "context": "Import, Gewinn, Verlust, Handel",
+          "answer": "Import",
+          "explanation": "der Export ↔ der Import. exportieren ↔ importieren."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Nachhaltige ___ bedeutet, dass wir nicht auf Kosten zukünftiger Generationen leben. (development)",
+          "answer": "Entwicklung",
+          "explanation": "die Entwicklung = development. 'Nachhaltige Entwicklung' = sustainable development."
+        },
+        {
+          "type": "choice",
+          "text": "Der Verbrauch an Energie nimmt zu. Das Ziel ist, ihn zu ___.",
+          "context": "reduzieren, erhöhen, entwickeln, produzieren",
+          "answer": "reduzieren",
+          "explanation": "reduzieren = to reduce. 'Den Verbrauch reduzieren' = to reduce consumption."
+        }
+      ]
+    },
+    {
+      "name": "Behörden, Bank & Polizei (Kap. J)",
+      "description": "Official and institutional vocabulary from Chapter J. Useful for Listening and formal correspondence.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich möchte ein Konto ___. (open)",
+          "answer": "eröffnen",
+          "explanation": "ein Konto eröffnen = to open an account. 'Ich möchte ein Konto eröffnen.'"
+        },
+        {
+          "type": "choice",
+          "text": "Ich möchte 500 Euro von meinem Konto ___.",
+          "context": "abheben, einzahlen, überweisen, sparen",
+          "answer": "abheben",
+          "explanation": "Geld abheben = to withdraw money. Gegenteil: einzahlen = to deposit."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Können Sie das Geld bitte auf mein Konto ___? (transfer)",
+          "answer": "überweisen",
+          "explanation": "überweisen = to transfer (money). 'Geld überweisen' = to transfer money."
+        },
+        {
+          "type": "choice",
+          "text": "David wurde sein Rad gestohlen und er machte eine ___ bei der Polizei.",
+          "context": "Anzeige, Rechnung, Beschwerde, Quittung",
+          "answer": "Anzeige",
+          "explanation": "eine Anzeige machen = to file a report (with police). 'Anzeige erstatten' = to press charges."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Mist, ich habe falsch geparkt und einen ___ bekommen! (parking ticket)",
+          "answer": "Strafzettel",
+          "explanation": "der Strafzettel = parking ticket/fine. 'Einen Strafzettel bekommen' = to get a ticket."
+        },
+        {
+          "type": "choice",
+          "text": "Wenn es brennt, ruft man die ___.",
+          "context": "Feuerwehr, Polizei, Ambulanz, Versicherung",
+          "answer": "Feuerwehr",
+          "explanation": "die Feuerwehr = fire department. Emergency number in Germany: 112."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ein Polizist regelte nach dem Unfall den ___. (traffic)",
+          "answer": "Verkehr",
+          "explanation": "der Verkehr = traffic. 'Den Verkehr regeln' = to direct traffic."
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,4 @@
-import { useState } from 'react';
-import { DndContext, DragEndEvent, DragOverlay, DragStartEvent, closestCenter, PointerSensor, useSensor, useSensors } from '@dnd-kit/core';
-import { SortableContext, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';
-import { CSS } from '@dnd-kit/utilities';
+import { useState, useCallback } from 'react';
 
 interface MatchQuestionProps {
   leftItems: string[];
@@ -12,304 +9,205 @@ interface MatchQuestionProps {
   handleWordClick: (vocab: any) => void;
 }
 
-interface MatchPair {
-  id: string;
-  leftItem: string;
-  rightItem: string | null;
-}
-
-// Draggable right-side item
-function DraggableRightItem({ id, text, highlightVocabulary, handleWordClick }: {
-  id: string;
-  text: string;
-  highlightVocabulary: (text: string, onClick: (vocab: any) => void) => React.ReactNode;
-  handleWordClick: (vocab: any) => void;
-}) {
-  const {
-    attributes,
-    listeners,
-    setNodeRef,
-    transform,
-    transition,
-    isDragging,
-  } = useSortable({ id });
-
-  const style = {
-    transform: CSS.Transform.toString(transform),
-    transition,
-    opacity: isDragging ? 0.5 : 1,
-  };
-
-  return (
-    <div
-      ref={setNodeRef}
-      style={style}
-      {...attributes}
-      {...listeners}
-      className={`
-        p-4 bg-yellow-100 border-2 border-yellow-400 rounded-lg 
-        cursor-grab active:cursor-grabbing
-        hover:bg-yellow-200 hover:border-yellow-500
-        shadow-sm hover:shadow-md
-        transition-all
-        ${isDragging ? 'shadow-lg z-50' : ''}
-      `}
-    >
-      <div className="text-gray-900 font-medium">
-        {highlightVocabulary(text, handleWordClick)}
-      </div>
-    </div>
-  );
-}
-
-// Droppable left-side slot
-function DroppableLeftSlot({ 
-  id, 
-  leftText, 
-  rightText, 
-  highlightVocabulary, 
-  handleWordClick,
-  onClear
-}: {
-  id: string;
-  leftText: string;
-  rightText: string | null;
-  highlightVocabulary: (text: string, onClick: (vocab: any) => void) => React.ReactNode;
-  handleWordClick: (vocab: any) => void;
-  onClear: () => void;
-}) {
-  const { setNodeRef, isOver } = useSortable({ id });
-
-  return (
-    <div
-      ref={setNodeRef}
-      className={`
-        p-4 rounded-lg border-2 transition-all
-        ${rightText 
-          ? 'bg-green-50 border-green-400' 
-          : isOver 
-            ? 'bg-blue-100 border-blue-400 border-dashed' 
-            : 'bg-blue-50 border-blue-300 border-dashed'
-        }
-      `}
-    >
-      <div className="flex items-center justify-between">
-        <div className="flex-1">
-          <div className="text-gray-900 font-semibold mb-2">
-            {highlightVocabulary(leftText, handleWordClick)}
-          </div>
-          {rightText ? (
-            <div className="flex items-center gap-2">
-              <div className="flex-1 px-3 py-2 bg-white rounded border-2 border-green-500 text-gray-900">
-                {highlightVocabulary(rightText, handleWordClick)}
-              </div>
-              <button
-                onClick={onClear}
-                className="px-2 py-1 text-sm bg-red-500 text-white rounded hover:bg-red-600"
-              >
-                ✕
-              </button>
-            </div>
-          ) : (
-            <div className="px-3 py-2 bg-gray-100 rounded border-2 border-dashed border-gray-300 text-gray-400 text-center">
-              Drop here...
-            </div>
-          )}
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function MatchQuestion({
   leftItems,
   rightItems,
   onSubmit,
   disabled,
   highlightVocabulary,
-  handleWordClick
+  handleWordClick,
 }: MatchQuestionProps) {
-  // Initialize match pairs (left items with empty right slots)
-  const [matchPairs, setMatchPairs] = useState<MatchPair[]>(
-    leftItems.map((item, idx) => ({
-      id: `left-${idx}`,
-      leftItem: item,
-      rightItem: null
-    }))
+  const [shuffledRight] = useState<string[]>(() => [...rightItems].sort(() => Math.random() - 0.5));
+  const [matches, setMatches] = useState<(number | null)[]>(leftItems.map(() => null));
+  const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
+  const [selectedRight, setSelectedRight] = useState<number | null>(null);
+
+  const usedRightIndices = new Set(matches.filter((m): m is number => m !== null));
+
+  const tryMatch = useCallback(
+    (leftIdx: number, rightIdx: number) => {
+      setMatches((prev) => {
+        const next = [...prev];
+        next[leftIdx] = rightIdx;
+        return next;
+      });
+      setSelectedLeft(null);
+      setSelectedRight(null);
+    },
+    [],
   );
 
-  // Available items on the right (not yet matched)
-  const [availableRightItems, setAvailableRightItems] = useState<Array<{ id: string; text: string }>>(
-    rightItems.map((item, idx) => ({
-      id: `right-${idx}`,
-      text: item
-    }))
+  const handleLeftClick = useCallback(
+    (idx: number) => {
+      if (disabled) return;
+      if (matches[idx] !== null) {
+        setMatches((prev) => { const next = [...prev]; next[idx] = null; return next; });
+        setSelectedLeft(null);
+        setSelectedRight(null);
+        return;
+      }
+      if (selectedRight !== null) {
+        tryMatch(idx, selectedRight);
+      } else {
+        setSelectedLeft(selectedLeft === idx ? null : idx);
+      }
+    },
+    [disabled, matches, selectedRight, selectedLeft, tryMatch],
   );
 
-  const [activeId, setActiveId] = useState<string | null>(null);
-
-  const sensors = useSensors(
-    useSensor(PointerSensor, {
-      activationConstraint: {
-        distance: 8,
-      },
-    })
+  const handleRightClick = useCallback(
+    (idx: number) => {
+      if (disabled || usedRightIndices.has(idx)) return;
+      if (selectedLeft !== null) {
+        tryMatch(selectedLeft, idx);
+      } else {
+        setSelectedRight(selectedRight === idx ? null : idx);
+      }
+    },
+    [disabled, selectedLeft, selectedRight, usedRightIndices, tryMatch],
   );
-
-  const handleDragStart = (event: DragStartEvent) => {
-    setActiveId(event.active.id as string);
-  };
-
-  const handleDragEnd = (event: DragEndEvent) => {
-    const { active, over } = event;
-    setActiveId(null);
-
-    if (!over) return;
-
-    const activeId = active.id as string;
-    const overId = over.id as string;
-
-    // Check if dragging a right item onto a left slot
-    if (activeId.startsWith('right-') && overId.startsWith('left-')) {
-      const rightItem = availableRightItems.find(item => item.id === activeId);
-      if (!rightItem) return;
-
-      // Update the match pair
-      setMatchPairs(pairs => 
-        pairs.map(pair => 
-          pair.id === overId 
-            ? { ...pair, rightItem: rightItem.text }
-            : pair
-        )
-      );
-
-      // Remove from available items
-      setAvailableRightItems(items => items.filter(item => item.id !== activeId));
-    }
-  };
-
-  const handleClear = (pairId: string) => {
-    const pair = matchPairs.find(p => p.id === pairId);
-    if (!pair || !pair.rightItem) return;
-
-    // Add back to available items
-    const newId = `right-${availableRightItems.length}`;
-    setAvailableRightItems(items => [...items, { id: newId, text: pair.rightItem! }]);
-
-    // Clear the match
-    setMatchPairs(pairs => 
-      pairs.map(p => 
-        p.id === pairId ? { ...p, rightItem: null } : p
-      )
-    );
-  };
 
   const handleSubmit = () => {
-    // Create answer array in format: "item1-match1, item2-match2, ..."
-    const matches = matchPairs.map(pair => 
-      pair.rightItem ? `${pair.leftItem}-${pair.rightItem}` : ''
-    );
-    onSubmit(matches);
+    const result = leftItems.map((left, i) => {
+      const rightIdx = matches[i];
+      return rightIdx !== null ? `${left}-${shuffledRight[rightIdx]}` : '';
+    });
+    onSubmit(result);
   };
 
-  const allMatched = matchPairs.every(pair => pair.rightItem !== null);
-  const activeItem = availableRightItems.find(item => item.id === activeId);
+  const handleReset = () => {
+    setMatches(leftItems.map(() => null));
+    setSelectedLeft(null);
+    setSelectedRight(null);
+  };
+
+  const allMatched = matches.every((m) => m !== null);
+  const matchedCount = matches.filter((m) => m !== null).length;
+
+  const pairColors = [
+    { bg: 'bg-blue-100', border: 'border-blue-400', text: 'text-blue-800' },
+    { bg: 'bg-emerald-100', border: 'border-emerald-400', text: 'text-emerald-800' },
+    { bg: 'bg-amber-100', border: 'border-amber-400', text: 'text-amber-800' },
+    { bg: 'bg-rose-100', border: 'border-rose-400', text: 'text-rose-800' },
+    { bg: 'bg-violet-100', border: 'border-violet-400', text: 'text-violet-800' },
+    { bg: 'bg-cyan-100', border: 'border-cyan-400', text: 'text-cyan-800' },
+    { bg: 'bg-orange-100', border: 'border-orange-400', text: 'text-orange-800' },
+    { bg: 'bg-teal-100', border: 'border-teal-400', text: 'text-teal-800' },
+  ];
+
+  const getColor = (leftIdx: number) => pairColors[leftIdx % pairColors.length];
+
+  const getColorForRight = (rightIdx: number) => {
+    const leftIdx = matches.findIndex((m) => m === rightIdx);
+    return leftIdx >= 0 ? getColor(leftIdx) : null;
+  };
 
   return (
     <div>
-      <div className="bg-gradient-to-r from-green-50 to-teal-50 border-2 border-green-300 rounded-lg p-5 mb-6">
-        <p className="text-sm text-green-700 font-semibold mb-2">
-          🔗 Drag & Drop Matching - telc B1
-        </p>
-        <p className="text-sm text-green-800">
-          <strong>Instructions:</strong> Drag items from the right column and drop them onto the matching items on the left.
-          Click the ✕ button to remove a match if you make a mistake.
-        </p>
-        <div className="mt-3 flex items-center gap-2 text-sm">
-          <div className="flex items-center gap-1">
-            <div className="w-4 h-4 bg-yellow-100 border-2 border-yellow-400 rounded"></div>
-            <span className="text-gray-700">= Draggable</span>
-          </div>
-          <div className="flex items-center gap-1 ml-3">
-            <div className="w-4 h-4 bg-blue-50 border-2 border-dashed border-blue-300 rounded"></div>
-            <span className="text-gray-700">= Drop zone</span>
-          </div>
-          <div className="flex items-center gap-1 ml-3">
-            <div className="w-4 h-4 bg-green-50 border-2 border-green-400 rounded"></div>
-            <span className="text-gray-700">= Matched</span>
-          </div>
+      <div className="bg-gradient-to-r from-indigo-50 to-blue-50 border border-indigo-200 rounded-xl p-4 mb-5">
+        <div className="flex items-center gap-2 mb-1.5">
+          <span className="text-lg">🔗</span>
+          <span className="font-bold text-indigo-900 text-sm">Match the pairs</span>
         </div>
+        <p className="text-xs text-indigo-700 leading-relaxed">
+          Tap an item on the <strong>left</strong>, then tap its match on the <strong>right</strong>. Tap a matched pair to undo it.
+        </p>
       </div>
 
-      <DndContext
-        sensors={sensors}
-        collisionDetection={closestCenter}
-        onDragStart={handleDragStart}
-        onDragEnd={handleDragEnd}
-      >
-        <div className="grid grid-cols-2 gap-6 mb-6">
-          {/* Left column - drop zones */}
-          <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-3">Match these items:</label>
-            <SortableContext items={matchPairs.map(p => p.id)} strategy={verticalListSortingStrategy}>
-              <div className="space-y-3">
-                {matchPairs.map(pair => (
-                  <DroppableLeftSlot
-                    key={pair.id}
-                    id={pair.id}
-                    leftText={pair.leftItem}
-                    rightText={pair.rightItem}
-                    highlightVocabulary={highlightVocabulary}
-                    handleWordClick={handleWordClick}
-                    onClear={() => handleClear(pair.id)}
-                  />
-                ))}
-              </div>
-            </SortableContext>
+      <div className="flex items-center justify-between mb-4">
+        <div className="flex items-center gap-2">
+          <div className="flex gap-0.5">
+            {leftItems.map((_, i) => (
+              <div key={i} className={`w-2.5 h-2.5 rounded-full ${matches[i] !== null ? 'bg-indigo-500' : 'bg-gray-200'}`} />
+            ))}
           </div>
+          <span className="text-xs text-gray-500 font-medium">{matchedCount}/{leftItems.length}</span>
+        </div>
+        {matchedCount > 0 && !disabled && (
+          <button onClick={handleReset} className="text-xs px-3 py-1 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors">
+            ↺ Reset
+          </button>
+        )}
+      </div>
 
-          {/* Right column - draggable items */}
-          <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-3">
-              Drag from here ({availableRightItems.length} remaining):
-            </label>
-            <SortableContext items={availableRightItems.map(i => i.id)} strategy={verticalListSortingStrategy}>
-              <div className="space-y-3">
-                {availableRightItems.map(item => (
-                  <DraggableRightItem
-                    key={item.id}
-                    id={item.id}
-                    text={item.text}
-                    highlightVocabulary={highlightVocabulary}
-                    handleWordClick={handleWordClick}
-                  />
-                ))}
-              </div>
-            </SortableContext>
-          </div>
+      <div className="grid grid-cols-2 gap-2 sm:gap-4 mb-6">
+        {/* Left Column */}
+        <div className="space-y-2">
+          {leftItems.map((item, idx) => {
+            const isSelected = selectedLeft === idx;
+            const isMatched = matches[idx] !== null;
+            const color = isMatched ? getColor(idx) : null;
+            return (
+              <button
+                key={`l-${idx}`}
+                onClick={() => handleLeftClick(idx)}
+                disabled={disabled}
+                className={`w-full text-left px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border-2 transition-all duration-150 ${
+                  isMatched && color
+                    ? `${color.bg} ${color.border} ${color.text}`
+                    : isSelected
+                      ? 'bg-indigo-50 border-indigo-500 shadow-md ring-2 ring-indigo-200'
+                      : 'bg-white border-gray-200 hover:border-indigo-300 hover:bg-gray-50'
+                } ${disabled ? 'opacity-70 cursor-default' : 'cursor-pointer active:scale-[0.98]'}`}
+              >
+                <div className="flex items-center gap-2">
+                  <span className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold flex-shrink-0 ${
+                    isMatched ? `${color!.bg} ${color!.text}` : isSelected ? 'bg-indigo-500 text-white' : 'bg-gray-100 text-gray-500'
+                  }`}>
+                    {isMatched ? '✓' : idx + 1}
+                  </span>
+                  <span className="text-sm font-medium leading-snug">{highlightVocabulary(item, handleWordClick)}</span>
+                </div>
+              </button>
+            );
+          })}
         </div>
 
-        <DragOverlay>
-          {activeItem ? (
-            <div className="p-4 bg-yellow-200 border-2 border-yellow-500 rounded-lg shadow-lg">
-              <div className="text-gray-900 font-medium">
-                {highlightVocabulary(activeItem.text, handleWordClick)}
-              </div>
-            </div>
-          ) : null}
-        </DragOverlay>
-      </DndContext>
+        {/* Right Column */}
+        <div className="space-y-2">
+          {shuffledRight.map((item, idx) => {
+            const isSelected = selectedRight === idx;
+            const isUsed = usedRightIndices.has(idx);
+            const color = getColorForRight(idx);
+            return (
+              <button
+                key={`r-${idx}`}
+                onClick={() => handleRightClick(idx)}
+                disabled={disabled || isUsed}
+                className={`w-full text-left px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border-2 transition-all duration-150 ${
+                  isUsed && color
+                    ? `${color.bg} ${color.border} ${color.text}`
+                    : isSelected
+                      ? 'bg-indigo-50 border-indigo-500 shadow-md ring-2 ring-indigo-200'
+                      : isUsed
+                        ? 'bg-gray-50 border-gray-200 opacity-40'
+                        : 'bg-white border-gray-200 hover:border-indigo-300 hover:bg-gray-50'
+                } ${disabled || isUsed ? 'cursor-default' : 'cursor-pointer active:scale-[0.98]'}`}
+              >
+                <div className="flex items-center gap-2">
+                  <span className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold flex-shrink-0 ${
+                    isUsed && color ? `${color.bg} ${color.text}` : isSelected ? 'bg-indigo-500 text-white' : 'bg-gray-100 text-gray-500'
+                  }`}>
+                    {isUsed ? '✓' : String.fromCharCode(65 + idx)}
+                  </span>
+                  <span className="text-sm font-medium leading-snug">{highlightVocabulary(item, handleWordClick)}</span>
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </div>
 
       <button
         onClick={handleSubmit}
         disabled={disabled || !allMatched}
-        className={`w-full py-4 rounded-lg font-semibold text-lg transition-all ${
+        className={`w-full py-3.5 rounded-xl font-bold text-sm transition-all ${
           disabled || !allMatched
-            ? 'bg-gray-300 text-gray-500 cursor-not-allowed'
-            : 'bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg'
+            ? 'bg-gray-100 text-gray-400 cursor-not-allowed'
+            : 'bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg hover:shadow-xl active:scale-[0.98]'
         }`}
       >
-        {allMatched ? 'Submit Matches' : `Match all items (${matchPairs.filter(p => p.rightItem).length}/${matchPairs.length})`}
+        {allMatched ? '✓ Submit Matches' : `Match all items (${matchedCount}/${leftItems.length})`}
       </button>
     </div>
   );

@@ -1,0 +1,230 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Wohnen, Essen & Einkaufen (Buch Kap. E, H, I)",
+    "description": "Essential daily life vocabulary from Deutsch üben B1 - Housing (Kap. E), Food & Drink (Kap. H), and Shopping (Kap. I). These topics are the MOST common in telc B1 Writing (emails about apartments, complaints) and Listening."
+  },
+  "vocabulary": [
+    { "word": "die Wohnung", "forms": ["die Wohnung", "die Wohnungen"], "meaning": "apartment" },
+    { "word": "die Miete", "forms": ["die Miete", "die Mieten"], "meaning": "rent" },
+    { "word": "der Vermieter", "forms": ["der Vermieter", "die Vermieter"], "meaning": "landlord" },
+    { "word": "der Mieter", "forms": ["der Mieter", "die Mieter"], "meaning": "tenant" },
+    { "word": "kündigen", "forms": ["kündigen", "kündigte", "hat gekündigt"], "meaning": "to give notice/terminate" },
+    { "word": "die Nebenkosten", "forms": ["die Nebenkosten"], "meaning": "additional costs/utilities" },
+    { "word": "einziehen", "forms": ["einziehen", "zog ein", "ist eingezogen"], "meaning": "to move in" },
+    { "word": "ausziehen", "forms": ["ausziehen", "zog aus", "ist ausgezogen"], "meaning": "to move out" },
+    { "word": "umziehen", "forms": ["umziehen", "zog um", "ist umgezogen"], "meaning": "to move (house)" },
+    { "word": "die Heizung", "forms": ["die Heizung", "die Heizungen"], "meaning": "heating" },
+    { "word": "der Aufzug", "forms": ["der Aufzug", "die Aufzüge"], "meaning": "elevator" },
+    { "word": "das Stockwerk", "forms": ["das Stockwerk", "die Stockwerke"], "meaning": "floor/storey" },
+    { "word": "renovieren", "forms": ["renovieren", "renovierte", "hat renoviert"], "meaning": "to renovate" },
+    { "word": "die Beschwerde", "forms": ["die Beschwerde", "die Beschwerden"], "meaning": "complaint" },
+    { "word": "sich beschweren", "forms": ["sich beschweren", "beschwerte sich", "hat sich beschwert"], "meaning": "to complain" },
+    { "word": "das Rezept", "forms": ["das Rezept", "die Rezepte"], "meaning": "recipe / prescription" },
+    { "word": "die Zutat", "forms": ["die Zutat", "die Zutaten"], "meaning": "ingredient" },
+    { "word": "bestellen", "forms": ["bestellen", "bestellte", "hat bestellt"], "meaning": "to order" },
+    { "word": "die Rechnung", "forms": ["die Rechnung", "die Rechnungen"], "meaning": "bill/invoice" },
+    { "word": "das Angebot", "forms": ["das Angebot", "die Angebote"], "meaning": "offer/special deal" },
+    { "word": "der Sonderangebot", "forms": ["das Sonderangebot", "die Sonderangebote"], "meaning": "special offer" },
+    { "word": "umtauschen", "forms": ["umtauschen", "tauschte um", "hat umgetauscht"], "meaning": "to exchange (goods)" },
+    { "word": "die Quittung", "forms": ["die Quittung", "die Quittungen"], "meaning": "receipt" },
+    { "word": "die Reklamation", "forms": ["die Reklamation", "die Reklamationen"], "meaning": "complaint (about product)" },
+    { "word": "bar bezahlen", "forms": ["bar bezahlen"], "meaning": "to pay cash" }
+  ],
+  "exercises": [
+    {
+      "name": "Wohnungssuche - Wortschatz",
+      "description": "Apartment hunting vocabulary. Telc B1 Writing often asks you to write emails about apartments!",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich suche eine ___ in der Stadtmitte. (apartment)",
+          "answer": "Wohnung",
+          "explanation": "die Wohnung = apartment. 'Eine Wohnung suchen/finden/mieten'"
+        },
+        {
+          "type": "choice",
+          "text": "Die ___ beträgt 800 Euro pro Monat, warm.",
+          "context": "Miete, Wohnung, Heizung, Beschwerde",
+          "answer": "Miete",
+          "explanation": "die Miete = rent. Warmmiete = rent including heating. Kaltmiete = rent without heating."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Strom und Wasser sind in den ___ enthalten. (utility costs)",
+          "answer": "Nebenkosten",
+          "explanation": "die Nebenkosten = utility/additional costs. Include water, garbage, etc."
+        },
+        {
+          "type": "choice",
+          "text": "Wir ___ nächste Woche in unsere neue Wohnung ___.",
+          "context": "ziehen ... ein, ziehen ... aus, ziehen ... um, gehen ... weg",
+          "answer": "ziehen ... ein",
+          "explanation": "einziehen = to move in. ausziehen = to move out. umziehen = to move (in general)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Der ___ möchte die Miete erhöhen. (landlord)",
+          "answer": "Vermieter",
+          "explanation": "der Vermieter = landlord. der Mieter = tenant."
+        },
+        {
+          "type": "choice",
+          "text": "Die ___ funktioniert nicht. Im Winter ist es kalt in der Wohnung.",
+          "context": "Heizung, Miete, Beschwerde, Rechnung",
+          "answer": "Heizung",
+          "explanation": "die Heizung = heating. A common complaint in rental situations."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die Wohnung muss ___ werden, bevor der neue Mieter einzieht. (renovated)",
+          "answer": "renoviert",
+          "explanation": "renovieren = to renovate. 'Die Wohnung renovieren' = to renovate the apartment."
+        },
+        {
+          "type": "choice",
+          "text": "Ich möchte mich ___. Die Nachbarn machen jeden Abend laut Musik.",
+          "context": "beschweren, freuen, bewerben, erholen",
+          "answer": "beschweren",
+          "explanation": "sich beschweren = to complain. 'Sich beim Vermieter beschweren' = to complain to the landlord."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die Wohnung ist im 3. ___. Leider gibt es keinen Aufzug. (floor)",
+          "answer": "Stockwerk",
+          "explanation": "das Stockwerk = floor/storey. Also: die Etage, der Stock."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich möchte den Mietvertrag zum Monatsende ___. (terminate/give notice)",
+          "answer": "kündigen",
+          "explanation": "kündigen = to give notice/terminate. 'Den Vertrag kündigen' = to terminate the contract."
+        }
+      ]
+    },
+    {
+      "name": "Im Restaurant & Küche - Essen bestellen",
+      "description": "Food ordering and cooking vocabulary. Common in Listening Teil 1-2.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Ich möchte gerne ___. Die Karte bitte! (order)",
+          "answer": "bestellen",
+          "explanation": "bestellen = to order. 'Ich möchte bestellen' = I'd like to order."
+        },
+        {
+          "type": "choice",
+          "text": "Könnte ich bitte die ___ haben? (bill)",
+          "context": "Rechnung, Quittung, Beschwerde, Bestellung",
+          "answer": "Rechnung",
+          "explanation": "die Rechnung = bill. 'Die Rechnung bitte!' = The bill, please!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Für das Rezept brauchen Sie folgende ___: Mehl, Zucker, Eier und Milch. (ingredients)",
+          "answer": "Zutaten",
+          "explanation": "die Zutaten = ingredients. 'Die Zutaten für ein Rezept' = the ingredients for a recipe."
+        },
+        {
+          "type": "choice",
+          "text": "Zahlen Sie ___ oder mit Karte?",
+          "context": "bar, teuer, günstig, billig",
+          "answer": "bar",
+          "explanation": "bar bezahlen = to pay cash. 'Bar oder mit Karte?' = Cash or card?"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Steak ist zu durch. Ich möchte mich ___. (complain)",
+          "answer": "beschweren",
+          "explanation": "sich beschweren = to complain. Also: reklamieren (about products)."
+        }
+      ]
+    },
+    {
+      "name": "Einkaufen & Reklamation",
+      "description": "Shopping and product complaints. Telc B1 Writing often includes emails about defective products.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Diese Woche gibt es Äpfel im ___. Sie kosten nur 1,50 Euro pro Kilo. (special offer)",
+          "answer": "Angebot",
+          "explanation": "das Angebot = offer/deal. 'Im Angebot' = on special offer."
+        },
+        {
+          "type": "choice",
+          "text": "Kann ich diesen Pullover ___? Er passt mir nicht.",
+          "context": "umtauschen, bestellen, bezahlen, kaufen",
+          "answer": "umtauschen",
+          "explanation": "umtauschen = to exchange. 'Einen Artikel umtauschen' = to exchange an item."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Haben Sie die ___? Ohne Kassenbon kann ich nicht umtauschen. (receipt)",
+          "answer": "Quittung",
+          "explanation": "die Quittung = receipt. Also: der Kassenbon, der Beleg."
+        },
+        {
+          "type": "choice",
+          "text": "Ich möchte eine ___ machen. Das Gerät ist kaputt.",
+          "context": "Reklamation, Bestellung, Rechnung, Quittung",
+          "answer": "Reklamation",
+          "explanation": "die Reklamation = complaint about a product. 'Eine Reklamation machen' = to file a complaint."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Gerät hat eine ___ von zwei Jahren. (warranty)",
+          "answer": "Garantie",
+          "explanation": "die Garantie = warranty/guarantee. 'Noch in der Garantie' = still under warranty."
+        },
+        {
+          "type": "choice",
+          "text": "Die Ware ist ___. Ich möchte mein Geld zurück.",
+          "context": "beschädigt, preiswert, günstig, teuer",
+          "answer": "beschädigt",
+          "explanation": "beschädigt = damaged. 'Die Ware ist beschädigt' = the goods are damaged."
+        }
+      ]
+    },
+    {
+      "name": "Brief/E-Mail schreiben - Wohnung (Schreibübung)",
+      "description": "Practice writing phrases for apartment-related emails. This is the #1 topic in telc B1 Schreiben!",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "Schreiben Sie eine Anfrage an einen Vermieter. Sie möchten folgende Punkte ansprechen:\n1. Sich vorstellen\n2. Fragen zur Wohnung (Größe, Miete)\n3. Wann Sie einziehen können\n4. Um einen Besichtigungstermin bitten",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich habe Ihre Anzeige für die 3-Zimmer-Wohnung gelesen und interessiere mich sehr dafür.\n\nIch bin 30 Jahre alt und arbeite als Ingenieur in München. Ich suche eine Wohnung für mich und meine Frau.\n\nKönnten Sie mir bitte mitteilen, wie hoch die Miete inklusive Nebenkosten ist? Wie groß ist die Wohnung genau?\n\nIch könnte ab dem 1. März einziehen. Wäre es möglich, einen Besichtigungstermin zu vereinbaren?\n\nMit freundlichen Grüßen",
+          "explanation": "Key phrases: 'Ich habe Ihre Anzeige gelesen', 'Ich interessiere mich für', 'Könnten Sie mir mitteilen', 'Wäre es möglich', 'Mit freundlichen Grüßen'"
+        },
+        {
+          "type": "writing",
+          "text": "Schreiben Sie eine Beschwerde an Ihren Vermieter:\n1. Die Heizung funktioniert nicht\n2. Sie haben schon zweimal angerufen\n3. Bitten Sie um schnelle Reparatur\n4. Drohen Sie mit Mietminderung",
+          "answer": "Sehr geehrter Herr Müller,\n\nich schreibe Ihnen, weil die Heizung in meiner Wohnung seit einer Woche nicht funktioniert.\n\nIch habe Sie bereits zweimal telefonisch kontaktiert, aber leider hat sich bisher nichts geändert.\n\nDa es draußen sehr kalt ist, bitte ich Sie dringend, die Heizung so schnell wie möglich reparieren zu lassen.\n\nSollte die Reparatur nicht innerhalb einer Woche erfolgen, sehe ich mich gezwungen, die Miete zu kürzen.\n\nMit freundlichen Grüßen",
+          "explanation": "Key complaint phrases: 'Ich schreibe Ihnen, weil...', 'Ich habe bereits... kontaktiert', 'Ich bitte Sie dringend', 'So schnell wie möglich', 'Ich sehe mich gezwungen'"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sehr ___ Damen und Herren, ... (formal greeting)",
+          "answer": "geehrte",
+          "explanation": "Sehr geehrte Damen und Herren = Dear Sir or Madam. Always used in formal letters!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Mit freundlichen ___. (formal closing)",
+          "answer": "Grüßen",
+          "explanation": "Mit freundlichen Grüßen = Kind regards. The standard formal letter closing."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ mich für Ihre Wohnungsanzeige. (am interested)",
+          "answer": "interessiere",
+          "explanation": "sich interessieren für = to be interested in. 'Ich interessiere mich für die Wohnung.'"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Könnten Sie mir bitte ___, wie hoch die Miete ist? (let me know)",
+          "answer": "mitteilen",
+          "explanation": "mitteilen = to inform/let know. Very formal and polite way to ask."
+        }
+      ]
+    }
+  ]
+}

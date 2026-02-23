@@ -12,9 +12,20 @@ import familyTopic from './topics/family.json';
 import teil1GrammerTopic from './topics/teil1grammer.json';
 import teil2GrammerTopic from './topics/teil2grammer.json';
 import teil2MasteryTopic from './topics/teil2-mastery.json';
+// New topics based on Deutsch üben B1 book
+import b1VocabDailyLife from './topics/b1-vocabulary-daily-life.json';
+import b1VocabHealth from './topics/b1-vocabulary-health.json';
+import b1VocabTravel from './topics/b1-vocabulary-travel.json';
+import b1VocabSchoolWork from './topics/b1-vocabulary-school-work.json';
+import b1VocabHousingShopping from './topics/b1-vocabulary-housing-shopping.json';
+import b1GrammarVerbsSentences from './topics/b1-grammar-verbs-sentences.json';
+import b1VocabSocietyNature from './topics/b1-vocabulary-society-nature.json';
+import b1ExamKeyPhrases from './topics/b1-exam-key-phrases.json';
+import b1SchreibenMeisterklasse from './topics/b1-schreiben-meisterklasse.json';
+import b1KommunikationAlltag from './topics/b1-kommunikation-alltag.json';
 
 const STORAGE_KEY = 'german-practice-data';
-const APP_VERSION = '2.4.0'; // Increment this when making breaking changes - New Teil 2 Mastery System
+const APP_VERSION = '2.6.0'; // Increment this when making breaking changes - Schreiben Meisterklasse + Kommunikation + Enriched Exam Phrases
 const VERSION_KEY = 'app-version';
 
 // Question interface with all required fields
@@ -357,6 +368,17 @@ const DEFAULT_TOPICS_CONFIG = [
   { data: teil1GrammerTopic, id: 'default-teil1-grammar-topic' },
   { data: teil2GrammerTopic, id: 'default-teil2-grammar-topic' },
   { data: teil2MasteryTopic, id: 'default-teil2-mastery-topic' },
+  // Deutsch üben B1 book-based topics
+  { data: b1VocabDailyLife, id: 'default-b1-vocab-daily-life' },
+  { data: b1VocabHealth, id: 'default-b1-vocab-health' },
+  { data: b1VocabTravel, id: 'default-b1-vocab-travel' },
+  { data: b1VocabSchoolWork, id: 'default-b1-vocab-school-work' },
+  { data: b1VocabHousingShopping, id: 'default-b1-vocab-housing-shopping' },
+  { data: b1GrammarVerbsSentences, id: 'default-b1-grammar-verbs-sentences' },
+  { data: b1VocabSocietyNature, id: 'default-b1-vocab-society-nature' },
+  { data: b1ExamKeyPhrases, id: 'default-b1-exam-key-phrases' },
+  { data: b1SchreibenMeisterklasse, id: 'default-b1-schreiben-meisterklasse' },
+  { data: b1KommunikationAlltag, id: 'default-b1-kommunikation-alltag' },
 ];
 
 // ========== EXERCISE PARSING FUNCTIONS ==========
@@ -1707,29 +1729,46 @@ function App() {
     setShowVocabModal(true);
   };
 
-  const startPractice = () => {
+  const startPractice = (startFromQuestionId?: string) => {
     const topic = getCurrentTopic();
     if (!topic) return;
     
     const exercise = topic.exercises.find(e => e.id === selectedExerciseId);
     if (!exercise || exercise.questions.length === 0) return;
 
-    // Create a pool of questions for this session based on SRS
-    const pool = createSessionPool(exercise.questions, Math.min(sessionSize, exercise.questions.length));
+    let pool: Question[];
+    let startIndex = 0;
+
+    if (startFromQuestionId) {
+      // Start from a specific question - put it first, then add SRS-based questions after
+      const targetQuestion = exercise.questions.find(q => q.id === startFromQuestionId);
+      if (!targetQuestion) return;
+      
+      const remaining = exercise.questions.filter(q => q.id !== startFromQuestionId);
+      const srsPool = createSessionPool(remaining, Math.min(sessionSize - 1, remaining.length));
+      pool = [targetQuestion, ...srsPool];
+    } else {
+      // Normal SRS-based session
+      pool = createSessionPool(exercise.questions, Math.min(sessionSize, exercise.questions.length));
+    }
     
     if (pool.length === 0) return;
 
     // Reset session tracking
     setSessionPool(pool);
-    setCurrentQuestionIndex(0);
+    setCurrentQuestionIndex(startIndex);
     setSessionStats({ correct: 0, total: 0 });
-    setCurrentQuestion(pool[0]);
+    setCurrentQuestion(pool[startIndex]);
     setUserAnswer('');
     setConversationTurnIndex(0);
     setConversationAnswers([]);
     setMatchCheckedItems(new Set());
     setFeedback(null);
     setView('practice');
+  };
+
+  const startPracticeFromQuestion = (questionId: string) => {
+    startPractice(questionId);
   };
 
   const checkAnswer = () => {
@@ -2142,37 +2181,57 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
-      <div className="container mx-auto px-2 sm:px-4 py-4 sm:py-8 max-w-7xl">
-        {/* Header - Responsive */}
-        <header className="mb-4 sm:mb-8">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-indigo-900 mb-1 sm:mb-2">
-            German B1 Trainer
-          </h1>
-          <p className="text-xs sm:text-sm md:text-base text-indigo-600">
-            Master German with spaced repetition
-          </p>
+    <div className="min-h-screen bg-gray-50">
+      <div className="max-w-7xl mx-auto">
+        {/* Header */}
+        <header className="bg-white border-b border-gray-200 sticky top-0 z-30">
+          <div className="px-3 sm:px-6 py-3 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <span className="text-2xl">🇩🇪</span>
+              <div>
+                <h1 className="text-base sm:text-lg font-bold text-gray-900 leading-tight">
+                  German B1 Trainer
+                </h1>
+                <p className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">
+                  Spaced repetition • telc B1 preparation
+                </p>
+              </div>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                onClick={exportData}
+                className="p-2 rounded-lg text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition-colors"
+                title="Export data"
+              >
+                <Download className="w-4 h-4" />
+              </button>
+              <label className="p-2 rounded-lg text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition-colors cursor-pointer" title="Import data">
+                <Upload className="w-4 h-4" />
+                <input type="file" accept=".json" onChange={importData} className="hidden" />
+              </label>
+            </div>
+          </div>
         </header>
 
         {/* Mobile Navigation Tabs */}
-        <div className="md:hidden mb-3">
-          <div className="bg-white rounded-lg shadow p-1 flex gap-1">
+        <div className="md:hidden sticky top-[52px] z-20 bg-white border-b border-gray-200">
+          <div className="flex">
             <button
               onClick={() => setMobileView('topics')}
-              className={`flex-1 py-2.5 px-2 rounded text-xs font-medium transition-colors ${
+              className={`flex-1 py-2.5 text-xs font-medium transition-colors border-b-2 ${
                 mobileView === 'topics'
-                  ? 'bg-indigo-600 text-white shadow-sm'
-                  : 'text-gray-600 hover:bg-gray-50'
+                  ? 'border-indigo-600 text-indigo-700 bg-indigo-50/50'
+                  : 'border-transparent text-gray-500 hover:text-gray-700'
               }`}
             >
               📚 Topics
             </button>
             <button
               onClick={() => setMobileView('exercises')}
-              className={`flex-1 py-2.5 px-2 rounded text-xs font-medium transition-colors ${
+              className={`flex-1 py-2.5 text-xs font-medium transition-colors border-b-2 ${
                 mobileView === 'exercises'
-                  ? 'bg-indigo-600 text-white shadow-sm'
-                  : 'text-gray-600 hover:bg-gray-50'
+                  ? 'border-indigo-600 text-indigo-700 bg-indigo-50/50'
+                  : 'border-transparent text-gray-500 hover:text-gray-700'
               }`}
               disabled={!selectedTopicId}
             >
@@ -3036,7 +3095,7 @@ function App() {
                         Add Questions
                       </button>
                       <button
-                        onClick={startPractice}
+                        onClick={() => startPractice()}
                         disabled={selectedExercise.questions.length === 0}
                         className={`flex-1 px-4 py-2 rounded-md font-medium transition-colors ${
                           view === 'practice' || view === 'sessionComplete'
@@ -3204,61 +3263,63 @@ function App() {
                     {/* Question List */}
                     {selectedExercise.questions.length > 0 && (
                       <div className="bg-white rounded-lg shadow-lg p-6">
-                        <h3 className="text-lg font-bold text-gray-800 mb-4">
-                          Questions ({selectedExercise.questions.length})
-                        </h3>
+                        <div className="flex items-center justify-between mb-4">
+                          <h3 className="text-lg font-bold text-gray-800">
+                            Questions ({selectedExercise.questions.length})
+                          </h3>
+                          <span className="text-xs text-gray-500">Click ▶ to start from any question</span>
+                        </div>
                         <div className="space-y-2">
-                          {selectedExercise.questions.map(q => {
+                          {selectedExercise.questions.map((q, qIdx) => {
                             const info = getMasteryInfo(q.timesAnswered, q.timesCorrect, q.lastReviewed);
                             return (
-                              <div key={q.id} className="flex items-start justify-between p-3 bg-gray-50 rounded-lg">
-                                <div className="flex-1">
+                              <div key={q.id} className="group flex items-start gap-3 p-3 bg-gray-50 rounded-lg hover:bg-indigo-50 transition-colors">
+                                {/* Question Number & Play Button */}
+                                <div className="flex flex-col items-center gap-1 pt-0.5">
+                                  <span className="text-xs font-bold text-gray-400 w-6 text-center">{qIdx + 1}</span>
+                                  <button
+                                    onClick={() => startPracticeFromQuestion(q.id)}
+                                    className="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 hover:bg-indigo-600 hover:text-white flex items-center justify-center transition-colors opacity-60 group-hover:opacity-100"
+                                    title={`Start practice from question ${qIdx + 1}`}
+                                  >
+                                    <svg className="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                      <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                                    </svg>
+                                  </button>
+                                </div>
+                                {/* Question Content */}
+                                <div className="flex-1 min-w-0">
                                   <div className="flex items-center gap-2 mb-1">
                                     <span className="text-lg">{QUESTION_TYPE_INFO[q.type].icon}</span>
-                                    <span className="text-xs px-2 py-1 rounded bg-gray-200 text-gray-700">
+                                    <span className="text-xs px-2 py-0.5 rounded bg-gray-200 text-gray-700">
                                       {QUESTION_TYPE_INFO[q.type].label}
                                     </span>
-                                  </div>
-                                  <div className="font-medium text-gray-800">{q.text}</div>
-                                  <div className="text-sm text-gray-600">
-                                    Answer: <span className="font-semibold">
-                                      {Array.isArray(q.answer) ? q.answer.join(', ') : q.answer}
-                                    </span>
-                                  </div>
-                                  <div className="flex items-center gap-2 mt-2 flex-wrap">
-                                    <span className={`text-xs px-2 py-1 rounded ${getMasteryColor(info.level)}`}>
+                                    <span className={`text-xs px-2 py-0.5 rounded ${getMasteryColor(info.level)}`}>
                                       {getMasteryLabel(info.level)}
                                     </span>
-                                    {q.timesAnswered > 0 && (
-                                      <>
-                                        <span className="text-xs text-gray-500">
-                                          {q.timesCorrect}/{q.timesAnswered} correct
-                                        </span>
-                                        <span className="text-xs text-gray-500">
-                                          ({Math.round(info.percentage)}%)
-                                        </span>
-                                      </>
-                                    )}
-                                    {info.isDue ? (
-                                      <span className="text-xs px-2 py-1 rounded bg-orange-100 text-orange-700 flex items-center">
-                                        <Clock className="w-3 h-3 mr-1" />
-                                        Due now
-                                      </span>
-                                    ) : q.lastReviewed && info.level !== 'new' ? (
-                                      <span className="text-xs text-gray-500">
-                                        {info.reviewStatus}
-                                      </span>
-                                    ) : null}
+                                  </div>
+                                  <div className="font-medium text-gray-800 text-sm truncate">{q.text}</div>
+                                  <div className="text-xs text-gray-500 truncate">
+                                    → {Array.isArray(q.answer) ? q.answer.join(', ') : q.answer}
                                   </div>
                                   {q.timesAnswered > 0 && (
-                                    <div className="text-xs text-indigo-600 mt-1">
-                                      {info.nextMilestone}
+                                    <div className="flex items-center gap-2 mt-1">
+                                      <span className="text-xs text-gray-500">
+                                        {q.timesCorrect}/{q.timesAnswered} ({Math.round(info.percentage)}%)
+                                      </span>
+                                      {info.isDue && (
+                                        <span className="text-xs px-1.5 py-0.5 rounded bg-orange-100 text-orange-700 flex items-center">
+                                          <Clock className="w-3 h-3 mr-0.5" />
+                                          Due
+                                        </span>
+                                      )}
                                     </div>
                                   )}
                                 </div>
+                                {/* Delete Button */}
                                 <button
                                   onClick={() => deleteQuestion(q.id)}
-                                  className="ml-2 text-gray-400 hover:text-red-600"
+                                  className="ml-1 text-gray-300 hover:text-red-500 opacity-0 group-hover:opacity-100 transition-opacity"
                                 >
                                   <Trash2 className="w-4 h-4" />
                                 </button>
@@ -3846,22 +3907,10 @@ function App() {
                         </div>
                       )}
 
-                      {/* Matching Exercise Type - Drag & Drop */}
+                      {/* Matching Exercise Type */}
                       {(() => {
                         if (currentQuestion.type !== 'match' || !currentQuestion.context) {
-                          // Always render MatchQuestion for consistent hook count, but hidden
-                          return (
-                            <div style={{ display: 'none' }}>
-                              <MatchQuestion
-                                leftItems={['']}
-                                rightItems={['']}
-                                onSubmit={() => {}}
-                                disabled={true}
-                                highlightVocabulary={highlightVocabulary}
-                                handleWordClick={handleWordClick}
-                              />
-                            </div>
-                          );
+                          return null;
                         }
 
                         const leftItems = currentQuestion.text.split(',').map(item => item.trim());
@@ -3974,58 +4023,49 @@ function App() {
                           );
                         }
                         
-                        // Always render MatchQuestion to maintain consistent hook count
+                        // Normal matching mode
                         return (
-                          <>
-                            <div style={{ display: showCategorization ? 'none' : 'block' }}>
-                              <MatchQuestion
-                                leftItems={leftItems}
-                                rightItems={rightItems}
-                                onSubmit={(matches) => {
-                                  // Convert array to comma-separated string
-                                  setUserAnswer(matches.join(', '));
-                                  // Auto-submit after matching
-                                  setTimeout(() => checkAnswer(), 100);
-                                }}
-                                disabled={feedback !== null}
-                                highlightVocabulary={highlightVocabulary}
-                                handleWordClick={handleWordClick}
-                              />
-                            </div>
-                          </>
+                          <MatchQuestion
+                            leftItems={leftItems}
+                            rightItems={rightItems}
+                            onSubmit={(matches: string[]) => {
+                              setUserAnswer(matches.join(', '));
+                              setTimeout(() => checkAnswer(), 100);
+                            }}
+                            disabled={feedback !== null}
+                            highlightVocabulary={highlightVocabulary}
+                            handleWordClick={handleWordClick}
+                          />
                         );
                       })()}
 
-                      {/* Sentence Building/Order Type - Drag & Drop Sortable - ALWAYS RENDERED */}
-                      <div style={{ display: currentQuestion.type === 'order' ? 'block' : 'none' }}>
+                      {/* Sentence Building/Order Type */}
+                      {currentQuestion.type === 'order' && (
                         <OrderQuestion
-                          words={currentQuestion.type === 'order' ? currentQuestion.text.split(/[/,]/).map(word => word.trim()) : ['']}
-                          onSubmit={(sentence) => {
+                          words={currentQuestion.text.split(/[/,]/).map(word => word.trim())}
+                          onSubmit={(sentence: string) => {
                             setUserAnswer(sentence);
-                            // Auto-submit after building sentence
                             setTimeout(() => checkAnswer(), 100);
                           }}
                           disabled={feedback !== null}
                           highlightVocabulary={highlightVocabulary}
                           handleWordClick={handleWordClick}
                         />
-                      </div>
+                      )}
 
-                      {/* Cloze Passage Type - Inline Inputs - ALWAYS RENDERED */}
-                      <div style={{ display: currentQuestion.type === 'cloze' ? 'block' : 'none' }}>
+                      {/* Cloze Passage Type */}
+                      {currentQuestion.type === 'cloze' && (
                         <ClozeQuestion
-                          passage={currentQuestion.type === 'cloze' ? currentQuestion.text : 'placeholder'}
-                          onSubmit={(answers) => {
-                            // Convert array to comma-separated string
+                          passage={currentQuestion.text}
+                          onSubmit={(answers: string[]) => {
                             setUserAnswer(answers.join(', '));
-                            // Auto-submit after filling all blanks
                             setTimeout(() => checkAnswer(), 100);
                           }}
                           disabled={feedback !== null}
                           highlightVocabulary={highlightVocabulary}
                           handleWordClick={handleWordClick}
                         />
-                      </div>
+                      )}
 
                       {/* Word Bank Type (Teil 2 Sprachbausteine) */}
                       {currentQuestion.type === 'word-bank' && currentQuestion.context && (() => {
@@ -4437,7 +4477,7 @@ function App() {
 
                     <div className="flex gap-3">
                       <button
-                        onClick={startPractice}
+                        onClick={() => startPractice()}
                         className="flex-1 bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 font-medium"
                       >
                         Start New Session

@@ -1,0 +1,272 @@
+{
+  "topic": {
+    "title": "B1 Wortschatz: Schule, Beruf & Arbeit (Buch Kap. K)",
+    "description": "Education, career, and workplace vocabulary from Deutsch üben B1 Chapter K. These topics appear heavily in telc B1 Reading (job ads, school texts) and Listening (workplace conversations)."
+  },
+  "vocabulary": [
+    { "word": "die Ausbildung", "forms": ["die Ausbildung", "die Ausbildungen"], "meaning": "training/apprenticeship" },
+    { "word": "der Betrieb", "forms": ["der Betrieb", "die Betriebe"], "meaning": "company/business" },
+    { "word": "die Grundschule", "forms": ["die Grundschule", "die Grundschulen"], "meaning": "primary school" },
+    { "word": "das Gymnasium", "forms": ["das Gymnasium", "die Gymnasien"], "meaning": "grammar school (academic)" },
+    { "word": "das Abitur", "forms": ["das Abitur"], "meaning": "A-levels/school leaving exam" },
+    { "word": "die Lehre", "forms": ["die Lehre", "die Lehren"], "meaning": "apprenticeship" },
+    { "word": "die Prüfung", "forms": ["die Prüfung", "die Prüfungen"], "meaning": "exam" },
+    { "word": "bestehen", "forms": ["bestehen", "bestand", "hat bestanden"], "meaning": "to pass (an exam)" },
+    { "word": "durchfallen", "forms": ["durchfallen", "fiel durch", "ist durchgefallen"], "meaning": "to fail (an exam)" },
+    { "word": "die Note", "forms": ["die Note", "die Noten"], "meaning": "grade" },
+    { "word": "das Zeugnis", "forms": ["das Zeugnis", "die Zeugnisse"], "meaning": "certificate/report card" },
+    { "word": "sich bewerben", "forms": ["sich bewerben", "bewarb sich", "hat sich beworben"], "meaning": "to apply (for a job)" },
+    { "word": "die Stelle", "forms": ["die Stelle", "die Stellen"], "meaning": "position/job" },
+    { "word": "selbstständig", "forms": ["selbstständig"], "meaning": "self-employed" },
+    { "word": "der Angestellte", "forms": ["der Angestellte", "die Angestellten"], "meaning": "employee" },
+    { "word": "der Beamte", "forms": ["der Beamte", "die Beamten"], "meaning": "civil servant" },
+    { "word": "berufstätig", "forms": ["berufstätig"], "meaning": "employed/working" },
+    { "word": "anstrengend", "forms": ["anstrengend"], "meaning": "exhausting/strenuous" },
+    { "word": "das Projekt", "forms": ["das Projekt", "die Projekte"], "meaning": "project" },
+    { "word": "die Verantwortung", "forms": ["die Verantwortung"], "meaning": "responsibility" },
+    { "word": "die Sitzung", "forms": ["die Sitzung", "die Sitzungen"], "meaning": "meeting" },
+    { "word": "entwickeln", "forms": ["entwickeln", "entwickelte", "hat entwickelt"], "meaning": "to develop" },
+    { "word": "leiten", "forms": ["leiten", "leitete", "hat geleitet"], "meaning": "to lead/manage" },
+    { "word": "mündlich", "forms": ["mündlich"], "meaning": "oral" },
+    { "word": "schriftlich", "forms": ["schriftlich"], "meaning": "written" },
+    { "word": "das Referat", "forms": ["das Referat", "die Referate"], "meaning": "presentation/report" },
+    { "word": "vorbereiten auf", "forms": ["vorbereiten auf", "bereitete vor", "hat vorbereitet"], "meaning": "to prepare for" },
+    { "word": "lösen", "forms": ["lösen", "löste", "hat gelöst"], "meaning": "to solve" },
+    { "word": "schaffen", "forms": ["schaffen", "schaffte", "hat geschafft"], "meaning": "to manage/succeed" },
+    { "word": "die Kenntnis", "forms": ["die Kenntnis", "die Kenntnisse"], "meaning": "knowledge" }
+  ],
+  "exercises": [
+    {
+      "name": "Das deutsche Schulsystem - Leseverstehen",
+      "description": "Reading comprehension about the German school system. This topic appears often in telc B1 Reading Teil 2.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "In Deutschland besuchen Kinder in der Regel mit drei Jahren den ___.",
+          "answer": "Kindergarten",
+          "explanation": "der Kindergarten = kindergarten/preschool. Children start at age 3."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Mit sechs Jahren gehen die Kinder in die ___.",
+          "answer": "Grundschule",
+          "explanation": "die Grundschule = primary school. Lasts 4 years (Klasse 1-4)."
+        },
+        {
+          "type": "choice",
+          "text": "Die Grundschule ___ in der Regel vier Jahre.",
+          "context": "dauert, beginnt, endet, kostet",
+          "answer": "dauert",
+          "explanation": "dauern = to last/take (time). 'Die Grundschule dauert 4 Jahre.'"
+        },
+        {
+          "type": "choice",
+          "text": "Wer auf die Hauptschule geht, kann nach dem 9. Schuljahr eine ___ beginnen.",
+          "context": "Lehre, Prüfung, Universität, Grundschule",
+          "answer": "Lehre",
+          "explanation": "die Lehre = apprenticeship. Also: die Ausbildung. Lasts usually 3 years."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wer das Gymnasium besucht, macht das ___ und kann an einer Universität studieren.",
+          "answer": "Abitur",
+          "explanation": "das Abitur = school leaving exam (like A-levels). Required for university."
+        },
+        {
+          "type": "choice",
+          "text": "Während ihrer Ausbildung in einem ___ besuchen die Jugendlichen auch die Berufsschule.",
+          "context": "Betrieb, Gymnasium, Kindergarten, Referat",
+          "answer": "Betrieb",
+          "explanation": "der Betrieb = company/business. Dual system: work in Betrieb + attend Berufsschule."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Für den Wechsel sind vor allem die ___ in Deutsch, Mathematik und Sachkunde wichtig. (grades)",
+          "answer": "Noten",
+          "explanation": "die Noten = grades. In Germany: 1 (sehr gut) to 6 (ungenügend)."
+        },
+        {
+          "type": "choice",
+          "text": "Die Kinder besuchen ___ die Hauptschule, die Realschule oder das Gymnasium.",
+          "context": "entweder, sowohl, nicht, weder",
+          "answer": "entweder",
+          "explanation": "entweder ... oder = either ... or. Important conjunction for B1!"
+        }
+      ]
+    },
+    {
+      "name": "Prüfungen & Zertifikate",
+      "description": "Exam-related vocabulary. Directly relevant to your own telc B1 exam preparation!",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Wenn Sie 60 Prozent der Punkte ___, haben Sie den Test bestanden. (reach)",
+          "answer": "erreichen",
+          "explanation": "erreichen = to reach/achieve. '60% erreichen' = to reach 60%."
+        },
+        {
+          "type": "choice",
+          "text": "Ich bin mir sicher, Sie werden die Prüfung ___!",
+          "context": "schaffen, lösen, machen, bestehen",
+          "answer": "schaffen",
+          "explanation": "schaffen = to manage/succeed. Informal way to say 'pass the exam'. Also: bestehen."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sind Sie auf die Prüfung gut ___? (prepared)",
+          "answer": "vorbereitet",
+          "explanation": "vorbereiten auf = to prepare for. 'Gut vorbereitet sein' = to be well prepared."
+        },
+        {
+          "type": "choice",
+          "text": "Nach der bestandenen Prüfung erhalten Sie ein ___.",
+          "context": "Zertifikat, Projekt, Referat, Betrieb",
+          "answer": "Zertifikat",
+          "explanation": "das Zertifikat = certificate. 'Ein Zertifikat erhalten' = to receive a certificate."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ist die Prüfung nur ___ oder auch mündlich? (written)",
+          "answer": "schriftlich",
+          "explanation": "schriftlich = written. mündlich = oral. The telc B1 has both parts!"
+        },
+        {
+          "type": "choice",
+          "text": "Ich ___ Übungstests, um mich auf die Prüfung vorzubereiten.",
+          "context": "löse, schaffe, bestehe, erreiche",
+          "answer": "löse",
+          "explanation": "lösen = to solve. 'Übungstests lösen' = to do practice tests."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Durchschnittlich 20 Prozent der Teilnehmer ___ durch. (fail)",
+          "answer": "fallen",
+          "explanation": "durchfallen = to fail. 'Durch die Prüfung fallen' = to fail the exam."
+        },
+        {
+          "type": "choice",
+          "text": "Du musst dein ___ vorlegen, wenn du dich an einer Hochschule einschreibst.",
+          "context": "Zeugnis, Ergebnis, Resultat, Formular",
+          "answer": "Zeugnis",
+          "explanation": "das Zeugnis = certificate/report card. 'Ein Zeugnis vorlegen' = to present a certificate."
+        }
+      ]
+    },
+    {
+      "name": "Rund um den Beruf - Arbeitswelt",
+      "description": "Workplace vocabulary for job applications, job descriptions, and professional situations.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Er ist Physiker von ___ und arbeitet jetzt als Lehrer. (profession)",
+          "answer": "Beruf",
+          "explanation": "von Beruf sein = to be ... by profession. 'Was sind Sie von Beruf?'"
+        },
+        {
+          "type": "choice",
+          "text": "Weil er keine feste Stelle gefunden hat, hat er sich ___ gemacht.",
+          "context": "selbstständig, angestellt, berufstätig, arbeitslos",
+          "answer": "selbstständig",
+          "explanation": "sich selbstständig machen = to become self-employed."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Polizisten und Lehrer sind in Deutschland ___. (civil servants)",
+          "answer": "Beamte",
+          "explanation": "der Beamte = civil servant. Beamte have special employment status in Germany."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'interessant' (bei der Arbeit)?",
+          "context": "langweilig, anstrengend, angenehm, gefährlich",
+          "answer": "langweilig",
+          "explanation": "interessant ↔ langweilig. Important pair for describing work."
+        },
+        {
+          "type": "choice",
+          "text": "Was ist das Gegenteil von 'leicht' (bei der Arbeit)?",
+          "context": "anstrengend, langweilig, gefährlich, angenehm",
+          "answer": "anstrengend",
+          "explanation": "leicht ↔ anstrengend. 'Anstrengend' = exhausting/strenuous."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wer trägt die ___ für die Probleme? (responsibility)",
+          "answer": "Verantwortung",
+          "explanation": "die Verantwortung tragen = to bear responsibility. Important workplace word."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die ___ fängt etwas später an, weil der Chef im Stau steht. (meeting)",
+          "answer": "Sitzung",
+          "explanation": "die Sitzung = meeting. Also: das Meeting, die Besprechung."
+        },
+        {
+          "type": "choice",
+          "text": "Die Software für dieses Problem muss erst ___ werden.",
+          "context": "entwickelt, geleitet, gelöst, geschafft",
+          "answer": "entwickelt",
+          "explanation": "entwickeln = to develop. 'Software entwickeln' = to develop software."
+        }
+      ]
+    },
+    {
+      "name": "Arbeitsanweisungen verstehen - Prüfungsvokabular",
+      "description": "Understand exam instructions! These words appear in every telc B1 exam. You MUST know them!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Was bedeutet 'Ordnen Sie die Sätze zu'?",
+          "context": "Match the sentences, Write the sentences, Read the sentences, Delete the sentences",
+          "answer": "Match the sentences",
+          "explanation": "zuordnen = to match/assign. You match items to each other."
+        },
+        {
+          "type": "choice",
+          "text": "Was bedeutet 'Kreuzen Sie die richtige Lösung an'?",
+          "context": "Mark the correct answer with an X, Write the correct answer, Read the correct answer, Say the correct answer",
+          "answer": "Mark the correct answer with an X",
+          "explanation": "ankreuzen = to mark with a cross. die Lösung = the answer/solution."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Für jede Aufgabe gibt es nur eine richtige ___. (answer/solution)",
+          "answer": "Lösung",
+          "explanation": "die Lösung = solution/answer. 'Die richtige Lösung wählen' = choose the correct answer."
+        },
+        {
+          "type": "choice",
+          "text": "Was bedeutet 'Übertragen Sie die Lösungen auf den Antwortbogen'?",
+          "context": "Transfer answers to the answer sheet, Write answers in the test booklet, Tell the examiner your answers, Check your answers",
+          "answer": "Transfer answers to the answer sheet",
+          "explanation": "übertragen = to transfer. der Antwortbogen = answer sheet. VERY important in telc exams!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Handys oder Wörterbücher dürfen nicht als ___ benutzt werden. (aids/tools)",
+          "answer": "Hilfsmittel",
+          "explanation": "das Hilfsmittel = aid/tool. No phones or dictionaries allowed in the exam!"
+        },
+        {
+          "type": "choice",
+          "text": "Was bedeutet 'Wählen Sie bei jeder Aufgabe die richtige Lösung'?",
+          "context": "Choose the correct answer for each task, Write the correct answer, Read each task aloud, Skip difficult tasks",
+          "answer": "Choose the correct answer for each task",
+          "explanation": "wählen = to choose. die Aufgabe = task. Essential exam vocabulary!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Schreiben Sie eine ___ und einen Schluss zu der Geschichte. (introduction)",
+          "answer": "Einleitung",
+          "explanation": "die Einleitung = introduction. der Schluss = conclusion. Structure for writing tasks."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Erklären Sie den ___ und die Struktur Ihrer Präsentation. (content)",
+          "answer": "Inhalt",
+          "explanation": "der Inhalt = content. 'Den Inhalt erklären' = to explain the content."
+        }
+      ]
+    }
+  ]
+}

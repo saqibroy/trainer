@@ -1,0 +1,330 @@
+{
+  "topic": {
+    "title": "B1 Kommunikation & Alltagssituationen",
+    "description": "Interactive conversations and cloze exercises for everyday German situations: at the doctor, shopping, at work, making appointments, public transport. Uses conversation, cloze, match, and order question types for maximum practice variety."
+  },
+  "vocabulary": [
+    { "word": "der Termin", "meaning": "the appointment", "forms": ["Termine (Pl.)", "einen Termin vereinbaren"] },
+    { "word": "die Sprechstunde", "meaning": "the consultation hour", "forms": ["Sprechstunden (Pl.)"] },
+    { "word": "das Rezept", "meaning": "the prescription", "forms": ["Rezepte (Pl.)", "verschreiben"] },
+    { "word": "die Überweisung", "meaning": "the referral (medical)", "forms": ["Überweisungen (Pl.)"] },
+    { "word": "die Versicherungskarte", "meaning": "the insurance card", "forms": ["Versicherungskarten (Pl.)"] },
+    { "word": "die Beschwerde", "meaning": "the complaint/symptom", "forms": ["Beschwerden (Pl.)"] },
+    { "word": "die Fahrkarte", "meaning": "the ticket (transport)", "forms": ["Fahrkarten (Pl.)"] },
+    { "word": "der Fahrplan", "meaning": "the timetable/schedule", "forms": ["Fahrpläne (Pl.)"] },
+    { "word": "umsteigen", "meaning": "to change/transfer (trains)", "forms": ["stieg um", "ist umgestiegen"] },
+    { "word": "die Haltestelle", "meaning": "the stop (bus/tram)", "forms": ["Haltestellen (Pl.)"] },
+    { "word": "der Bahnsteig", "meaning": "the platform", "forms": ["Bahnsteige (Pl.)", "das Gleis"] },
+    { "word": "die Verspätung", "meaning": "the delay", "forms": ["Verspätungen (Pl.)"] },
+    { "word": "der Anschluss", "meaning": "the connection (transport)", "forms": ["Anschlüsse (Pl.)"] },
+    { "word": "die Auskunft", "meaning": "the information (desk)", "forms": ["Auskünfte (Pl.)"] },
+    { "word": "der Kassenbon", "meaning": "the receipt", "forms": ["Kassenbons (Pl.)"] },
+    { "word": "die Quittung", "meaning": "the receipt (formal)", "forms": ["Quittungen (Pl.)"] },
+    { "word": "bar bezahlen", "meaning": "to pay cash", "forms": ["mit Karte bezahlen"] },
+    { "word": "die Sonderangebot", "meaning": "the special offer", "forms": ["Sonderangebote (Pl.)", "im Angebot"] },
+    { "word": "die Öffnungszeiten", "meaning": "the opening hours", "forms": [] },
+    { "word": "der Feierabend", "meaning": "the end of work day", "forms": ["Feierabend machen"] },
+    { "word": "die Überstunde", "meaning": "the overtime", "forms": ["Überstunden (Pl.)", "Überstunden machen"] },
+    { "word": "der Kollege", "meaning": "the colleague (m)", "forms": ["Kollegen (Pl.)", "die Kollegin (f)"] },
+    { "word": "die Besprechung", "meaning": "the meeting", "forms": ["Besprechungen (Pl.)", "das Meeting"] },
+    { "word": "der Urlaub", "meaning": "the vacation/holiday", "forms": ["Urlaub nehmen", "im Urlaub sein"] },
+    { "word": "krankmelden", "meaning": "to call in sick", "forms": ["meldete sich krank", "hat sich krankgemeldet"] },
+    { "word": "die Werkstatt", "meaning": "the workshop/garage", "forms": ["Werkstätten (Pl.)"] },
+    { "word": "der Strafzettel", "meaning": "the parking ticket/fine", "forms": ["Strafzettel (Pl.)"] },
+    { "word": "die Versicherung", "meaning": "the insurance", "forms": ["Versicherungen (Pl.)"] }
+  ],
+  "exercises": [
+    {
+      "name": "Beim Arzt - Termin & Beschwerden (Conversation)",
+      "description": "Practice complete doctor visit dialogues. Fill in the blanks in realistic conversations!",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Arzttermin telefonisch vereinbaren",
+          "context": "Sprechstundenhilfe: Praxis Dr. Müller, guten {blank}.|Sie: Guten Tag, ich hätte gerne einen {blank}.|Sprechstundenhilfe: Was haben Sie für {blank}?|Sie: Ich habe seit drei Tagen starke {blank}.|Sprechstundenhilfe: Können Sie morgen um {blank} Uhr kommen?|Sie: Ja, das passt. Vielen {blank}!",
+          "answer": ["Tag", "Termin", "Beschwerden", "Kopfschmerzen", "10", "Dank"],
+          "explanation": "Arzttermin: Begrüßung → Terminwunsch → Beschwerden → Uhrzeit → Dank."
+        },
+        {
+          "type": "conversation",
+          "text": "In der Arztpraxis - Untersuchung",
+          "context": "Arzt: Guten Tag, was {blank} ich für Sie tun?|Sie: Ich habe seit einer Woche {blank} und Schnupfen.|Arzt: Haben Sie auch {blank}?|Sie: Ja, 38,5 Grad.|Arzt: Ich schreibe Ihnen ein {blank}. Nehmen Sie die Tabletten dreimal {blank}.|Sie: Danke, Herr Doktor. Muss ich nochmal {blank}?",
+          "answer": ["kann", "Husten", "Fieber", "Rezept", "täglich", "kommen"],
+          "explanation": "Beim Arzt: Beschwerden → Symptome → Diagnose → Rezept → Nachfrage."
+        },
+        {
+          "type": "conversation",
+          "text": "In der Apotheke - Medikamente abholen",
+          "context": "Apothekerin: Guten Tag, kann ich Ihnen {blank}?|Sie: Ja, ich habe ein {blank} von meinem Arzt.|Apothekerin: Einen Moment... Hier ist Ihr {blank}.|Sie: Wie oft muss ich die Tabletten {blank}?|Apothekerin: Dreimal am Tag, nach dem {blank}.|Sie: Und gibt es {blank}?",
+          "answer": ["helfen", "Rezept", "Medikament", "nehmen", "Essen", "Nebenwirkungen"],
+          "explanation": "Apotheke: Rezept abgeben → Medikament → Dosierung → Nebenwirkungen."
+        }
+      ]
+    },
+    {
+      "name": "Öffentliche Verkehrsmittel (Conversation + Cloze)",
+      "description": "Navigate public transport: buy tickets, ask for directions, understand announcements.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Am Fahrkartenschalter",
+          "context": "Sie: Guten Tag, ich möchte eine {blank} nach Hamburg.|Mitarbeiter: Einfach oder hin und {blank}?|Sie: Hin und zurück, bitte. Wann fährt der nächste {blank}?|Mitarbeiter: Um 14:30 Uhr von {blank} 5.|Sie: Muss ich {blank}?|Mitarbeiter: Ja, einmal in Hannover. Das macht 89 {blank}.",
+          "answer": ["Fahrkarte", "zurück", "Zug", "Gleis", "umsteigen", "Euro"],
+          "explanation": "Fahrkarte kaufen: einfach/hin und zurück → Abfahrt → Gleis → umsteigen → Preis."
+        },
+        {
+          "type": "conversation",
+          "text": "Im Bus - nach dem Weg fragen",
+          "context": "Sie: Entschuldigung, fährt dieser Bus zum {blank}?|Fahrer: Nein, Sie müssen die Linie {blank} nehmen.|Sie: Wo ist die {blank} für die Linie 7?|Fahrer: Direkt gegenüber, auf der anderen {blank} der Straße.|Sie: Und wie viele {blank} sind es bis zum Rathaus?|Fahrer: Ungefähr {blank} Haltestellen. Circa 15 Minuten.",
+          "answer": ["Rathaus", "7", "Haltestelle", "Seite", "Haltestellen", "fünf"],
+          "explanation": "Im Bus: Ziel fragen → richtige Linie → Haltestelle → Dauer."
+        },
+        {
+          "type": "cloze",
+          "text": "Durchsage im Zug:\n\nSehr geehrte {blank}, wir erreichen in wenigen Minuten den {blank} Berlin Hauptbahnhof. Bitte vergessen Sie nicht Ihr {blank}. Der Anschlusszug nach {blank} fährt von Gleis {blank} ab. Wir {blank} Ihnen eine gute Weiterreise.",
+          "answer": ["Fahrgäste", "Bahnhof", "Gepäck", "Dresden", "12", "wünschen"],
+          "explanation": "Zugdurchsage: Fahrgäste → Bahnhof → Gepäck → Anschluss → Gleis."
+        },
+        {
+          "type": "cloze",
+          "text": "Ich muss morgen nach München {blank}. Der Zug fährt um 8:15 Uhr vom {blank} ab. Ich muss in Nürnberg {blank} und dort 20 Minuten {blank}. Die Fahrkarte kostet 65 Euro. Ich habe sie online {blank} und auf mein Handy {blank}.",
+          "answer": ["fahren", "Hauptbahnhof", "umsteigen", "warten", "gekauft", "geladen"],
+          "explanation": "Reiseplanung: fahren → Bahnhof → umsteigen → warten → kaufen → laden."
+        }
+      ]
+    },
+    {
+      "name": "Einkaufen & Reklamation (Conversation + Match)",
+      "description": "Practice shopping dialogues: buying, returning, complaining, asking for help.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Im Kleidungsgeschäft",
+          "context": "Verkäuferin: Kann ich Ihnen {blank}?|Sie: Ja, ich suche einen warmen {blank} für den Winter.|Verkäuferin: In welcher {blank}?|Sie: Größe {blank}. Und am liebsten in Schwarz.|Verkäuferin: Hier, probieren Sie diesen. Die {blank} ist dort hinten.|Sie: Was {blank} er?",
+          "answer": ["helfen", "Mantel", "Größe", "M", "Umkleidekabine", "kostet"],
+          "explanation": "Einkaufen: Hilfe → was suchen → Größe → Farbe → anprobieren → Preis."
+        },
+        {
+          "type": "conversation",
+          "text": "Auf dem Wochenmarkt - Obst und Gemüse kaufen",
+          "context": "Verkäufer: Was {blank} es sein?|Sie: Ein Kilo {blank} und 500 Gramm Erdbeeren, bitte.|Verkäufer: Noch {blank}?|Sie: Ja, haben Sie {blank} Kartoffeln?|Verkäufer: Ja, das Kilo kostet 1,50 Euro. Das macht {blank} zusammen 7,80 Euro.|Sie: Hier, bitte. Stimmt {blank}!",
+          "answer": ["darf", "Äpfel", "etwas", "frische", "alles", "so"],
+          "explanation": "Markt: Was darf es sein → bestellen → Noch etwas? → Preis → bezahlen."
+        },
+        {
+          "type": "match",
+          "text": "die Kasse, die Umkleidekabine, der Einkaufswagen, das Sonderangebot, die Quittung",
+          "context": "where you pay, where you try clothes, what you push in supermarket, reduced price item, proof of purchase",
+          "answer": ["die Kasse-where you pay", "die Umkleidekabine-where you try clothes", "der Einkaufswagen-what you push in supermarket", "das Sonderangebot-reduced price item", "die Quittung-proof of purchase"],
+          "explanation": "Shopping vocabulary: essential words for any store visit."
+        },
+        {
+          "type": "match",
+          "text": "umtauschen, zurückgeben, reklamieren, bar bezahlen, mit Karte bezahlen",
+          "context": "to exchange, to return, to complain about product, to pay cash, to pay by card",
+          "answer": ["umtauschen-to exchange", "zurückgeben-to return", "reklamieren-to complain about product", "bar bezahlen-to pay cash", "mit Karte bezahlen-to pay by card"],
+          "explanation": "Shopping verbs: know these for any purchase or return situation."
+        }
+      ]
+    },
+    {
+      "name": "Am Arbeitsplatz (Conversation + Order)",
+      "description": "Workplace conversations: calling in sick, asking for vacation, meeting with boss.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Sich krankmelden - Anruf beim Chef",
+          "context": "Chef: Müller, guten {blank}.|Sie: Guten Morgen, Herr Müller. Leider muss ich mich heute {blank}.|Chef: Oh, was fehlt Ihnen {blank}?|Sie: Ich habe starke {blank} und Fieber.|Chef: Kein Problem. Haben Sie eine {blank} vom Arzt?|Sie: Ja, ich gehe heute Vormittag zum Arzt und schicke die Krankmeldung per {blank}.",
+          "answer": ["Morgen", "krankmelden", "denn", "Halsschmerzen", "Krankmeldung", "E-Mail"],
+          "explanation": "Krankmeldung: Begrüßung → krankmelden → Symptome → Krankmeldung/AU."
+        },
+        {
+          "type": "conversation",
+          "text": "Urlaub beantragen",
+          "context": "Sie: Herr Schmidt, hätten Sie kurz {blank}?|Chef: Ja, natürlich. Worum geht {blank}?|Sie: Ich möchte gerne vom 15. bis 30. Juli {blank} nehmen.|Chef: Das sind {blank} Wochen. Haben Sie noch genug Urlaubstage?|Sie: Ja, ich habe noch 12 Tage {blank}.|Chef: Gut, reichen Sie den Antrag bitte {blank} ein.",
+          "answer": ["Zeit", "es", "Urlaub", "zwei", "übrig", "schriftlich"],
+          "explanation": "Urlaub: um Zeit bitten → Thema → Zeitraum → Dauer → Urlaubstage → Antrag."
+        },
+        {
+          "type": "order",
+          "text": "mich, heute, leider, muss, ich, krankmelden",
+          "answer": "Leider muss ich mich heute krankmelden.",
+          "explanation": "'Leider muss ich mich krankmelden.' Inversion nach 'leider'!"
+        },
+        {
+          "type": "order",
+          "text": "mir, könnten, bitte, Sie, frei, den, Freitag, geben",
+          "answer": "Könnten Sie mir bitte den Freitag frei geben?",
+          "explanation": "'Könnten Sie mir bitte...?' Höfliche Bitte am Arbeitsplatz."
+        },
+        {
+          "type": "order",
+          "text": "Besprechung, die, auf, morgen, wurde, verschoben",
+          "answer": "Die Besprechung wurde auf morgen verschoben.",
+          "explanation": "Passiv: 'wurde verschoben' = was postponed. 'auf morgen' = to tomorrow."
+        },
+        {
+          "type": "order",
+          "text": "Überstunden, ich, muss, heute, leider, machen",
+          "answer": "Leider muss ich heute Überstunden machen.",
+          "explanation": "'Überstunden machen' = to work overtime. Inversion nach 'leider'."
+        }
+      ]
+    },
+    {
+      "name": "Wohnung & Nachbarn (Cloze + Conversation)",
+      "description": "Everyday living situations: neighbor problems, repairman visits, house rules.",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Liebe Nachbarn,\n\nam Samstag, den 15. März, {blank} ich eine Geburtstagsparty. Es könnte etwas {blank} werden. Ich bitte Sie um {blank}. Die Party endet spätestens um {blank} Uhr. Falls es ein Problem gibt, klopfen Sie bitte an meine {blank}.\n\nVielen Dank für Ihr {blank}!\nIhr Nachbar Saqib",
+          "answer": ["feiere", "lauter", "Verständnis", "23", "Tür", "Verständnis"],
+          "explanation": "Nachbar-Info: Was → wann → Bitte um Verständnis → Ende → Kontakt."
+        },
+        {
+          "type": "conversation",
+          "text": "Der Handwerker kommt - Waschmaschine reparieren",
+          "context": "Handwerker: Guten Tag, ich bin der {blank}. Sie haben angerufen wegen der Waschmaschine?|Sie: Ja, sie funktioniert nicht mehr. Sie macht komische {blank}.|Handwerker: Seit wann haben Sie das {blank}?|Sie: Seit ungefähr einer {blank}.|Handwerker: Ich schaue mir das an. Das dauert etwa 30 {blank}.|Sie: Was wird das ungefähr {blank}?",
+          "answer": ["Handwerker", "Geräusche", "Problem", "Woche", "Minuten", "kosten"],
+          "explanation": "Handwerker: Begrüßung → Problem → seit wann → Dauer → Kosten."
+        },
+        {
+          "type": "conversation",
+          "text": "Nachbar beschwert sich über Lärm",
+          "context": "Nachbar: Entschuldigung, könnten Sie bitte die Musik {blank} machen?|Sie: Oh, es tut mir {blank}! Ist es zu laut?|Nachbar: Ja, es ist schon nach {blank} Uhr und meine Kinder schlafen.|Sie: Das wusste ich nicht. Ich mache die Musik sofort {blank}.|Nachbar: Vielen {blank}. Gute Nacht!|Sie: Gute Nacht und nochmals {blank}.",
+          "answer": ["leiser", "leid", "22", "aus", "Dank", "Entschuldigung"],
+          "explanation": "Nachbar-Konflikt: Bitte → Entschuldigung → Problem → Lösung → Dank."
+        },
+        {
+          "type": "cloze",
+          "text": "Hausordnung:\n\n1. Die Ruhezeiten sind von 22 Uhr bis {blank} Uhr und von 13 bis 15 Uhr.\n2. Bitte {blank} Sie die Haustür immer ab.\n3. Müll muss in die richtigen {blank} sortiert werden.\n4. Das Treppenhaus wird {blank} gereinigt (jede Woche ein anderer Mieter).\n5. {blank} sind nur mit Erlaubnis des Vermieters erlaubt.\n6. Bitte parken Sie nur auf Ihrem {blank}.",
+          "answer": ["6", "schließen", "Tonnen", "abwechselnd", "Haustiere", "Stellplatz"],
+          "explanation": "Hausordnung: Ruhezeiten → Haustür → Müll → Reinigung → Haustiere → Parken."
+        }
+      ]
+    },
+    {
+      "name": "Dienstleistungen & Behörden (Conversation)",
+      "description": "Practice official interactions: bank, post office, city hall, and more.",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Auf der Bank - Konto eröffnen",
+          "context": "Berater: Guten Tag, wie kann ich Ihnen {blank}?|Sie: Ich möchte gerne ein {blank} eröffnen.|Berater: Haben Sie Ihren {blank} und eine Meldebescheinigung dabei?|Sie: Ja, hier bitte. Gibt es {blank} für das Konto?|Berater: Das Girokonto ist {blank}. Sie bekommen auch eine EC-Karte.|Sie: Wann bekomme ich die {blank}?",
+          "answer": ["helfen", "Girokonto", "Personalausweis", "Gebühren", "kostenlos", "Karte"],
+          "explanation": "Bank: Begrüßung → Kontoeröffnung → Ausweis → Gebühren → EC-Karte."
+        },
+        {
+          "type": "conversation",
+          "text": "Auf der Post - Paket verschicken",
+          "context": "Sie: Guten Tag, ich möchte dieses {blank} nach Frankreich schicken.|Mitarbeiterin: Legen Sie es bitte auf die {blank}. Es wiegt 3,5 Kilo.|Sie: Was kostet der {blank} nach Frankreich?|Mitarbeiterin: 15,99 Euro. Soll es {blank} sein?|Sie: Ja, bitte. Wie lange {blank} es?|Mitarbeiterin: Etwa 3 bis 5 {blank}.",
+          "answer": ["Paket", "Waage", "Versand", "versichert", "dauert", "Werktage"],
+          "explanation": "Post: Paket → Waage → Kosten → Versicherung → Dauer."
+        },
+        {
+          "type": "conversation",
+          "text": "Beim Bürgeramt - Reisepass beantragen",
+          "context": "Beamtin: Guten Tag, Sie möchten einen neuen {blank}?|Sie: Ja, mein alter Pass ist {blank}.|Beamtin: Ich brauche Ihren alten Pass, ein {blank} und eine Gebühr von 60 Euro.|Sie: Wie lange dauert es, bis ich den neuen Pass {blank}?|Beamtin: Ungefähr 4 bis 6 {blank}. Wir benachrichtigen Sie.|Sie: Kann ich auch einen {blank} bekommen? Ich verreise bald.",
+          "answer": ["Reisepass", "abgelaufen", "Passfoto", "bekomme", "Wochen", "Expresspass"],
+          "explanation": "Bürgeramt: Reisepass → abgelaufen → Unterlagen → Dauer → Express."
+        }
+      ]
+    },
+    {
+      "name": "Alltag beschreiben (Cloze + Order)",
+      "description": "Describe daily routines and everyday activities. Build fluent German sentences!",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Mein typischer {blank}:\n\nIch stehe um 6:30 Uhr {blank}. Zuerst dusche ich und {blank} mich an. Dann frühstücke ich – meistens Brot mit {blank} und Kaffee. Um 8 Uhr {blank} ich mit dem Bus zur Arbeit. In der Mittagspause {blank} ich in der Kantine. Nach der Arbeit gehe ich oft {blank} oder treffe Freunde.",
+          "answer": ["Tag", "auf", "ziehe", "Käse", "fahre", "esse", "einkaufen"],
+          "explanation": "Tagesablauf: aufstehen → duschen → anziehen → frühstücken → fahren → essen → einkaufen."
+        },
+        {
+          "type": "order",
+          "text": "stehe, ich, jeden, Morgen, um, halb, sieben, auf",
+          "answer": "Ich stehe jeden Morgen um halb sieben auf.",
+          "explanation": "'aufstehen' ist trennbar! 'Ich stehe ... auf.' Zeitangabe in der Mitte."
+        },
+        {
+          "type": "order",
+          "text": "fahre, ich, dem, mit, Bus, zur, Arbeit",
+          "answer": "Ich fahre mit dem Bus zur Arbeit.",
+          "explanation": "'mit dem Bus' = by bus (Dativ). 'zur Arbeit' = to work."
+        },
+        {
+          "type": "order",
+          "text": "muss, heute, ich, leider, Überstunden, machen",
+          "answer": "Heute muss ich leider Überstunden machen.",
+          "explanation": "Zeitangabe am Anfang → Inversion! 'Heute muss ich...'"
+        },
+        {
+          "type": "order",
+          "text": "freue, ich, mich, das, auf, Wochenende",
+          "answer": "Ich freue mich auf das Wochenende.",
+          "explanation": "'sich freuen auf + Akk' = to look forward to."
+        },
+        {
+          "type": "order",
+          "text": "nach, gehe, dem, ich, Essen, immer, spazieren",
+          "answer": "Nach dem Essen gehe ich immer spazieren.",
+          "explanation": "'nach dem Essen' = after eating. Inversion: Präpositionalphrase → Verb → Subjekt."
+        },
+        {
+          "type": "order",
+          "text": "am, treffe, Samstag, mich, mit, ich, Freunden",
+          "answer": "Am Samstag treffe ich mich mit Freunden.",
+          "explanation": "'sich treffen mit + Dat' = to meet with. Inversion nach Zeitangabe."
+        }
+      ]
+    },
+    {
+      "name": "Smalltalk & Meinungen (Conversation + Choice)",
+      "description": "Practice making small talk and expressing opinions - essential for telc B1 Sprechen!",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Smalltalk mit einem neuen Kollegen",
+          "context": "Kollege: Hallo! Du bist {blank} hier, oder?|Sie: Ja, ich habe heute meinen ersten {blank}.|Kollege: Willkommen! Woher {blank} du?|Sie: Aus Pakistan. Ich {blank} seit zwei Jahren in Deutschland.|Kollege: Cool! Wie {blank} dir Deutschland?|Sie: Sehr gut! Die Leute sind {blank} und das Essen schmeckt mir auch.",
+          "answer": ["neu", "Arbeitstag", "kommst", "lebe", "gefällt", "nett"],
+          "explanation": "Smalltalk: neu → erster Tag → Herkunft → seit wann → wie gefällt."
+        },
+        {
+          "type": "conversation",
+          "text": "Über das Wetter reden (typisch deutsch!)",
+          "context": "Nachbar: Guten Morgen! Schönes {blank} heute, oder?|Sie: Ja, endlich scheint die {blank} wieder!|Nachbar: Letztes Wochenende war es ja {blank}.|Sie: Stimmt! Es hat den ganzen Tag {blank}.|Nachbar: Die Wettervorhersage sagt, nächste Woche wird es wieder {blank}.|Sie: Oh nein! Dann brauche ich meinen {blank}.",
+          "answer": ["Wetter", "Sonne", "furchtbar", "geregnet", "kälter", "Regenschirm"],
+          "explanation": "Wetter-Smalltalk: heute → Sonne → letztes Wochenende → Vorhersage → Reaktion."
+        },
+        {
+          "type": "choice",
+          "text": "Welcher Satz drückt eine Meinung aus?",
+          "context": "Ich finde, dass..., Ich habe gehört, dass..., Er hat gesagt, dass..., Es steht in der Zeitung, dass...",
+          "answer": "Ich finde, dass...",
+          "explanation": "'Ich finde, dass...' = I think/believe that... = eigene Meinung."
+        },
+        {
+          "type": "choice",
+          "text": "Sie stimmen jemandem zu. Was sagen Sie?",
+          "context": "Da bin ich anderer Meinung, Das stimmt nicht, Da hast du völlig recht!, Ich weiß es nicht",
+          "answer": "Da hast du völlig recht!",
+          "explanation": "'Da hast du recht' = You're right. Zustimmung!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie stimmen NICHT zu. Was sagen Sie höflich?",
+          "context": "Das ist Quatsch!, Da bin ich anderer Meinung., Du hast keine Ahnung!, Das interessiert mich nicht.",
+          "answer": "Da bin ich anderer Meinung.",
+          "explanation": "'Da bin ich anderer Meinung' = I have a different opinion. Höflicher Widerspruch!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie machen einen Vorschlag. Wie beginnen Sie?",
+          "context": "Du musst..., Ich schlage vor dass wir..., Du sollst..., Mach das!",
+          "answer": "Ich schlage vor dass wir...",
+          "explanation": "'Ich schlage vor, dass wir...' = I suggest that we... Polite suggestion."
+        }
+      ]
+    }
+  ]
+}

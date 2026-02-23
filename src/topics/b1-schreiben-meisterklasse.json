@@ -1,0 +1,362 @@
+{
+  "topic": {
+    "title": "telc B1 Schreiben Meisterklasse - Briefe & E-Mails",
+    "description": "Intensive writing practice for the telc B1 Schreiben section. Covers ALL common email scenarios: complaints, registrations, cancellations, invitations, apologies, apartment search. With realistic writing tasks, cloze passages, sentence building, and conversation practice."
+  },
+  "vocabulary": [
+    { "word": "die Beschwerde", "meaning": "the complaint", "forms": ["Beschwerden (Pl.)", "sich beschweren über + Akk"] },
+    { "word": "die Reklamation", "meaning": "product complaint/return", "forms": ["Reklamationen (Pl.)", "reklamieren"] },
+    { "word": "der Umtausch", "meaning": "the exchange (of goods)", "forms": ["umtauschen"] },
+    { "word": "die Erstattung", "meaning": "the refund", "forms": ["Erstattungen (Pl.)", "erstatten"] },
+    { "word": "die Anmeldung", "meaning": "the registration", "forms": ["sich anmelden für + Akk"] },
+    { "word": "die Abmeldung", "meaning": "the deregistration", "forms": ["sich abmelden von + Dat"] },
+    { "word": "die Kündigung", "meaning": "the termination/cancellation", "forms": ["kündigen + Akk", "fristgerecht kündigen"] },
+    { "word": "die Verlängerung", "meaning": "the extension/renewal", "forms": ["verlängern"] },
+    { "word": "der Mietvertrag", "meaning": "the rental contract", "forms": ["Mietverträge (Pl.)"] },
+    { "word": "die Kaution", "meaning": "the deposit (rental)", "forms": ["Kautionen (Pl.)"] },
+    { "word": "die Nebenkosten", "meaning": "additional costs (utilities)", "forms": ["NK (abbreviation)"] },
+    { "word": "der Vermieter", "meaning": "the landlord", "forms": ["Vermieter (Pl.)", "die Vermieterin"] },
+    { "word": "der Mieter", "meaning": "the tenant", "forms": ["Mieter (Pl.)", "die Mieterin"] },
+    { "word": "die Reparatur", "meaning": "the repair", "forms": ["Reparaturen (Pl.)", "reparieren"] },
+    { "word": "der Handwerker", "meaning": "the repair person/craftsman", "forms": ["Handwerker (Pl.)"] },
+    { "word": "der Mangel", "meaning": "the defect/fault", "forms": ["Mängel (Pl.)", "mangelhaft (adj.)"] },
+    { "word": "die Einladung", "meaning": "the invitation", "forms": ["einladen + Akk zu + Dat"] },
+    { "word": "die Verabredung", "meaning": "the appointment/date", "forms": ["sich verabreden mit + Dat"] },
+    { "word": "die Absage", "meaning": "the cancellation", "forms": ["absagen + Akk"] },
+    { "word": "die Zusage", "meaning": "the acceptance", "forms": ["zusagen + Dat"] },
+    { "word": "die Entschuldigung", "meaning": "the apology/excuse", "forms": ["sich entschuldigen für + Akk", "Entschuldigungen (Pl.)"] },
+    { "word": "die Verspätung", "meaning": "the delay/lateness", "forms": ["sich verspäten"] },
+    { "word": "der Gutschein", "meaning": "the voucher/coupon", "forms": ["Gutscheine (Pl.)"] },
+    { "word": "die Lieferung", "meaning": "the delivery", "forms": ["liefern", "Lieferungen (Pl.)"] },
+    { "word": "die Bestellung", "meaning": "the order", "forms": ["bestellen", "Bestellungen (Pl.)"] },
+    { "word": "das Formular", "meaning": "the form (to fill in)", "forms": ["Formulare (Pl.)", "ausfüllen"] },
+    { "word": "die Bescheinigung", "meaning": "the certificate/confirmation", "forms": ["Bescheinigungen (Pl.)", "bescheinigen"] },
+    { "word": "der Nachweis", "meaning": "the proof/evidence", "forms": ["Nachweise (Pl.)", "nachweisen"] },
+    { "word": "fristgerecht", "meaning": "within the deadline", "forms": ["die Frist = the deadline"] },
+    { "word": "umgehend", "meaning": "immediately/promptly", "forms": ["sofort", "unverzüglich"] },
+    { "word": "baldmöglichst", "meaning": "as soon as possible", "forms": ["so schnell wie möglich"] },
+    { "word": "anbei", "meaning": "attached/enclosed", "forms": ["im Anhang"] },
+    { "word": "in Rechnung stellen", "meaning": "to charge/invoice", "forms": ["die Rechnung = the bill"] }
+  ],
+  "exercises": [
+    {
+      "name": "Beschwerde-E-Mail schreiben (5 Szenarien)",
+      "description": "Write complete complaint emails. The telc B1 exam gives you 4 content points to include in ~80 words. Practice structuring your response!",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "Sie haben online ein Handy bestellt. Es ist kaputt angekommen.\n\n📋 Inhaltspunkte:\n1. Warum schreiben Sie?\n2. Was ist das Problem?\n3. Was möchten Sie (Umtausch/Erstattung)?\n4. Bis wann erwarten Sie eine Antwort?\n\nSchreiben Sie eine formelle E-Mail (~80 Wörter).",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich schreibe Ihnen, weil ich ein Problem mit meiner Bestellung habe. Am 15. Januar habe ich ein Handy bei Ihnen bestellt (Bestellnummer 12345). Leider war das Display bei der Lieferung beschädigt.\n\nIch möchte das Handy gerne umtauschen oder mein Geld zurückbekommen. Könnten Sie mir bitte mitteilen, wie ich das Gerät zurückschicken kann?\n\nIch bitte Sie, mir bis Ende der Woche zu antworten.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Structure: 1) Grund (Bestellung + Problem) 2) Problem beschreiben 3) Lösung fordern 4) Frist setzen. All 4 points covered!"
+        },
+        {
+          "type": "writing",
+          "text": "Sie wohnen in einer Mietwohnung. Die Heizung ist seit 2 Wochen kaputt.\n\n📋 Inhaltspunkte:\n1. Was ist das Problem?\n2. Seit wann besteht das Problem?\n3. Was haben Sie schon gemacht?\n4. Was soll der Vermieter tun?\n\nSchreiben Sie an Ihren Vermieter (~80 Wörter).",
+          "answer": "Sehr geehrter Herr Schmidt,\n\nich schreibe Ihnen wegen eines dringenden Problems in meiner Wohnung. Seit zwei Wochen funktioniert die Heizung im Wohnzimmer nicht mehr. Es ist sehr kalt in der Wohnung.\n\nIch habe bereits versucht, Sie telefonisch zu erreichen, aber leider ohne Erfolg. Könnten Sie bitte so schnell wie möglich einen Handwerker schicken?\n\nIch bitte Sie dringend, sich um das Problem zu kümmern.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Vermieter-Beschwerde: Problem → seit wann → was schon getan → Lösung fordern."
+        },
+        {
+          "type": "writing",
+          "text": "Das Restaurant 'Zum Goldenen Stern' war sehr schlecht: kaltes Essen, lange Wartezeit, unfreundlicher Kellner.\n\n📋 Inhaltspunkte:\n1. Wann waren Sie im Restaurant?\n2. Was war schlecht? (2 Probleme)\n3. Was möchten Sie als Entschädigung?\n4. Frist für die Antwort\n\nFormelle Beschwerde (~80 Wörter).",
+          "answer": "Sehr geehrte Damen und Herren,\n\nam vergangenen Samstag habe ich Ihr Restaurant besucht und war leider sehr enttäuscht. Wir mussten über eine Stunde auf unser Essen warten. Außerdem war das Essen kalt und der Kellner war sehr unfreundlich.\n\nIch bitte Sie um eine Entschädigung, zum Beispiel einen Gutschein für einen neuen Besuch. Bitte antworten Sie mir innerhalb von zwei Wochen.\n\nMit freundlichen Grüßen\nAnna Weber",
+          "explanation": "Restaurant-Beschwerde: Datum → Problem 1 + 2 → Entschädigung → Frist."
+        }
+      ]
+    },
+    {
+      "name": "Anmeldung & Kursanfrage (Cloze)",
+      "description": "Fill in complete registration and inquiry emails. Learn the structure by doing!",
+      "questions": [
+        {
+          "type": "cloze",
+          "text": "Sehr geehrte Damen und Herren,\n\nich habe Ihre {blank} für den Yoga-Kurs gelesen und {blank} mich dafür. Ich {blank} gerne wissen:\n- Wann {blank} der Kurs?\n- Wie viel {blank} die Teilnahme?\n- Muss ich etwas {blank}?\n\nIch freue mich auf Ihre {blank}.\nMit freundlichen Grüßen",
+          "answer": ["Anzeige", "interessiere", "würde", "beginnt", "kostet", "mitbringen", "Antwort"],
+          "explanation": "Kursanfrage: Anzeige gelesen → Interesse → Fragen (Wann? Wie viel? Was?) → Schluss."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr geehrter Herr Weber,\n\nhiermit möchte ich mich für den {blank} B1 anmelden, der am 3. Februar {blank}. Ich habe bereits den A2-Kurs bei Ihnen {blank}.\n\nKönnten Sie mir bitte {blank}, ob noch Plätze frei sind? {blank} hätte ich gerne eine Rechnung für meinen {blank}.\n\nVielen {blank} im Voraus.",
+          "answer": ["Deutschkurs", "beginnt", "besucht", "mitteilen", "Außerdem", "Arbeitgeber", "Dank"],
+          "explanation": "Kursanmeldung: welcher Kurs → Vorkenntnisse → Frage → zusätzliche Bitte."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr {blank} Frau Braun,\n\nvielen Dank für Ihre {blank} auf meine Anfrage. Ich möchte den Kurs am {blank} besuchen. Leider kann ich nicht am {blank} kommen. Wäre es {blank}, den Kurs am Samstag zu besuchen?\n\nIch freue mich auf Ihre {blank}.\nMit {blank} Grüßen",
+          "answer": ["geehrte", "Antwort", "Montag", "Mittwoch", "möglich", "Rückmeldung", "freundlichen"],
+          "explanation": "Nachfrage: Danke für Antwort → Präferenz → Problem → Alternative vorschlagen."
+        }
+      ]
+    },
+    {
+      "name": "Einladung annehmen / absagen (Writing + Cloze)",
+      "description": "Practice accepting and declining invitations - formal AND informal. A very common telc B1 task!",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "Ihre Freundin Maria hat Sie zu ihrer Geburtstagsparty am Samstag eingeladen. Sie können kommen!\n\n📋 Inhaltspunkte:\n1. Danke für die Einladung\n2. Zusage - Sie kommen gerne\n3. Was bringen Sie mit?\n4. Frage: Wann und wo genau?\n\nInformelle E-Mail (~60 Wörter).",
+          "answer": "Liebe Maria,\n\nvielen Dank für deine Einladung! Ich freue mich riesig und komme natürlich sehr gerne zu deiner Geburtstagsparty.\n\nSoll ich etwas mitbringen? Ich könnte einen Salat oder Kuchen machen. Sag mir einfach Bescheid!\n\nKannst du mir noch sagen, wann es genau losgeht und wo die Party stattfindet?\n\nIch freue mich auf Samstag!\n\nLiebe Grüße\nSaqib",
+          "explanation": "Einladung annehmen: Danke → Zusage → Angebot (mitbringen) → Frage (wann/wo)."
+        },
+        {
+          "type": "writing",
+          "text": "Ihr Freund Thomas hat Sie zum Grillen eingeladen. Sie können NICHT kommen, weil Sie arbeiten müssen.\n\n📋 Inhaltspunkte:\n1. Danke für die Einladung\n2. Absage + Grund\n3. Entschuldigung\n4. Alternativvorschlag\n\nInformelle E-Mail (~60 Wörter).",
+          "answer": "Lieber Thomas,\n\nvielen Dank für deine Einladung zum Grillen! Leider muss ich dir absagen, weil ich am Samstag arbeiten muss. Das tut mir wirklich leid!\n\nKönnten wir uns vielleicht nächste Woche treffen? Ich würde dich gerne zum Essen einladen, um das nachzuholen.\n\nIch hoffe, du bist mir nicht böse!\n\nLiebe Grüße\nSaqib",
+          "explanation": "Einladung absagen: Danke → Absage + Grund → Entschuldigung → Alternative."
+        },
+        {
+          "type": "cloze",
+          "text": "{blank} Anna,\n\nvielen {blank} für die Einladung zu deinem Geburtstag! {blank} kann ich nicht kommen, weil ich an dem Tag {blank} muss. Das tut mir wirklich {blank}!\n\nKönnten wir uns {blank} in der nächsten Woche treffen? Ich {blank} dich gerne zum Kaffee ein.\n\nLiebe {blank}\nLisa",
+          "answer": ["Liebe", "Dank", "Leider", "arbeiten", "leid", "vielleicht", "lade", "Grüße"],
+          "explanation": "Absage-Muster: Liebe/r → Dank → Leider + Grund → tut mir leid → Alternative."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr {blank} Herr Meier,\n\nvielen Dank für die {blank} zum Firmenevent am 20. März. Ich {blank} gerne kommen.\n\nKönnten Sie mir bitte {blank}, ob ich eine Begleitperson {blank} darf? Außerdem möchte ich {blank}, ob es vegetarisches Essen gibt.\n\nMit {blank} Grüßen\nSarah Klein",
+          "answer": ["geehrter", "Einladung", "würde", "mitteilen", "mitbringen", "fragen", "freundlichen"],
+          "explanation": "Formelle Zusage: Dank → würde gerne kommen → Fragen stellen."
+        }
+      ]
+    },
+    {
+      "name": "Wohnungssuche & Mietangelegenheiten (Writing)",
+      "description": "Write emails about apartment search and rental issues - one of the MOST common telc B1 Schreiben topics!",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "Sie haben eine Wohnungsanzeige gelesen: '2-Zimmer-Wohnung, 65 qm, 750€ warm, Stadtmitte'\n\n📋 Inhaltspunkte:\n1. Bezug auf die Anzeige\n2. Interesse zeigen + kurze Vorstellung\n3. 2 Fragen zur Wohnung\n4. Termin für Besichtigung vorschlagen\n\nFormelle E-Mail (~80 Wörter).",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich habe Ihre Anzeige für die 2-Zimmer-Wohnung in der Stadtmitte gelesen und interessiere mich sehr dafür. Ich bin Student und suche eine ruhige Wohnung ab dem 1. April.\n\nIch hätte noch zwei Fragen: Sind Haustiere erlaubt? Und ist ein Balkon vorhanden?\n\nWäre es möglich, die Wohnung nächste Woche zu besichtigen? Ich bin flexibel und kann jeden Tag kommen.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Wohnungsanfrage: Anzeige → Vorstellung → Fragen → Besichtigung."
+        },
+        {
+          "type": "writing",
+          "text": "Sie ziehen aus Ihrer Wohnung aus und müssen den Mietvertrag kündigen.\n\n📋 Inhaltspunkte:\n1. Kündigung aussprechen\n2. Kündigungsdatum\n3. Bitte um Rückzahlung der Kaution\n4. Schlüsselübergabe\n\nFormelle E-Mail an den Vermieter (~80 Wörter).",
+          "answer": "Sehr geehrter Herr Braun,\n\nhiermit kündige ich meinen Mietvertrag für die Wohnung in der Berliner Straße 15 fristgerecht zum 31. März 2025.\n\nIch bitte Sie, mir die Kaution in Höhe von 1.500 Euro nach der Wohnungsübergabe zurückzuzahlen. Wann können wir einen Termin für die Schlüsselübergabe und die Wohnungsabnahme vereinbaren?\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Kündigung: hiermit kündige ich → Datum → Kaution → Schlüsselübergabe."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr geehrte Damen und Herren,\n\nich habe Ihre {blank} für die 3-Zimmer-Wohnung gelesen. Ich bin berufstätig und suche eine Wohnung für meine {blank}.\n\nIch hätte einige {blank}:\n- Sind die {blank} im Mietpreis enthalten?\n- Gibt es einen {blank}?\n- Ab wann ist die Wohnung {blank}?\n\nKönnte ich die Wohnung {blank}?\n\nMit freundlichen {blank}",
+          "answer": ["Anzeige", "Familie", "Fragen", "Nebenkosten", "Keller", "frei", "besichtigen", "Grüßen"],
+          "explanation": "Wohnungsanfrage-Struktur: Anzeige → Vorstellung → Fragen → Besichtigung bitten."
+        }
+      ]
+    },
+    {
+      "name": "Entschuldigung & Erklärung schreiben",
+      "description": "Write apology emails - for missed appointments, late responses, absences. Important for formal & informal!",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "Sie haben einen Arzttermin verpasst und schreiben an die Praxis.\n\n📋 Inhaltspunkte:\n1. Entschuldigung für verpassten Termin\n2. Grund\n3. Neuen Termin bitten\n4. Versprechen, pünktlich zu sein\n\nFormelle E-Mail (~60 Wörter).",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich möchte mich aufrichtig für meinen verpassten Termin am Montag entschuldigen. Leider hatte ich einen Notfall in der Familie und konnte nicht rechtzeitig kommen.\n\nKönnten Sie mir bitte einen neuen Termin geben? Ich verspreche, beim nächsten Mal pünktlich zu erscheinen.\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Entschuldigung: Sorry → Grund → neuen Termin bitten → Versprechen."
+        },
+        {
+          "type": "writing",
+          "text": "Ihr Kind war letzte Woche krank und konnte nicht zur Schule. Schreiben Sie an die Lehrerin.\n\n📋 Inhaltspunkte:\n1. Entschuldigung für die Abwesenheit\n2. Grund (Krankheit)\n3. Dauer der Abwesenheit\n4. Frage nach verpasstem Unterrichtsstoff\n\nFormelle E-Mail (~60 Wörter).",
+          "answer": "Sehr geehrte Frau Müller,\n\nhiermit entschuldige ich meinen Sohn Tim für seine Abwesenheit in der letzten Woche. Er war leider krank und hatte hohes Fieber. Er konnte von Montag bis Freitag nicht zur Schule kommen.\n\nKönnten Sie mir bitte mitteilen, welchen Unterrichtsstoff Tim nachholen muss?\n\nVielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "Schulentschuldigung: Entschuldigung → Krankheit → Dauer → verpasster Stoff."
+        },
+        {
+          "type": "cloze",
+          "text": "Sehr geehrte Frau Weber,\n\nich möchte mich bei Ihnen {blank}, dass ich gestern nicht zum Termin kommen {blank}. Leider war ich {blank} und konnte das Haus nicht {blank}.\n\nWäre es {blank}, einen neuen Termin zu {blank}? Ich bin diese Woche jeden Tag {blank}.\n\nVielen Dank für Ihr {blank}.",
+          "answer": ["entschuldigen", "konnte", "krank", "verlassen", "möglich", "vereinbaren", "verfügbar", "Verständnis"],
+          "explanation": "Entschuldigungs-Muster: entschuldigen → Grund → neuer Termin → Dank."
+        }
+      ]
+    },
+    {
+      "name": "E-Mail-Bausteine sortieren (Satzordnung)",
+      "description": "Build email sentences in the correct word order. Master German sentence structure for emails!",
+      "questions": [
+        {
+          "type": "order",
+          "text": "mich, ich, möchte, für, den, Kurs, anmelden",
+          "answer": "Ich möchte mich für den Kurs anmelden.",
+          "explanation": "sich anmelden für + Akk. Reflexivpronomen kommt nach dem Modalverb."
+        },
+        {
+          "type": "order",
+          "text": "Ihnen, ich, möchte, mitteilen, dass, umgezogen, ich, bin",
+          "answer": "Ich möchte Ihnen mitteilen, dass ich umgezogen bin.",
+          "explanation": "dass-Satz: Verb am Ende! 'dass ich umgezogen bin.'"
+        },
+        {
+          "type": "order",
+          "text": "Sie, könnten, einen, Handwerker, mir, bitte, schicken",
+          "answer": "Könnten Sie mir bitte einen Handwerker schicken?",
+          "explanation": "Höfliche Bitte: Könnten Sie mir bitte + Infinitiv?"
+        },
+        {
+          "type": "order",
+          "text": "bitte, ich, Kaution, um, die, Rückzahlung, der",
+          "answer": "Ich bitte um die Rückzahlung der Kaution.",
+          "explanation": "bitten um + Akk. Genitiv: 'der Kaution'."
+        },
+        {
+          "type": "order",
+          "text": "hiermit, kündige, meinen, ich, zum, Vertrag, 31, März",
+          "answer": "Hiermit kündige ich meinen Vertrag zum 31. März.",
+          "explanation": "Inversion: Hiermit kündige ich... Verb in Position 2!"
+        },
+        {
+          "type": "order",
+          "text": "wäre, es, die, Wohnung, nächste, Woche, möglich, zu, besichtigen",
+          "answer": "Wäre es möglich, die Wohnung nächste Woche zu besichtigen?",
+          "explanation": "'Wäre es möglich, ... zu + Infinitiv?' Konjunktiv II."
+        },
+        {
+          "type": "order",
+          "text": "bedanke, ich, mich, Ihre, für, Mühe, herzlich",
+          "answer": "Ich bedanke mich herzlich für Ihre Mühe.",
+          "explanation": "sich bedanken für + Akk. Adverb 'herzlich' vor 'für'."
+        },
+        {
+          "type": "order",
+          "text": "leider, ich, den, kann, Termin, nicht, wahrnehmen",
+          "answer": "Leider kann ich den Termin nicht wahrnehmen.",
+          "explanation": "Inversion nach 'leider'. 'den Termin wahrnehmen' = to attend."
+        }
+      ]
+    },
+    {
+      "name": "Reklamation & Umtausch (Conversation)",
+      "description": "Practice complaint dialogues at shops and customer service - interactive fill-in conversations!",
+      "questions": [
+        {
+          "type": "conversation",
+          "text": "Im Geschäft - Produkt umtauschen",
+          "context": "Verkäufer: Guten Tag, wie kann ich Ihnen {blank}?|Sie: Ich habe gestern diese Hose gekauft, aber sie ist zu {blank}.|Verkäufer: Haben Sie den {blank} noch?|Sie: Ja, hier. Kann ich die Hose {blank}?|Verkäufer: Natürlich! Möchten Sie eine andere {blank} oder Ihr Geld zurück?",
+          "answer": ["helfen", "klein", "Kassenbon", "umtauschen", "Größe"],
+          "explanation": "Umtausch: Problem erklären → Kassenbon zeigen → umtauschen → Größe/Geld."
+        },
+        {
+          "type": "conversation",
+          "text": "Telefonische Beschwerde beim Internetanbieter",
+          "context": "Mitarbeiter: Kundenservice, mein Name ist Schneider. Was kann ich für Sie {blank}?|Sie: Guten Tag, ich habe ein {blank} mit meinem Internet.|Mitarbeiter: Was genau ist das Problem?|Sie: Das Internet funktioniert seit drei {blank} nicht mehr. Ich habe schon den Router neu {blank}.|Mitarbeiter: Ich verstehe. Ich schicke Ihnen einen {blank}.",
+          "answer": ["tun", "Problem", "Tagen", "gestartet", "Techniker"],
+          "explanation": "Beschwerde am Telefon: Problem → seit wann → was schon versucht → Lösung."
+        },
+        {
+          "type": "conversation",
+          "text": "In der Reinigung - Kleid ist beschädigt",
+          "context": "Sie: Ich habe mein Kleid letzte Woche hier {blank}.|Mitarbeiterin: Ja, hier ist es. Gibt es ein {blank}?|Sie: Ja! Das Kleid hat jetzt einen {blank}. Das war vorher nicht da!|Mitarbeiterin: Oh, das tut mir {blank}. Wir werden das prüfen.|Sie: Ich möchte eine {blank} oder einen neuen Reinigungstermin.",
+          "answer": ["abgegeben", "Problem", "Fleck", "leid", "Erstattung"],
+          "explanation": "Reklamation: Situation erklären → Problem zeigen → Entschädigung fordern."
+        }
+      ]
+    },
+    {
+      "name": "Telc B1 Schreiben - Modellprüfung (komplett)",
+      "description": "Complete mock exam tasks! Write emails following ALL 4 content points as in the real telc B1 exam.",
+      "questions": [
+        {
+          "type": "writing",
+          "text": "📝 TELC B1 SCHREIBEN - MODELLAUFGABE 1\n\nSie haben eine Anzeige für einen Tanzkurs gelesen.\n\n📋 Schreiben Sie eine E-Mail:\n1. Grund: Warum schreiben Sie?\n2. Frage: Wann beginnt der Kurs?\n3. Frage: Was kostet der Kurs?\n4. Bitte: Informationen per E-Mail schicken\n\n⚠️ Vergessen Sie nicht: Anrede, Gruß, alle 4 Punkte, ~80 Wörter.",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich habe Ihre Anzeige für den Tanzkurs gelesen und interessiere mich sehr dafür. Ich tanze gerne und möchte etwas Neues lernen.\n\nIch hätte einige Fragen: Wann beginnt der nächste Kurs und an welchen Tagen findet er statt? Außerdem würde ich gerne wissen, was die Teilnahme kostet.\n\nKönnten Sie mir bitte alle Informationen per E-Mail zuschicken?\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "✅ Alle 4 Punkte: 1) Anzeige gelesen + Interesse 2) Wann? 3) Was kostet? 4) Per E-Mail. Anrede + Gruß = ✅"
+        },
+        {
+          "type": "writing",
+          "text": "📝 TELC B1 SCHREIBEN - MODELLAUFGABE 2\n\nSie haben ein Paket bestellt. Es ist nicht angekommen.\n\n📋 Schreiben Sie eine E-Mail:\n1. Was haben Sie bestellt?\n2. Wann sollte es ankommen?\n3. Was möchten Sie? (Lieferung/Erstattung)\n4. Frist setzen\n\n⚠️ Formelle E-Mail, ~80 Wörter.",
+          "answer": "Sehr geehrte Damen und Herren,\n\nam 5. Februar habe ich bei Ihnen einen Laptop bestellt (Bestellnummer 98765). Laut Tracking sollte das Paket am 10. Februar ankommen, aber ich habe es bis heute nicht erhalten.\n\nIch bitte Sie, mir das Paket so schnell wie möglich zu liefern. Falls das nicht möglich ist, möchte ich mein Geld zurück.\n\nIch erwarte Ihre Antwort bis spätestens Freitag.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "✅ Alle 4 Punkte: 1) Laptop, Bestellnummer 2) 10. Februar 3) Lieferung oder Erstattung 4) Bis Freitag."
+        },
+        {
+          "type": "writing",
+          "text": "📝 TELC B1 SCHREIBEN - MODELLAUFGABE 3\n\nIhr Freund hat ein neues Baby bekommen! Schreiben Sie ihm.\n\n📋 Schreiben Sie eine E-Mail:\n1. Glückwünsche\n2. Frage zum Baby (Name, Gewicht, etc.)\n3. Geschenk/Besuch anbieten\n4. Wann können Sie vorbeikommen?\n\n⚠️ Informelle E-Mail, ~60 Wörter.",
+          "answer": "Lieber Max,\n\nherzlichen Glückwunsch zum Baby! Das sind wunderbare Neuigkeiten! Wie heißt der/die Kleine? Sind Mama und Baby gesund?\n\nIch möchte euch gerne ein Geschenk vorbeibringen. Wann passt es euch, dass ich zu Besuch komme? Nächstes Wochenende hätte ich Zeit.\n\nIch freue mich so für euch!\n\nGanz liebe Grüße\nSaqib",
+          "explanation": "✅ Informell: 1) Glückwunsch 2) Frage zum Baby 3) Geschenk 4) Wann besuchen."
+        },
+        {
+          "type": "writing",
+          "text": "📝 TELC B1 SCHREIBEN - MODELLAUFGABE 4\n\nIhr Nachbar macht jede Nacht laute Musik. Sie schreiben an die Hausverwaltung.\n\n📋 Schreiben Sie eine E-Mail:\n1. Was ist das Problem?\n2. Seit wann? Wie oft?\n3. Was haben Sie schon gemacht?\n4. Was soll die Hausverwaltung tun?\n\n⚠️ Formelle E-Mail, ~80 Wörter.",
+          "answer": "Sehr geehrte Damen und Herren,\n\nich schreibe Ihnen wegen eines Lärmproblems in unserem Haus. Mein Nachbar in der Wohnung über mir spielt jeden Abend bis nach Mitternacht laute Musik. Das Problem besteht seit etwa drei Wochen.\n\nIch habe bereits mit meinem Nachbarn gesprochen, aber leider hat sich nichts geändert. Ich bitte Sie, meinen Nachbarn schriftlich auf die Hausordnung hinzuweisen.\n\nVielen Dank für Ihre Unterstützung.\n\nMit freundlichen Grüßen\nSaqib Ahmad",
+          "explanation": "✅ Alle 4 Punkte: 1) Lärm 2) 3 Wochen, jeden Abend 3) Nachbar angesprochen 4) Schriftliche Mahnung."
+        }
+      ]
+    },
+    {
+      "name": "E-Mail-Typ erkennen (Multiple Choice)",
+      "description": "Read the situation and identify which type of email you need to write. Quick decision-making practice!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ihre Waschmaschine ist kaputt und der Vermieter reagiert nicht. Welchen E-Mail-Typ schreiben Sie?",
+          "context": "Beschwerde, Einladung, Anmeldung, Glückwunsch",
+          "answer": "Beschwerde",
+          "explanation": "Kaputte Geräte + keine Reaktion = Beschwerde an den Vermieter!"
+        },
+        {
+          "type": "choice",
+          "text": "Sie haben eine Stellenanzeige gelesen und möchten sich vorstellen. Welcher E-Mail-Typ?",
+          "context": "Bewerbung, Beschwerde, Kündigung, Einladung",
+          "answer": "Bewerbung",
+          "explanation": "Stellenanzeige + sich vorstellen = Bewerbung/Interessenbekundung."
+        },
+        {
+          "type": "choice",
+          "text": "Sie ziehen am 1. April aus und haben noch 3 Monate Kündigungsfrist. Was schreiben Sie?",
+          "context": "Kündigung, Beschwerde, Anmeldung, Anfrage",
+          "answer": "Kündigung",
+          "explanation": "Ausziehen + Kündigungsfrist = Kündigung des Mietvertrags."
+        },
+        {
+          "type": "choice",
+          "text": "Ihr Freund hatte einen Unfall und liegt im Krankenhaus. Was schreiben Sie?",
+          "context": "Genesungswünsche, Beschwerde, Kündigung, Anfrage",
+          "answer": "Genesungswünsche",
+          "explanation": "Unfall + Krankenhaus = 'Gute Besserung!' Genesungswünsche schreiben."
+        },
+        {
+          "type": "choice",
+          "text": "Sie haben einen Deutschkurs gefunden und möchten mehr Infos. Was schreiben Sie?",
+          "context": "Anfrage, Beschwerde, Kündigung, Absage",
+          "answer": "Anfrage",
+          "explanation": "Mehr Infos wollen = Anfrage. 'Könnten Sie mir bitte mitteilen...'"
+        },
+        {
+          "type": "choice",
+          "text": "Ihre Kollegin hat geheiratet. Was schreiben Sie?",
+          "context": "Glückwünsche, Beschwerde, Kündigung, Anfrage",
+          "answer": "Glückwünsche",
+          "explanation": "Hochzeit = 'Herzlichen Glückwunsch zur Hochzeit!'"
+        }
+      ]
+    },
+    {
+      "name": "Brief vs. E-Mail Unterschiede (Match & Choice)",
+      "description": "Know the differences between formal letters and emails. Small details that earn points!",
+      "questions": [
+        {
+          "type": "match",
+          "text": "Absender + Adresse oben, Betreffzeile, Sehr geehrte..., Mit freundlichen Grüßen + Unterschrift, Ort + Datum rechts",
+          "context": "Brief, E-Mail, Brief, Brief, Brief",
+          "answer": ["Absender + Adresse oben-Brief", "Betreffzeile-E-Mail", "Sehr geehrte...-Brief", "Mit freundlichen Grüßen + Unterschrift-Brief", "Ort + Datum rechts-Brief"],
+          "explanation": "Brief = formal with address + signature. E-Mail = Betreffzeile (subject line) is key!"
+        },
+        {
+          "type": "choice",
+          "text": "Was kommt in der Betreffzeile einer E-Mail?",
+          "context": "Das Thema der E-Mail kurz, Die vollständige Adresse, Der Gruß, Die Unterschrift",
+          "answer": "Das Thema der E-Mail kurz",
+          "explanation": "Betreff = Subject line. z.B. 'Betreff: Kündigung meines Vertrags'"
+        },
+        {
+          "type": "choice",
+          "text": "Was MUSS am Ende eines formellen Briefes stehen?",
+          "context": "Unterschrift, Emoji, Postleitzahl, PS",
+          "answer": "Unterschrift",
+          "explanation": "Formeller Brief: IMMER Unterschrift nach 'Mit freundlichen Grüßen'."
+        },
+        {
+          "type": "choice",
+          "text": "Nach 'Sehr geehrte Damen und Herren' kommt ein...",
+          "context": "Komma, Punkt, Ausrufezeichen, Doppelpunkt",
+          "answer": "Komma",
+          "explanation": "Nach der Anrede: Komma! Dann Absatz. Nächster Satz beginnt KLEIN (außer Nomen)."
+        }
+      ]
+    }
+  ]
+}

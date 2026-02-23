@@ -1,0 +1,410 @@
+{
+  "topic": {
+    "title": "B1 Grammatik: Verben, Sätze & Präpositionen (Buch Teil 2)",
+    "description": "Grammar exercises from Deutsch üben B1 Teil 2 (Chapters N-S). Covers verb conjugation, tenses, sentence structure, and prepositions - all heavily tested in telc B1 Sprachbausteine."
+  },
+  "exercises": [
+    {
+      "name": "Präsens - Wichtige unregelmäßige Verben",
+      "description": "Practice present tense of irregular verbs. Based on Chapter N0. These verbs appear in EVERY exam section!",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Er ___ (nehmen) ein Taxi zum Bahnhof.",
+          "answer": "nimmt",
+          "explanation": "nehmen: ich nehme, du nimmst, er/sie NIMMT. Vokalwechsel e→i."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie ___ (haben) eine Stunde Zeit.",
+          "answer": "hat",
+          "explanation": "haben: ich habe, du hast, er/sie HAT. Irregular but very important!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Der Zug ___ (abfahren) um 19 Uhr.",
+          "answer": "fährt ab",
+          "explanation": "abfahren: er FÄHRT AB. Trennbar! Vokalwechsel a→ä."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er ___ (denken): 'Was brauchen wir noch?'",
+          "answer": "denkt",
+          "explanation": "denken: ich denke, du denkst, er/sie DENKT. Regular in present tense."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Die Taxifahrer ___ (antworten): 'Gehen Sie durch den Park.'",
+          "answer": "antwortet",
+          "explanation": "antworten: er/sie ANTWORTET. Note the extra 'e' because stem ends in -t."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Sie ___ (laufen) mit ihrem Rucksack durch den Park.",
+          "answer": "läuft",
+          "explanation": "laufen: ich laufe, du läufst, er/sie LÄUFT. Vokalwechsel au→äu."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Dabei ___ (fallen) ihr Geldbeutel aus der Jackentasche.",
+          "answer": "fällt",
+          "explanation": "fallen: er/sie FÄLLT. Vokalwechsel a→ä."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er ___ (aufheben) den Geldbeutel und ___ (folgen) ihr.",
+          "answer": "hebt auf",
+          "explanation": "aufheben: er HEBT AUF. Trennbar! folgen: er FOLGT (regular)."
+        },
+        {
+          "type": "fill-blank",
+          "text": "___ (dürfen) ich dich zum Bahnsteig begleiten?",
+          "answer": "Darf",
+          "explanation": "dürfen: ich DARF, du darfst. Modal verb - no ending for ich and er/sie."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Er ___ (wissen), wo der Geldbeutel ist.",
+          "answer": "weiß",
+          "explanation": "wissen: ich WEISS, du weißt, er/sie WEISS. Irregular - like a modal verb!"
+        }
+      ]
+    },
+    {
+      "name": "Perfekt - Haben oder Sein?",
+      "description": "Practice Perfekt tense: which verbs use 'haben' and which use 'sein'? Essential for Sprachbausteine!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Er ___ gestern nach Berlin gefahren.",
+          "context": "ist, hat, wird, wurde",
+          "answer": "ist",
+          "explanation": "fahren uses SEIN in Perfekt because it shows movement from A to B. ist gefahren."
+        },
+        {
+          "type": "choice",
+          "text": "Ich ___ den ganzen Tag gearbeitet.",
+          "context": "habe, bin, werde, wurde",
+          "answer": "habe",
+          "explanation": "arbeiten uses HABEN in Perfekt. No movement. habe gearbeitet."
+        },
+        {
+          "type": "choice",
+          "text": "Die Kinder ___ im Park gelaufen.",
+          "context": "sind, haben, werden, wurden",
+          "answer": "sind",
+          "explanation": "laufen uses SEIN - movement verb! sind gelaufen."
+        },
+        {
+          "type": "choice",
+          "text": "Was ___ gestern passiert?",
+          "context": "ist, hat, wird, wurde",
+          "answer": "ist",
+          "explanation": "passieren uses SEIN. 'Was ist passiert?' = What happened?"
+        },
+        {
+          "type": "choice",
+          "text": "Er ___ am Morgen um 6 Uhr aufgewacht.",
+          "context": "ist, hat, wird, wurde",
+          "answer": "ist",
+          "explanation": "aufwachen uses SEIN - change of state! ist aufgewacht."
+        },
+        {
+          "type": "choice",
+          "text": "Wir ___ uns über das Geschenk gefreut.",
+          "context": "haben, sind, werden, wurden",
+          "answer": "haben",
+          "explanation": "sich freuen uses HABEN. All reflexive verbs use HABEN! haben uns gefreut."
+        },
+        {
+          "type": "choice",
+          "text": "Die Gäste ___ um 20 Uhr angekommen.",
+          "context": "sind, haben, werden, wurden",
+          "answer": "sind",
+          "explanation": "ankommen uses SEIN - movement to a destination. sind angekommen."
+        },
+        {
+          "type": "choice",
+          "text": "Er ___ schnell eingeschlafen.",
+          "context": "ist, hat, wird, wurde",
+          "answer": "ist",
+          "explanation": "einschlafen uses SEIN - change of state (awake → asleep). ist eingeschlafen."
+        },
+        {
+          "type": "choice",
+          "text": "Ich ___ das Buch schon gelesen.",
+          "context": "habe, bin, werde, wurde",
+          "answer": "habe",
+          "explanation": "lesen uses HABEN - no movement, no state change. habe gelesen."
+        },
+        {
+          "type": "choice",
+          "text": "Sie ___ letztes Jahr nach Deutschland umgezogen.",
+          "context": "ist, hat, wird, wurde",
+          "answer": "ist",
+          "explanation": "umziehen uses SEIN - movement/change of location. ist umgezogen."
+        }
+      ]
+    },
+    {
+      "name": "Konjunktiv II - Höfliche Bitten & Wünsche",
+      "description": "Practice Konjunktiv II for polite requests. Essential for telc Writing (formal emails) and Speaking!",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "___ Sie mir bitte helfen? (Could, polite)",
+          "answer": "Könnten",
+          "explanation": "könnten = could (polite form of können). 'Könnten Sie...' = Could you..."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ gerne eine Tasse Kaffee. (would like)",
+          "answer": "hätte",
+          "explanation": "hätte = would like to have. Konjunktiv II von 'haben'. Very polite!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "___ es möglich, einen Termin zu bekommen? (Would it be)",
+          "answer": "Wäre",
+          "explanation": "wäre = would be. Konjunktiv II von 'sein'. 'Wäre es möglich?' = Would it be possible?"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Ich ___ gerne mit Ihnen sprechen. (would)",
+          "answer": "würde",
+          "explanation": "würde + Infinitiv = would + verb. 'Ich würde gerne...' = I would like to..."
+        },
+        {
+          "type": "choice",
+          "text": "Wenn ich mehr Zeit ___, würde ich öfter Sport machen.",
+          "context": "hätte, habe, hatte, werde haben",
+          "answer": "hätte",
+          "explanation": "Wenn + Konjunktiv II: 'Wenn ich hätte..., würde ich...' = If I had..., I would..."
+        },
+        {
+          "type": "choice",
+          "text": "An deiner Stelle ___ ich zum Arzt gehen.",
+          "context": "würde, werde, will, möchte",
+          "answer": "würde",
+          "explanation": "'An deiner Stelle würde ich...' = If I were you, I would... Common advice phrase!"
+        },
+        {
+          "type": "fill-blank",
+          "text": "Es ___ schön, wenn du kommen könntest. (would be)",
+          "answer": "wäre",
+          "explanation": "wäre = would be. 'Es wäre schön' = it would be nice."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Wenn ich reich ___, würde ich um die Welt reisen. (were)",
+          "answer": "wäre",
+          "explanation": "wäre = were (Konjunktiv II of sein). 'Wenn ich reich wäre...' = If I were rich..."
+        }
+      ]
+    },
+    {
+      "name": "Nebensätze - weil, obwohl, wenn, dass, damit",
+      "description": "Subordinate clause conjunctions. THE most important grammar for Sprachbausteine Teil 1! Based on Chapter O.",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich bleibe zu Hause, ___ ich krank bin. (because)",
+          "context": "weil, obwohl, damit, dass",
+          "answer": "weil",
+          "explanation": "weil = because (reason). Verb goes to END: '...weil ich krank BIN.'"
+        },
+        {
+          "type": "choice",
+          "text": "Er geht zur Arbeit, ___ er krank ist. (although)",
+          "context": "obwohl, weil, damit, wenn",
+          "answer": "obwohl",
+          "explanation": "obwohl = although (contrast). He goes DESPITE being sick. Verb at END."
+        },
+        {
+          "type": "choice",
+          "text": "Ich rufe dich an, ___ ich am Bahnhof ankomme. (when)",
+          "context": "wenn, weil, obwohl, dass",
+          "answer": "wenn",
+          "explanation": "wenn = when/if. 'Wenn ich ankomme' = when I arrive. Verb at END."
+        },
+        {
+          "type": "choice",
+          "text": "Er sagt, ___ er morgen nicht kommen kann. (that)",
+          "context": "dass, weil, wenn, obwohl",
+          "answer": "dass",
+          "explanation": "dass = that. 'Er sagt, dass er nicht kommen KANN.' Verb at END."
+        },
+        {
+          "type": "choice",
+          "text": "Sie lernt Deutsch, ___ sie in Deutschland arbeiten kann. (so that)",
+          "context": "damit, weil, obwohl, dass",
+          "answer": "damit",
+          "explanation": "damit = so that (purpose). 'Sie lernt, damit sie arbeiten KANN.' Verb at END."
+        },
+        {
+          "type": "choice",
+          "text": "___ das Wetter schön ist, gehen wir spazieren. (If/When)",
+          "context": "Wenn, Weil, Obwohl, Dass",
+          "answer": "Wenn",
+          "explanation": "Wenn = if/when. When the wenn-clause comes first, main clause starts with verb."
+        },
+        {
+          "type": "choice",
+          "text": "Ich weiß nicht, ___ er heute kommt. (whether)",
+          "context": "ob, wenn, weil, dass",
+          "answer": "ob",
+          "explanation": "ob = whether/if (in indirect questions). 'Ich weiß nicht, ob er KOMMT.'"
+        },
+        {
+          "type": "choice",
+          "text": "___ ich mit dem Studium fertig war, habe ich sofort Arbeit gefunden. (After)",
+          "context": "Nachdem, Bevor, Während, Wenn",
+          "answer": "Nachdem",
+          "explanation": "nachdem = after. 'Nachdem ich fertig WAR, habe ich Arbeit gefunden.'"
+        },
+        {
+          "type": "choice",
+          "text": "___ er zur Arbeit fährt, trinkt er einen Kaffee. (Before)",
+          "context": "Bevor, Nachdem, Während, Wenn",
+          "answer": "Bevor",
+          "explanation": "bevor = before. 'Bevor er zur Arbeit FÄHRT, trinkt er Kaffee.'"
+        },
+        {
+          "type": "choice",
+          "text": "___ ich fernsehe, esse ich meistens etwas. (While)",
+          "context": "Während, Bevor, Nachdem, Wenn",
+          "answer": "Während",
+          "explanation": "während = while (simultaneous actions). 'Während ich FERNSEHE, esse ich.'"
+        },
+        {
+          "type": "choice",
+          "text": "Ich mache das nicht, ___ er es mir sagt, sondern weil ich es selbst will.",
+          "context": "weil, obwohl, damit, wenn",
+          "answer": "weil",
+          "explanation": "'Nicht weil..., sondern weil...' = not because..., but because..."
+        },
+        {
+          "type": "choice",
+          "text": "Er hat nicht nur Deutsch gelernt, ___ auch Französisch.",
+          "context": "sondern, aber, und, oder",
+          "answer": "sondern",
+          "explanation": "'nicht nur..., sondern auch' = not only..., but also. MUST use 'sondern' after negation!"
+        }
+      ]
+    },
+    {
+      "name": "Präpositionen - Akkusativ, Dativ, Wechsel",
+      "description": "Prepositions with correct case. Chapter R. Essential for Sprachbausteine!",
+      "questions": [
+        {
+          "type": "choice",
+          "text": "Ich fahre ___ dem Bus zur Arbeit. (with)",
+          "context": "mit, für, ohne, gegen",
+          "answer": "mit",
+          "explanation": "mit + DATIV = with. 'Mit dem Bus' (Dativ). Dativ-Präpositionen: mit, nach, bei, seit, von, zu, aus."
+        },
+        {
+          "type": "choice",
+          "text": "Das Geschenk ist ___ meine Mutter. (for)",
+          "context": "für, mit, von, bei",
+          "answer": "für",
+          "explanation": "für + AKKUSATIV = for. 'Für meine Mutter' (Akkusativ)."
+        },
+        {
+          "type": "choice",
+          "text": "Ich wohne ___ meiner Schwester. (at/near)",
+          "context": "bei, für, ohne, gegen",
+          "answer": "bei",
+          "explanation": "bei + DATIV = at/near. 'Bei meiner Schwester' = at my sister's place."
+        },
+        {
+          "type": "choice",
+          "text": "Er arbeitet ___ 8 Jahren in Deutschland. (since)",
+          "context": "seit, vor, nach, in",
+          "answer": "seit",
+          "explanation": "seit + DATIV = since/for (time). 'Seit 8 Jahren' = for 8 years."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe ___ die Tür. (through)",
+          "context": "durch, über, neben, hinter",
+          "answer": "durch",
+          "explanation": "durch + AKKUSATIV = through. 'Durch die Tür' (Akkusativ)."
+        },
+        {
+          "type": "choice",
+          "text": "Das Bild hängt ___ der Wand. (on - no movement)",
+          "context": "an, auf, in, über",
+          "answer": "an",
+          "explanation": "an + DATIV (no movement/position) = on. 'An der Wand' = on the wall."
+        },
+        {
+          "type": "choice",
+          "text": "Er hängt das Bild ___ die Wand. (on - with movement)",
+          "context": "an, auf, in, über",
+          "answer": "an",
+          "explanation": "an + AKKUSATIV (movement/direction) = onto. 'An die Wand' (movement → Akkusativ)."
+        },
+        {
+          "type": "choice",
+          "text": "___ des schlechten Wetters gehen wir spazieren. (Despite)",
+          "context": "Trotz, Wegen, Während, Statt",
+          "answer": "Trotz",
+          "explanation": "trotz + GENITIV = despite. 'Trotz des schlechten Wetters' = despite the bad weather."
+        },
+        {
+          "type": "choice",
+          "text": "___ des Regens bleiben wir zu Hause. (Because of)",
+          "context": "Wegen, Trotz, Statt, Während",
+          "answer": "Wegen",
+          "explanation": "wegen + GENITIV = because of. 'Wegen des Regens' = because of the rain."
+        },
+        {
+          "type": "choice",
+          "text": "Ich gehe nach ___ Arbeit einkaufen. (after)",
+          "context": "der, die, das, dem",
+          "answer": "der",
+          "explanation": "nach + DATIV. 'Die Arbeit' → 'nach DER Arbeit' (Dativ feminin)."
+        }
+      ]
+    },
+    {
+      "name": "Passiv - werden + Partizip II",
+      "description": "Passive voice practice from Chapter N13. Important for Reading comprehension and Sprachbausteine.",
+      "questions": [
+        {
+          "type": "fill-blank",
+          "text": "Das Haus ___ renoviert. (is being - Passiv Präsens)",
+          "answer": "wird",
+          "explanation": "Passiv Präsens: werden + Partizip II. 'Das Haus WIRD renoviert' = The house is being renovated."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Das Auto ___ gestern repariert. (was - Passiv Präteritum)",
+          "answer": "wurde",
+          "explanation": "Passiv Präteritum: wurde + Partizip II. 'Das Auto WURDE repariert' = The car was repaired."
+        },
+        {
+          "type": "choice",
+          "text": "Die Schlösser können leider nur im Rahmen einer Führung ___ werden.",
+          "context": "besichtigt, besichtigen, besichtigte, besichtigung",
+          "answer": "besichtigt",
+          "explanation": "Passiv mit Modalverb: können + Partizip II + werden. 'Können besichtigt werden' = can be visited."
+        },
+        {
+          "type": "fill-blank",
+          "text": "Tickets können online ___ werden. (reserved)",
+          "answer": "reserviert",
+          "explanation": "Passiv: können + Partizip II + werden. 'Können reserviert werden' = can be reserved."
+        },
+        {
+          "type": "choice",
+          "text": "Die E-Mail ___ gestern geschickt.",
+          "context": "wurde, wird, ist, hat",
+          "answer": "wurde",
+          "explanation": "Passiv Präteritum: wurde + Partizip II. 'Die E-Mail wurde geschickt' = was sent."
+        }
+      ]
+    }
+  ]
+}
