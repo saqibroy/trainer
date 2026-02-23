@@ -85,14 +85,14 @@ export default function MatchQuestion({
   const matchedCount = matches.filter((m) => m !== null).length;
 
   const pairColors = [
-    { bg: 'bg-blue-100', border: 'border-blue-400', text: 'text-blue-800' },
-    { bg: 'bg-emerald-100', border: 'border-emerald-400', text: 'text-emerald-800' },
-    { bg: 'bg-amber-100', border: 'border-amber-400', text: 'text-amber-800' },
-    { bg: 'bg-rose-100', border: 'border-rose-400', text: 'text-rose-800' },
-    { bg: 'bg-violet-100', border: 'border-violet-400', text: 'text-violet-800' },
-    { bg: 'bg-cyan-100', border: 'border-cyan-400', text: 'text-cyan-800' },
-    { bg: 'bg-orange-100', border: 'border-orange-400', text: 'text-orange-800' },
-    { bg: 'bg-teal-100', border: 'border-teal-400', text: 'text-teal-800' },
+    { bg: 'bg-blue-100', border: 'border-blue-400', text: 'text-blue-900' },
+    { bg: 'bg-emerald-100', border: 'border-emerald-400', text: 'text-emerald-900' },
+    { bg: 'bg-amber-100', border: 'border-amber-400', text: 'text-amber-900' },
+    { bg: 'bg-rose-100', border: 'border-rose-400', text: 'text-rose-900' },
+    { bg: 'bg-violet-100', border: 'border-violet-400', text: 'text-violet-900' },
+    { bg: 'bg-cyan-100', border: 'border-cyan-400', text: 'text-cyan-900' },
+    { bg: 'bg-orange-100', border: 'border-orange-400', text: 'text-orange-900' },
+    { bg: 'bg-teal-100', border: 'border-teal-400', text: 'text-teal-900' },
   ];
 
   const getColor = (leftIdx: number) => pairColors[leftIdx % pairColors.length];
@@ -156,7 +156,7 @@ export default function MatchQuestion({
                   }`}>
                     {isMatched ? '✓' : idx + 1}
                   </span>
-                  <span className="text-sm font-medium leading-snug">{highlightVocabulary(item, handleWordClick)}</span>
+                  <span className="text-sm font-medium leading-snug text-gray-900">{highlightVocabulary(item, handleWordClick)}</span>
                 </div>
               </button>
             );
@@ -190,7 +190,7 @@ export default function MatchQuestion({
                   }`}>
                     {isUsed ? '✓' : String.fromCharCode(65 + idx)}
                   </span>
-                  <span className="text-sm font-medium leading-snug">{highlightVocabulary(item, handleWordClick)}</span>
+                  <span className="text-sm font-medium leading-snug text-gray-900">{highlightVocabulary(item, handleWordClick)}</span>
                 </div>
               </button>
             );
